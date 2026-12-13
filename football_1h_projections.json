@@ -1,21 +1,39 @@
 [
   {
-    "competition": "Serie A",
-    "kickoff_utc": "2026-12-12T19:45Z",
-    "home": "Como",
-    "away": "Bologna",
-    "exp_1h_home_goals": 0.41,
-    "exp_1h_away_goals": 0.15,
-    "ht_draw_prob": 61.7
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-20T17:30Z",
+    "home": "Getafe",
+    "away": "Levante",
+    "exp_1h_home_goals": 0.38,
+    "exp_1h_away_goals": 0.29,
+    "ht_draw_prob": 58.4
   },
   {
-    "competition": "Ligue 1",
-    "kickoff_utc": "2026-12-12T16:15Z",
-    "home": "Paris Saint-Germain",
-    "away": "Paris FC",
-    "exp_1h_home_goals": 0.54,
-    "exp_1h_away_goals": 0.24,
-    "ht_draw_prob": 53.6
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-20T14:00Z",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "exp_1h_home_goals": 0.48,
+    "exp_1h_away_goals": 0.14,
+    "ht_draw_prob": 58.1
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-19T15:00Z",
+    "home": "Leeds United",
+    "away": "Fulham",
+    "exp_1h_home_goals": 0.48,
+    "exp_1h_away_goals": 0.36,
+    "ht_draw_prob": 53.0
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-19T17:30Z",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "exp_1h_home_goals": 0.51,
+    "exp_1h_away_goals": 0.32,
+    "ht_draw_prob": 52.9
   },
   {
     "competition": "Serie A",
@@ -72,31 +90,85 @@
     "ht_draw_prob": 50.8
   },
   {
-    "competition": "Ligue 1",
-    "kickoff_utc": "2026-12-11T19:45Z",
-    "home": "AJ Auxerre",
-    "away": "Toulouse",
-    "exp_1h_home_goals": 0.55,
-    "exp_1h_away_goals": 0.49,
-    "ht_draw_prob": 47.8
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-19T15:15Z",
+    "home": "Valencia",
+    "away": "Espanyol",
+    "exp_1h_home_goals": 0.35,
+    "exp_1h_away_goals": 0.56,
+    "ht_draw_prob": 50.5
   },
   {
-    "competition": "Ligue 1",
-    "kickoff_utc": "2026-12-12T19:45Z",
-    "home": "Le Havre AC",
-    "away": "Le Mans",
-    "exp_1h_home_goals": 0.45,
-    "exp_1h_away_goals": 0.6,
-    "ht_draw_prob": 47.2
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-20T14:00Z",
+    "home": "Venezia",
+    "away": "Monza",
+    "exp_1h_home_goals": 0.54,
+    "exp_1h_away_goals": 0.39,
+    "ht_draw_prob": 50.2
+  },
+  {
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-20T11:30Z",
+    "home": "Fiorentina",
+    "away": "Bologna",
+    "exp_1h_home_goals": 0.37,
+    "exp_1h_away_goals": 0.56,
+    "ht_draw_prob": 50.0
+  },
+  {
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-19T14:00Z",
+    "home": "Sassuolo",
+    "away": "Parma",
+    "exp_1h_home_goals": 0.51,
+    "exp_1h_away_goals": 0.44,
+    "ht_draw_prob": 49.9
+  },
+  {
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-20T19:45Z",
+    "home": "Atalanta",
+    "away": "Napoli",
+    "exp_1h_home_goals": 0.51,
+    "exp_1h_away_goals": 0.51,
+    "ht_draw_prob": 48.4
   },
   {
     "competition": "Premier League",
-    "kickoff_utc": "2026-12-12T15:00Z",
-    "home": "Liverpool",
-    "away": "Leeds United",
-    "exp_1h_home_goals": 0.65,
-    "exp_1h_away_goals": 0.39,
-    "ht_draw_prob": 47.1
+    "kickoff_utc": "2026-12-20T14:00Z",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "exp_1h_home_goals": 0.56,
+    "exp_1h_away_goals": 0.47,
+    "ht_draw_prob": 48.1
+  },
+  {
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-19T14:30Z",
+    "home": "FC Augsburg",
+    "away": "SC Paderborn 07",
+    "exp_1h_home_goals": 0.67,
+    "exp_1h_away_goals": 0.3,
+    "ht_draw_prob": 47.8
+  },
+  {
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-20T18:30Z",
+    "home": "Schalke 04",
+    "away": "Borussia Mönchengladbach",
+    "exp_1h_home_goals": 0.33,
+    "exp_1h_away_goals": 0.66,
+    "ht_draw_prob": 47.6
+  },
+  {
+    "competition": "Serie A",
+    "kickoff_utc": "2026-12-20T14:00Z",
+    "home": "Torino",
+    "away": "Cagliari",
+    "exp_1h_home_goals": 0.63,
+    "exp_1h_away_goals": 0.46,
+    "ht_draw_prob": 46.4
   },
   {
     "competition": "Ligue 1",
@@ -105,6 +177,15 @@
     "away": "Lille",
     "exp_1h_home_goals": 0.5,
     "exp_1h_away_goals": 0.61,
+    "ht_draw_prob": 46.3
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-19T12:30Z",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "exp_1h_home_goals": 0.74,
+    "exp_1h_away_goals": 0.23,
     "ht_draw_prob": 46.3
   },
   {
@@ -117,6 +198,15 @@
     "ht_draw_prob": 46.1
   },
   {
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-20T15:15Z",
+    "home": "Celta Vigo",
+    "away": "Atlético Madrid",
+    "exp_1h_home_goals": 0.48,
+    "exp_1h_away_goals": 0.63,
+    "ht_draw_prob": 46.1
+  },
+  {
     "competition": "Premier League",
     "kickoff_utc": "2026-12-13T19:00Z",
     "home": "Crystal Palace",
@@ -124,24 +214,6 @@
     "exp_1h_home_goals": 0.61,
     "exp_1h_away_goals": 0.51,
     "ht_draw_prob": 46.0
-  },
-  {
-    "competition": "Serie A",
-    "kickoff_utc": "2026-12-12T14:00Z",
-    "home": "Cagliari",
-    "away": "Venezia",
-    "exp_1h_home_goals": 0.76,
-    "exp_1h_away_goals": 0.23,
-    "ht_draw_prob": 45.6
-  },
-  {
-    "competition": "La Liga",
-    "kickoff_utc": "2026-12-12T15:15Z",
-    "home": "Villarreal",
-    "away": "Rayo Vallecano",
-    "exp_1h_home_goals": 0.7,
-    "exp_1h_away_goals": 0.42,
-    "ht_draw_prob": 45.3
   },
   {
     "competition": "Conference League",
@@ -153,22 +225,49 @@
     "ht_draw_prob": 45.0
   },
   {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-12T15:00Z",
-    "home": "Ipswich Town",
-    "away": "Newcastle United",
-    "exp_1h_home_goals": 0.59,
-    "exp_1h_away_goals": 0.63,
-    "ht_draw_prob": 44.2
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-20T16:30Z",
+    "home": "1. FC Union Berlin",
+    "away": "TSG Hoffenheim",
+    "exp_1h_home_goals": 0.5,
+    "exp_1h_away_goals": 0.66,
+    "ht_draw_prob": 44.9
   },
   {
     "competition": "Bundesliga",
-    "kickoff_utc": "2026-12-12T14:30Z",
-    "home": "VfB Stuttgart",
-    "away": "1. FC Union Berlin",
+    "kickoff_utc": "2026-12-19T17:30Z",
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "exp_1h_home_goals": 0.79,
+    "exp_1h_away_goals": 0.26,
+    "ht_draw_prob": 44.4
+  },
+  {
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-20T20:00Z",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "exp_1h_home_goals": 0.32,
+    "exp_1h_away_goals": 0.79,
+    "ht_draw_prob": 43.8
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-19T15:00Z",
+    "home": "AFC Bournemouth",
+    "away": "Coventry City",
     "exp_1h_home_goals": 0.78,
-    "exp_1h_away_goals": 0.32,
-    "ht_draw_prob": 44.2
+    "exp_1h_away_goals": 0.38,
+    "ht_draw_prob": 43.7
+  },
+  {
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-20T17:30Z",
+    "home": "Alavés",
+    "away": "Elche",
+    "exp_1h_home_goals": 0.73,
+    "exp_1h_away_goals": 0.48,
+    "ht_draw_prob": 43.7
   },
   {
     "competition": "Bundesliga",
@@ -178,6 +277,33 @@
     "exp_1h_home_goals": 0.46,
     "exp_1h_away_goals": 0.75,
     "ht_draw_prob": 43.5
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-20T16:30Z",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "exp_1h_home_goals": 0.82,
+    "exp_1h_away_goals": 0.25,
+    "ht_draw_prob": 43.5
+  },
+  {
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-19T13:00Z",
+    "home": "Sevilla",
+    "away": "Racing Santander",
+    "exp_1h_home_goals": 0.63,
+    "exp_1h_away_goals": 0.63,
+    "ht_draw_prob": 43.4
+  },
+  {
+    "competition": "La Liga",
+    "kickoff_utc": "2026-12-19T17:30Z",
+    "home": "Osasuna",
+    "away": "Villarreal",
+    "exp_1h_home_goals": 0.79,
+    "exp_1h_away_goals": 0.42,
+    "ht_draw_prob": 42.8
   },
   {
     "competition": "Conference League",
@@ -316,9 +442,9 @@
   },
   {
     "competition": "Bundesliga",
-    "kickoff_utc": "2026-12-12T14:30Z",
-    "home": "SC Paderborn 07",
-    "away": "SV Elversberg",
+    "kickoff_utc": "2026-12-19T14:30Z",
+    "home": "SV Elversberg",
+    "away": "Hamburg SV",
     "exp_1h_home_goals": 0.76,
     "exp_1h_away_goals": 0.56,
     "ht_draw_prob": 42.1
