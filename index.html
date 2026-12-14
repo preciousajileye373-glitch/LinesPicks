@@ -133,10 +133,11 @@
     color: #cbd5e1;
   }
   .HIGH { color: #4ade80; }
-  .MED { color: #facc15; }
+  .MED, .MEDIUM { color: #facc15; }
   .LOW { color: #f87171; }
   .WON { background: rgba(34, 197, 94, 0.2); color: var(--over); }
   .LOST { background: rgba(239, 68, 68, 0.2); color: var(--loss); }
+  .PUSH { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
   .match {
     font-size: 0.88rem;
     font-weight: 700;
@@ -159,7 +160,7 @@
   }
   .OVER { background: rgba(34, 197, 94, 0.18); color: var(--over); }
   .UNDER { background: rgba(245, 158, 11, 0.18); color: var(--under); }
-  .EVEN { background: rgba(100, 116, 139, 0.25); color: #cbd5e1; }
+  .EVEN, .PASS { background: rgba(100, 116, 139, 0.25); color: #cbd5e1; }
   .pick {
     margin-top: 6px;
     padding-top: 6px;
@@ -170,6 +171,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 6px;
   }
   .tap-hint {
     font-size: 0.66rem;
@@ -244,6 +246,7 @@
   let football1HCards = [];
   let teamRatings = {};
   let trackerStats = null;
+  let hoopStats = null;
   let currentLeague = "ALL";
 
   const TEAM_ALIASES = {
@@ -396,7 +399,8 @@
       normalizedRatings[normalizeTeamKey(teamName)] = ratingObj;
     }
   }
-        function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
+
+  function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
     if (!isoStr) return true;
     const ms = Date.parse(isoStr);
     if (Number.isNaN(ms)) return true;
@@ -446,27 +450,43 @@
 
   function renderTrackerBar() {
     const bar = document.getElementById("tracker");
-    if (!trackerStats) {
-      bar.innerHTML = "";
-      return;
+    const chips = [];
+
+    if (trackerStats) {
+      const { total_graded, wins, losses, hit_rate, high_conf_graded, high_conf_hit_rate, pending_count } = trackerStats;
+      const recordText = total_graded > 0
+        ? `${wins}W–${losses}L (${hit_rate}%)`
+        : `0 graded yet`;
+      const hcText = high_conf_graded > 0
+        ? `${high_conf_hit_rate}%`
+        : `—`;
+
+      chips.push(`<div class="stat-chip verified">1H Draw Record: <strong>${recordText}</strong></div>`);
+      chips.push(`<div class="stat-chip">50%+ Tier: <strong>${hcText}</strong></div>`);
+      chips.push(`<div class="stat-chip">Football Queue: <strong>${pending_count || 0}</strong></div>`);
     }
-    const { total_graded, wins, losses, hit_rate, high_conf_graded, high_conf_hit_rate, pending_count } = trackerStats;
-    const recordText = total_graded > 0
-      ? `${wins}W–${losses}L (${hit_rate}%)`
-      : `0 graded yet`;
-    const hcText = high_conf_graded > 0
-      ? `${high_conf_hit_rate}%`
-      : `—`;
 
-    bar.innerHTML = `
-      <div class="stat-chip verified">1H Draw Record: <strong>${recordText}</strong></div>
-      <div class="stat-chip">50%+ Tier: <strong>${hcText}</strong></div>
-      <div class="stat-chip">Active Queue: <strong>${pending_count || 0}</strong></div>
-    `;
+    if (hoopStats) {
+      const { total_graded, wins, losses, hit_rate, pending_count } = hoopStats;
+      const bbRecord = total_graded > 0
+        ? `${wins}W–${losses}L (${hit_rate}%)`
+        : `0 graded yet`;
+      chips.push(`<div class="stat-chip verified">Hoops 1H Record: <strong>${bbRecord}</strong></div>`);
+      chips.push(`<div class="stat-chip">Hoops Queue: <strong>${pending_count || 0}</strong></div>`);
+    }
+
+    bar.innerHTML = chips.join("");
   }
-
-  function renderBasketballCard(c) {
+      function renderBasketballCard(c) {
     const timeLabel = formatKickoff(getStartTime(c));
+    const sigClass = String(c.signal || "").includes("OVER")
+      ? "OVER"
+      : String(c.signal || "").includes("UNDER")
+      ? "UNDER"
+      : "PASS";
+    const biasAdj = Number(c.bias_adj_1h || 0);
+    const calTag = biasAdj !== 0 ? ` • Cal ${biasAdj > 0 ? "+" : ""}${biasAdj}` : "";
+
     return `
       <div class="card">
         <div class="top">
@@ -475,8 +495,8 @@
         </div>
         <div class="match">${c.home_team} vs ${c.away_team}</div>
         <div class="row">
-          <span>1H Proj: <strong>${c.proj_1h}</strong> (Line: ${c.line_1h})</span>
-          <span class="pill ${c.signal}">${c.signal}</span>
+          <span>1H Proj: <strong>${c.proj_1h}</strong> (Line: ${c.line_1h}${calTag})</span>
+          <span class="pill ${sigClass}">${c.signal}</span>
         </div>
         <div class="row">
           <span>FT Total: <strong>${c.ft_total}</strong> (${c.ft_home} / ${c.ft_away})</span>
@@ -544,8 +564,29 @@
   }
 
   function renderResultCard(r) {
-    const kickoffText = formatKickoff(r.kickoff_utc);
     const status = r.status || "PENDING";
+    if (r._sport === "BASKETBALL") {
+      const tipText = formatKickoff(r.tipoff_utc);
+      return `
+        <div class="card">
+          <div class="top">
+            <span class="badge">${r.league} • 1H TOTAL</span>
+            <span class="badge ${status}">${status}</span>
+          </div>
+          <div class="match">${r.home_team} vs ${r.away_team}</div>
+          <div class="row">
+            <span>Actual 1H: <strong>${r.actual_1h ?? "—"}</strong> (Line: ${r.line_1h} • Proj: ${r.proj_1h})</span>
+            <span class="pill EVEN">${tipText}</span>
+          </div>
+          <div class="pick">
+            <span>Pick: 1H ${r.signal}</span>
+            ${r.actual_ft != null ? `<span class="tap-hint">FT Total: ${r.actual_ft}</span>` : ""}
+          </div>
+        </div>
+      `;
+    }
+
+    const kickoffText = formatKickoff(r.kickoff_utc);
     return `
       <div class="card">
         <div class="top">
@@ -569,12 +610,25 @@
       const upcomingHoops = hoopCards.filter(c => isWithinNextDays(getStartTime(c), WINDOW_DAYS));
 
       if (currentLeague === "RESULTS") {
-        const results = (trackerStats && trackerStats.recent_results) || [];
-        if (!results.length) {
-          box.innerHTML = `<div class="card">No graded 1H draw matches yet—results will appear here automatically once queued matches finish.</div>`;
+        const fbResults = ((trackerStats && trackerStats.recent_results) || []).map(item => ({
+          ...item,
+          _sport: "FOOTBALL",
+          _sortTime: item.kickoff_utc || ""
+        }));
+        const bbResults = ((hoopStats && hoopStats.recent_results) || []).map(item => ({
+          ...item,
+          _sport: "BASKETBALL",
+          _sortTime: item.tipoff_utc || ""
+        }));
+        const merged = [...fbResults, ...bbResults].sort((a, b) =>
+          String(b._sortTime).localeCompare(String(a._sortTime))
+        );
+
+        if (!merged.length) {
+          box.innerHTML = `<div class="card">No graded matches yet—results will appear here automatically once queued games finish.</div>`;
           return;
         }
-        box.innerHTML = results.map(renderResultCard).join("");
+        box.innerHTML = merged.map(renderResultCard).join("");
         return;
       }
 
@@ -644,8 +698,9 @@
     fetch("projections.json" + cacheBust).then(safeJson),
     fetch("football_1h_projections.json" + cacheBust).then(safeJson),
     fetch("team_1h_ratings.json" + cacheBust).then(safeJson),
-    fetch("stats.json" + cacheBust).then(safeJson)
-  ]).then(([hoopsRes, fbRes, ratingsRes, statsRes]) => {
+    fetch("stats.json" + cacheBust).then(safeJson),
+    fetch("basketball_stats.json" + cacheBust).then(safeJson)
+  ]).then(([hoopsRes, fbRes, ratingsRes, statsRes, hoopStatsRes]) => {
     let updatedLabel = "";
 
     if (hoopsRes.status === "fulfilled" && hoopsRes.value) {
@@ -669,6 +724,10 @@
       trackerStats = statsRes.value;
     }
 
+    if (hoopStatsRes.status === "fulfilled" && hoopStatsRes.value && typeof hoopStatsRes.value === "object") {
+      hoopStats = hoopStatsRes.value;
+    }
+
     const baseLabel = updatedLabel || (football1HCards.length || hoopCards.length
       ? "Live projections loaded"
       : "Showing next 4 days");
@@ -681,4 +740,3 @@
   </script>
 </body>
 </html>
-
