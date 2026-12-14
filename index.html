@@ -396,8 +396,7 @@
       normalizedRatings[normalizeTeamKey(teamName)] = ratingObj;
     }
   }
-
-  function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
+        function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
     if (!isoStr) return true;
     const ms = Date.parse(isoStr);
     if (Number.isNaN(ms)) return true;
@@ -662,4 +661,24 @@
     }
 
     if (ratingsRes.status === "fulfilled" && ratingsRes.value && typeof ratingsRes.value === "object") {
-      teamRatings = ratingsR
+      teamRatings = ratingsRes.value;
+    }
+    rebuildRatingLookups();
+
+    if (statsRes.status === "fulfilled" && statsRes.value && typeof statsRes.value === "object") {
+      trackerStats = statsRes.value;
+    }
+
+    const baseLabel = updatedLabel || (football1HCards.length || hoopCards.length
+      ? "Live projections loaded"
+      : "Showing next 4 days");
+    document.getElementById("updated").textContent = updatedLabel
+      ? `${baseLabel} • Showing next ${WINDOW_DAYS} days`
+      : baseLabel;
+    renderTrackerBar();
+    render();
+  });
+  </script>
+</body>
+</html>
+
