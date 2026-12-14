@@ -7,7 +7,9 @@ import requests
 
 BUNDLE_PATH = "euroleague_pro_bundle.joblib"
 MASTER_CSV_PATH = "multi_league_1h_ft_master.csv"
+CALIBRATION_PATH = "basketball_calibration.json"
 OUTPUT_JSON_PATH = "projections.json"
+WINDOW_DAYS = 4
 
 # Fallback slate used only if live fixture feed returns no upcoming games
 FALLBACK_SLATE = [
@@ -18,6 +20,35 @@ FALLBACK_SLATE = [
     {"league": "EUROLEAGUE", "home": "REAL MADRID", "away": "BARCELONA", "line_1h": 82.5},
 ]
 
+
+def normalize_league(name):
+    val = str(name or "").strip().upper().replace("EUROULEAGUE", "EUROLEAGUE")
+    return val or "EUROLEAGUE"
+
+
+def load_calibration(path=CALIBRATION_PATH):
+    """Load per-league 1H bias adjustments if available."""
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("leagues"), dict):
+            return data["leagues"]
+    except FileNotFoundError:
+        pass
+    except Exception as exc:
+        print(f"Warning reading {path}: {exc}")
+    return {}
+
+
+def get_league_bias_adj(cal_leagues, league):
+    lg = normalize_league(league)
+    entry = cal_leagues.get(lg)
+    if isinstance(entry, dict):
+        try:
+            return float(entry.get("bias_1h_adj", 0.0) or 0.0)
+        except (TypeError, ValueError):
+            return 0.0
+    return 0.0
 
 
 def load_bundle_and_history():
@@ -82,6 +113,8 @@ def load_bundle_and_history():
 
     teams = sorted({str(t).upper().strip() for t in teams if str(t).strip()})
     return model, features, normalized_hist, teams
+
+
 def fetch_upcoming_euroleague_games(seasoncode="E2026"):
     urls = [
         f"https://api-live.euroleague.net/v2/competitions/E/seasons/{seasoncode}/games",
@@ -149,7 +182,7 @@ def fetch_upcoming_euroleague_games(seasoncode="E2026"):
 
                 upcoming.append(
                     {
-                        "league": "EUROULEAGUE",
+                        "league": "EUROLEAGUE",
                         "home": str(home_name).strip(),
                         "away": str(away_name).strip(),
                         "tipoff_utc": dt.isoformat() if dt else tipoff_str,
@@ -160,14 +193,12 @@ def fetch_upcoming_euroleague_games(seasoncode="E2026"):
             upcoming.sort(key=lambda item: item.get("tipoff_utc") or "9999")
             print("DEBUG_UPCOMING_LEN:", len(upcoming))
             return upcoming
-            
+
         except Exception as e:
             print("DEBUG_FETCH_ERR:", url, e)
             continue
 
     return []
-    
-                
 
 
 def match_team_name(query_name, known_teams, hist):
@@ -192,33 +223,28 @@ def compute_l5_features(team_name, hist):
 
 def build_projections():
     model, features, hist, teams = load_bundle_and_history()
+    cal_leagues = load_calibration()
     slate = fetch_upcoming_euroleague_games()
     cards = []
 
     for idx, game in enumerate(slate, start=1):
         tipoff_str = str(game.get("tipoff_utc") or "").strip()
         if tipoff_str:
-                try:
-                    dt = datetime.fromisoformat(tipoff_str.replace("Z", "+00:00"))
-                    if dt.tzinfo is None:
-                        dt = dt.replace(tzinfo=timezone.utc)
-                    now_utc = datetime.now(timezone.utc)
-                    if dt < now_utc or dt > now_utc + timedelta(days=3):
-                        continue
-                except ValueError:
-                    pass
-                    
-            
-            
+            try:
+                dt = datetime.fromisoformat(tipoff_str.replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                now_utc = datetime.now(timezone.utc)
+                if dt < now_utc or dt > now_utc + timedelta(days=WINDOW_DAYS):
+                    continue
+            except ValueError:
+                pass
 
-        league = game.get("league", "EUROULEAGUE").upper().strip()
+        league = normalize_league(game.get("league", "EUROLEAGUE"))
         h_matched = match_team_name(game["home"], teams, hist)
         a_matched = match_team_name(game["away"], teams, hist)
         if not h_matched or not a_matched or h_matched == a_matched:
             continue
-            
-            
-            
 
         h_pts, h_all, h_pac = compute_l5_features(h_matched, hist)
         a_pts, a_all, a_pac = compute_l5_features(a_matched, hist)
@@ -233,9 +259,12 @@ def build_projections():
 
         if model is not None:
             ordered_cols = [c for c in features if c in feature_row.columns]
-            pred_1h = float(model.predict(feature_row[ordered_cols])[0])
+            raw_pred_1h = float(model.predict(feature_row[ordered_cols])[0])
         else:
-            pred_1h = float(round(0.5 * ((h_pts + a_all) + (a_pts + h_all)), 1))
+            raw_pred_1h = float(round(0.5 * ((h_pts + a_all) + (a_pts + h_all)), 1))
+
+        bias_adj = get_league_bias_adj(cal_leagues, league)
+        pred_1h = round(raw_pred_1h + bias_adj, 1)
 
         line_1h = float(game.get("line_1h", 82.5))
         edge_1h = round(pred_1h - line_1h, 1)
@@ -249,6 +278,7 @@ def build_projections():
         else:
             signal = "PASS"
             confidence = "LOW"
+
         ft_home = round(h_pts + a_all, 1)
         ft_away = round(a_pts + h_all, 1)
         ft_total = round(ft_home + ft_away, 1)
@@ -259,7 +289,7 @@ def build_projections():
         else:
             ft_lean = "OVER" if "OVER" in signal else "UNDER"
             pick = f"1H {signal} ({round(line_1h, 1)})"
-            
+
         cards.append({
             "id": f"{league.lower()}-{idx}-{h_matched[:6]}-{a_matched[:6]}",
             "league": league,
@@ -267,7 +297,8 @@ def build_projections():
             "away_team": a_matched,
             "matchup": f"{h_matched} vs {a_matched}",
             "tipoff_utc": game.get("tipoff_utc", ""),
-            "proj_1h": round(pred_1h, 1),
+            "proj_1h": pred_1h,
+            "bias_adj_1h": round(bias_adj, 2),
             "line_1h": round(line_1h, 1),
             "edge_1h": edge_1h,
             "signal": signal,
@@ -277,7 +308,6 @@ def build_projections():
             "ft_away": ft_away,
             "ft_lean": ft_lean,
             "pick": pick,
-            
         })
 
     output = {
@@ -294,3 +324,4 @@ def build_projections():
 
 if __name__ == "__main__":
     build_projections()
+                               
