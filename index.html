@@ -238,7 +238,6 @@
 
   <script>
   const WINDOW_DAYS = 4;
-  const WINDOW_MS = WINDOW_DAYS * 24 * 60 * 60 * 1000;
   const GRACE_MS = 2 * 60 * 60 * 1000; // keep matches started within last 2h
 
   let hoopCards = [];
@@ -313,6 +312,30 @@
     "Stade de Reims": "Reims"
   };
 
+  let normalizedAliases = {};
+  let normalizedRatings = {};
+
+  function normalizeTeamKey(name) {
+    return String(name || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function rebuildRatingLookups() {
+    normalizedAliases = {};
+    for (const [alias, canonical] of Object.entries(TEAM_ALIASES)) {
+      normalizedAliases[normalizeTeamKey(alias)] = canonical;
+    }
+
+    normalizedRatings = {};
+    for (const [teamName, ratingObj] of Object.entries(teamRatings || {})) {
+      normalizedRatings[normalizeTeamKey(teamName)] = ratingObj;
+    }
+  }
+
   function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
     if (!isoStr) return true;
     const ms = Date.parse(isoStr);
@@ -327,8 +350,19 @@
   }
 
   function getTeamRating(name) {
-    const clean = TEAM_ALIASES[name] || name;
-    return teamRatings[clean] || null;
+    const key = normalizeTeamKey(name);
+    if (!key) return null;
+
+    const aliased = normalizedAliases[key] || name;
+    const aliasedKey = normalizeTeamKey(aliased);
+
+    return (
+      teamRatings[aliased] ||
+      teamRatings[name] ||
+      normalizedRatings[aliasedKey] ||
+      normalizedRatings[key] ||
+      null
+    );
   }
 
   function formatKickoff(isoStr) {
@@ -548,6 +582,7 @@
     if (ratingsRes.status === "fulfilled" && ratingsRes.value) {
       teamRatings = ratingsRes.value;
     }
+    rebuildRatingLookups();
 
     if (statsRes.status === "fulfilled" && statsRes.value) {
       trackerStats = statsRes.value;
