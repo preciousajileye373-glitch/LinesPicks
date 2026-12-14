@@ -25,14 +25,16 @@ jobs:
           python -m pip install --upgrade pip
           pip install pandas
 
-      - name: Run 1H Draw Model
-        run: python predict_1h_draws.py
+      - name: Run 1H Draw Model & Auto-Grader
+        run: |
+          python predict_1h_draws.py
+          python auto_grader.py
 
-      - name: Commit and push projections
+      - name: Commit and push projections & stats
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add team_1h_ratings.json football_1h_projections.json
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update football 1H draw projections"
+          git add team_1h_ratings.json football_1h_projections.json history.json stats.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update football 1H draw projections & stats"
           git push
           
