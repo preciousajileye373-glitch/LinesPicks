@@ -15,6 +15,7 @@
     --accent: #38bdf8;
     --over: #22c55e;
     --under: #f59e0b;
+    --loss: #ef4444;
   }
   * { box-sizing: border-box; margin: 0; }
   body {
@@ -28,16 +29,46 @@
     margin: 0 auto;
   }
   header { margin-bottom: 12px; }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 2px;
+  }
   h1 {
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     font-weight: 800;
     letter-spacing: 0.02em;
-    margin-bottom: 2px;
   }
   .sub {
     color: var(--muted);
     font-size: 0.72rem;
+    margin-bottom: 8px;
+  }
+  .tracker-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
     margin-bottom: 10px;
+  }
+  .stat-chip {
+    background: rgba(19, 28, 49, 0.95);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 4px 8px;
+    font-size: 0.68rem;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .stat-chip strong {
+    color: var(--text);
+    font-weight: 700;
+  }
+  .stat-chip.verified strong {
+    color: var(--over);
   }
   .tabs {
     display: flex;
@@ -75,6 +106,15 @@
     border: 1px solid var(--card-border);
     border-radius: 10px;
     padding: 10px 12px;
+    transition: border-color 0.15s ease;
+  }
+  .card.expandable {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .card.expandable:hover,
+  .card.open {
+    border-color: var(--accent);
   }
   .top {
     display: flex;
@@ -95,6 +135,8 @@
   .HIGH { color: #4ade80; }
   .MED { color: #facc15; }
   .LOW { color: #f87171; }
+  .WON { background: rgba(34, 197, 94, 0.2); color: var(--over); }
+  .LOST { background: rgba(239, 68, 68, 0.2); color: var(--loss); }
   .match {
     font-size: 0.88rem;
     font-weight: 700;
@@ -125,16 +167,67 @@
     font-size: 0.74rem;
     font-weight: 700;
     color: var(--accent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .tap-hint {
+    font-size: 0.66rem;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  .details {
+    display: none;
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed var(--card-border);
+    font-size: 0.72rem;
+    color: #cbd5e1;
+  }
+  .card.open .details {
+    display: block;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    margin: 6px 0;
+  }
+  .stat-box {
+    background: #0d1526;
+    border: 1px solid #1e2b45;
+    border-radius: 6px;
+    padding: 6px 8px;
+  }
+  .stat-box-title {
+    font-size: 0.64rem;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  .stat-box-val {
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .reason-note {
+    color: var(--muted);
+    font-size: 0.69rem;
+    line-height: 1.45;
+    margin-top: 4px;
   }
   </style>
 </head>
 <body>
   <header>
-    <h1>LinesPicks</h1>
+    <div class="header-top">
+      <h1>LinesPicks</h1>
+    </div>
     <div class="sub" id="updated">Loading latest model slate...</div>
+    <div class="tracker-bar" id="tracker"></div>
     <div class="tabs" id="tabs">
       <button class="tab active" data-lg="ALL">ALL</button>
       <button class="tab" data-lg="1H_DRAWS">1H DRAWS</button>
+      <button class="tab" data-lg="RESULTS">RESULTS</button>
       <button class="tab" data-lg="EUROLEAGUE">EUROLEAGUE</button>
       <button class="tab" data-lg="ACB">ACB</button>
       <button class="tab" data-lg="BSL">BSL</button>
@@ -143,145 +236,330 @@
   </header>
   <main class="grid" id="cards"></main>
 
-    <script>
-    let hoopCards = [];
-    let football1HCards = [];
-    let currentLeague = "ALL";
+  <script>
+  const WINDOW_DAYS = 4;
+  const WINDOW_MS = WINDOW_DAYS * 24 * 60 * 60 * 1000;
+  const GRACE_MS = 2 * 60 * 60 * 1000; // keep matches started within last 2h
 
-    function formatKickoff(isoStr) {
-      if (!isoStr) return "";
-      const d = new Date(isoStr);
-      if (isNaN(d.getTime())) return isoStr;
-      return d.toLocaleString([], {
-        weekday: "short",
-        month: "short",
-        day: "numeric",
-        hour: "2-digit",
-        minute: "2-digit"
-      });
-    }
+  let hoopCards = [];
+  let football1HCards = [];
+  let teamRatings = {};
+  let trackerStats = null;
+  let currentLeague = "ALL";
 
-    function renderBasketballCard(c) {
-      return `
-        <div class="card">
-          <div class="top">
-            <span class="badge">${c.league}</span>
-            <span class="badge ${c.confidence}">CONF: ${c.confidence}</span>
-          </div>
-          <div class="match">${c.home_team} vs ${c.away_team}</div>
-          <div class="row">
-            <span>1H Proj: <strong>${c.proj_1h}</strong> (Line: ${c.line_1h})</span>
-            <span class="pill ${c.signal}">${c.signal}</span>
-          </div>
-          <div class="row">
-            <span>FT Total: <strong>${c.ft_total}</strong> (${c.ft_home} / ${c.ft_away})</span>
-            <span class="pill ${c.ft_lean}">${c.ft_lean}</span>
-          </div>
-          <div class="pick">Direct Pick: ${c.pick}</div>
-        </div>
-      `;
-    }
+  const TEAM_ALIASES = {
+    "Brighton & Hove Albion": "Brighton",
+    "Brighton and Hove Albion": "Brighton",
+    "Manchester United": "Man United",
+    "Manchester City": "Man City",
+    "Newcastle United": "Newcastle",
+    "Nottingham Forest": "Nott'm Forest",
+    "Tottenham Hotspur": "Tottenham",
+    "West Ham United": "West Ham",
+    "Wolverhampton Wanderers": "Wolves",
+    "AFC Bournemouth": "Bournemouth",
+    "Leeds United": "Leeds",
+    "Leicester City": "Leicester",
+    "Ipswich Town": "Ipswich",
+    "Atalanta BC": "Atalanta",
+    "AC Milan": "Milan",
+    "Inter Milan": "Inter",
+    "Internazionale": "Inter",
+    "AS Roma": "Roma",
+    "SS Lazio": "Lazio",
+    "Hellas Verona": "Verona",
+    "Atlético Madrid": "Ath Madrid",
+    "Atletico Madrid": "Ath Madrid",
+    "Athletic Club": "Ath Bilbao",
+    "Athletic Bilbao": "Ath Bilbao",
+    "Real Betis": "Betis",
+    "Real Sociedad": "Sociedad",
+    "Celta Vigo": "Celta",
+    "Rayo Vallecano": "Vallecano",
+    "Deportivo Alavés": "Alaves",
+    "RCD Espanyol": "Espanol",
+    "RCD Mallorca": "Mallorca",
+    "Borussia Dortmund": "Dortmund",
+    "Bayer Leverkusen": "Leverkusen",
+    "Eintracht Frankfurt": "Ein Frankfurt",
+    "VfB Stuttgart": "Stuttgart",
+    "SC Freiburg": "Freiburg",
+    "Borussia Mönchengladbach": "M'gladbach",
+    "VfL Wolfsburg": "Wolfsburg",
+    "1. FSV Mainz 05": "Mainz",
+    "FC Augsburg": "Augsburg",
+    "1. FC Union Berlin": "Union Berlin",
+    "SV Werder Bremen": "Werder Bremen",
+    "TSG Hoffenheim": "Hoffenheim",
+    "1. FC Heidenheim 1846": "Heidenheim",
+    "FC St. Pauli": "St Pauli",
+    "Paris Saint-Germain": "Paris SG",
+    "Olympique de Marseille": "Marseille",
+    "Olympique Lyonnais": "Lyon",
+    "AS Monaco": "Monaco",
+    "LOSC Lille": "Lille",
+    "OGC Nice": "Nice",
+    "RC Lens": "Lens",
+    "Stade Rennais": "Rennes",
+    "Stade Brestois 29": "Brest",
+    "RC Strasbourg Alsace": "Strasbourg",
+    "FC Nantes": "Nantes",
+    "Toulouse FC": "Toulouse",
+    "AJ Auxerre": "Auxerre",
+    "Angers SCO": "Angers",
+    "Le Havre AC": "Le Havre",
+    "AS Saint-Étienne": "St Etienne",
+    "Montpellier HSC": "Montpellier",
+    "Stade de Reims": "Reims"
+  };
 
-    function renderFootball1HCard(g) {
-      const prob = Number(g.ht_draw_prob || 0);
-      const confClass = prob >= 55 ? "HIGH" : prob >= 47 ? "MED" : "LOW";
-      const kickoffText = formatKickoff(g.kickoff_utc);
-      return `
-        <div class="card">
-          <div class="top">
-            <span class="badge">${g.competition} • 1H DRAW</span>
-            <span class="badge ${confClass}">${prob}% DRAW</span>
-          </div>
-          <div class="match">${g.home} vs ${g.away}</div>
-          <div class="row">
-            <span>Exp 1H Goals: <strong>${g.exp_1h_home_goals}</strong> – <strong>${g.exp_1h_away_goals}</strong></span>
-            <span class="pill EVEN">${kickoffText}</span>
-          </div>
-          <div class="pick">Direct Pick: 1H Draw (${prob}%)</div>
-        </div>
-      `;
-    }
+  function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
+    if (!isoStr) return true;
+    const ms = Date.parse(isoStr);
+    if (Number.isNaN(ms)) return true;
+    const now = Date.now();
+    const limit = now + days * 24 * 60 * 60 * 1000;
+    return ms >= (now - GRACE_MS) && ms <= limit;
+  }
 
-    function render() {
-      const box = document.getElementById("cards");
+  function getStartTime(card) {
+    return card.kickoff_utc || card.tipoff_utc || card.start_time || "";
+  }
 
-      if (currentLeague === "1H_DRAWS") {
-        if (!football1HCards.length) {
-          box.innerHTML = `<div class="card">No high-probability 1H draw games queued right now.</div>`;
-          return;
-        }
-        box.innerHTML = football1HCards.map(renderFootball1HCard).join("");
-        return;
-      }
+  function getTeamRating(name) {
+    const clean = TEAM_ALIASES[name] || name;
+    return teamRatings[clean] || null;
+  }
 
-      if (currentLeague === "ALL") {
-        const fbHtml = football1HCards.map(renderFootball1HCard).join("");
-        const bbHtml = hoopCards.map(renderBasketballCard).join("");
-        if (!fbHtml && !bbHtml) {
-          box.innerHTML = `<div class="card">No upcoming games queued.</div>`;
-          return;
-        }
-        box.innerHTML = fbHtml + bbHtml;
-        return;
-      }
-
-                      const normalizeLg = val =>
-        String(val || "")
-          .trim()
-          .toUpperCase()
-          .replace(/EUROULEAGUE/g, "EUROLEAGUE");
-
-      const list = hoopCards.filter(
-        c => normalizeLg(c.league) === normalizeLg(currentLeague)
-      );
-      
-            if (!list.length) {
-        const leaguesFound = [...new Set(hoopCards.map(x => String(x.league || "")))].join(", ") || "none";
-        box.innerHTML = `<div class="card">No upcoming games queued for [${currentLeague}] (loaded: ${hoopCards.length}, leagues: [${leaguesFound}]).</div>`;
-        return;
-            }
-      
-      
-      
-      box.innerHTML = list.map(renderBasketballCard).join("");
-    }
-
-    document.getElementById("tabs").addEventListener("click", e => {
-      if (!e.target.classList.contains("tab")) return;
-      document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-      e.target.classList.add("active");
-      currentLeague = e.target.dataset.lg;
-      render();
+  function formatKickoff(isoStr) {
+    if (!isoStr) return "";
+    const d = new Date(isoStr);
+    if (isNaN(d.getTime())) return isoStr;
+    return d.toLocaleString([], {
+      weekday: "short",
+      month: "short",
+      day: "numeric",
+      hour: "2-digit",
+      minute: "2-digit"
     });
+  }
 
-    const cacheBust = "?v=" + Date.now();
+  function renderTrackerBar() {
+    const bar = document.getElementById("tracker");
+    if (!trackerStats) {
+      bar.innerHTML = "";
+      return;
+    }
+    const { total_graded, wins, losses, hit_rate, high_conf_graded, high_conf_hit_rate, pending_count } = trackerStats;
+    const recordText = total_graded > 0
+      ? `${wins}W–${losses}L (${hit_rate}%)`
+      : `0 graded yet`;
+    const hcText = high_conf_graded > 0
+      ? `${high_conf_hit_rate}%`
+      : `—`;
 
-    Promise.allSettled([
-      fetch("projections.json" + cacheBust).then(r => r.ok ? r.json() : null),
-      fetch("football_1h_projections.json" + cacheBust).then(r => r.ok ? r.json() : [])
-    ]).then(([hoopsRes, fbRes]) => {
-      let updatedLabel = "";
+    bar.innerHTML = `
+      <div class="stat-chip verified">1H Draw Record: <strong>${recordText}</strong></div>
+      <div class="stat-chip">50%+ Tier: <strong>${hcText}</strong></div>
+      <div class="stat-chip">Active Queue: <strong>${pending_count || 0}</strong></div>
+    `;
+  }
 
-      if (hoopsRes.status === "fulfilled" && hoopsRes.value) {
-        const data = hoopsRes.value;
-        hoopCards = data.cards || (Array.isArray(data) ? data : []);
-        if (data.updated_utc) {
-          updatedLabel = "Auto-updated: " + data.updated_utc;
-        }
+  function renderBasketballCard(c) {
+    const timeLabel = formatKickoff(getStartTime(c));
+    return `
+      <div class="card">
+        <div class="top">
+          <span class="badge">${c.league}</span>
+          <span class="badge ${c.confidence}">CONF: ${c.confidence}</span>
+        </div>
+        <div class="match">${c.home_team} vs ${c.away_team}</div>
+        <div class="row">
+          <span>1H Proj: <strong>${c.proj_1h}</strong> (Line: ${c.line_1h})</span>
+          <span class="pill ${c.signal}">${c.signal}</span>
+        </div>
+        <div class="row">
+          <span>FT Total: <strong>${c.ft_total}</strong> (${c.ft_home} / ${c.ft_away})</span>
+          <span class="pill ${c.ft_lean}">${c.ft_lean}</span>
+        </div>
+        <div class="pick">
+          <span>Direct Pick: ${c.pick}</span>
+          ${timeLabel ? `<span class="tap-hint">${timeLabel}</span>` : ""}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderFootball1HCard(g) {
+    const prob = Number(g.ht_draw_prob || 0);
+    const confClass = prob >= 55 ? "HIGH" : prob >= 47 ? "MED" : "LOW";
+    const kickoffText = formatKickoff(g.kickoff_utc);
+    const total1HXg = (Number(g.exp_1h_home_goals || 0) + Number(g.exp_1h_away_goals || 0)).toFixed(2);
+
+    const hRat = getTeamRating(g.home);
+    const aRat = getTeamRating(g.away);
+
+    const homeMetrics = hRat
+      ? `Att ${hRat.home_att_1h}x • Def ${hRat.home_def_1h}x`
+      : `League baseline (1.00x)`;
+    const awayMetrics = aRat
+      ? `Att ${aRat.away_att_1h}x • Def ${aRat.away_def_1h}x`
+      : `League baseline (1.00x)`;
+
+    let edgeReason = `Combined 1H expected goals sit at just <strong>${total1HXg}</strong>, keeping 0–0 and 1–1 halftime scorelines heavily favored.`;
+    if (hRat && aRat && (hRat.home_att_1h < 0.9 || aRat.away_att_1h < 0.9)) {
+      edgeReason += ` Slow first-half attacking tempo (${g.home} ${hRat.home_att_1h}x home 1H attack, ${g.away} ${aRat.away_att_1h}x away 1H attack) suppresses early breakthroughs.`;
+    }
+
+    return `
+      <div class="card expandable" onclick="this.classList.toggle('open')">
+        <div class="top">
+          <span class="badge">${g.competition} • 1H DRAW</span>
+          <span class="badge ${confClass}">${prob}% DRAW</span>
+        </div>
+        <div class="match">${g.home} vs ${g.away}</div>
+        <div class="row">
+          <span>Exp 1H Goals: <strong>${g.exp_1h_home_goals}</strong> – <strong>${g.exp_1h_away_goals}</strong></span>
+          <span class="pill EVEN">${kickoffText}</span>
+        </div>
+        <div class="pick">
+          <span>Direct Pick: 1H Draw (${prob}%)</span>
+          <span class="tap-hint">Tap for stats ▾</span>
+        </div>
+        <div class="details">
+          <div class="stat-grid">
+            <div class="stat-box">
+              <div class="stat-box-title">${g.home} (Home 1H)</div>
+              <div class="stat-box-val">${homeMetrics}</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box-title">${g.away} (Away 1H)</div>
+              <div class="stat-box-val">${awayMetrics}</div>
+            </div>
+          </div>
+          <div class="reason-note">${edgeReason}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderResultCard(r) {
+    const kickoffText = formatKickoff(r.kickoff_utc);
+    const status = r.status || "PENDING";
+    return `
+      <div class="card">
+        <div class="top">
+          <span class="badge">${r.competition} • 1H DRAW</span>
+          <span class="badge ${status}">${status}</span>
+        </div>
+        <div class="match">${r.home} vs ${r.away}</div>
+        <div class="row">
+          <span>HT Score: <strong>${r.ht_score || "—"}</strong> (FT: ${r.ft_score || "—"})</span>
+          <span class="pill EVEN">${kickoffText}</span>
+        </div>
+        <div class="pick">Model Pick: 1H Draw (${r.ht_draw_prob}%)</div>
+      </div>
+    `;
+  }
+
+  function render() {
+    const box = document.getElementById("cards");
+    const upcomingFb = football1HCards.filter(g => isWithinNextDays(getStartTime(g), WINDOW_DAYS));
+    const upcomingHoops = hoopCards.filter(c => isWithinNextDays(getStartTime(c), WINDOW_DAYS));
+
+    if (currentLeague === "RESULTS") {
+      const results = (trackerStats && trackerStats.recent_results) || [];
+      if (!results.length) {
+        box.innerHTML = `<div class="card">No graded 1H draw matches yet—results will appear here automatically once queued matches finish.</div>`;
+        return;
       }
+      box.innerHTML = results.map(renderResultCard).join("");
+      return;
+    }
 
-      if (fbRes.status === "fulfilled" && Array.isArray(fbRes.value)) {
-        football1HCards = fbRes.value;
+    if (currentLeague === "1H_DRAWS") {
+      if (!upcomingFb.length) {
+        box.innerHTML = `<div class="card">No 1H draw picks in the next ${WINDOW_DAYS} days.</div>`;
+        return;
       }
+      box.innerHTML = upcomingFb.map(renderFootball1HCard).join("");
+      return;
+    }
 
-      if (!updatedLabel) {
-        updatedLabel = football1HCards.length || hoopCards.length
-          ? "Live projections loaded"
-          : "Waiting for projections run...";
+    if (currentLeague === "ALL") {
+      const fbHtml = upcomingFb.map(renderFootball1HCard).join("");
+      const bbHtml = upcomingHoops.map(renderBasketballCard).join("");
+      if (!fbHtml && !bbHtml) {
+        box.innerHTML = `<div class="card">No upcoming games in the next ${WINDOW_DAYS} days.</div>`;
+        return;
       }
+      box.innerHTML = fbHtml + bbHtml;
+      return;
+    }
 
-      document.getElementById("updated").textContent = updatedLabel;
-      render();
-    });
-    </script>
-    
+    const normalizeLg = val =>
+      String(val || "")
+        .trim()
+        .toUpperCase()
+        .replace(/EUROULEAGUE/g, "EUROLEAGUE");
+
+    const list = upcomingHoops.filter(
+      c => normalizeLg(c.league) === normalizeLg(currentLeague)
+    );
+
+    if (!list.length) {
+      box.innerHTML = `<div class="card">No upcoming ${currentLeague} games in the next ${WINDOW_DAYS} days.</div>`;
+      return;
+    }
+
+    box.innerHTML = list.map(renderBasketballCard).join("");
+  }
+
+  document.getElementById("tabs").addEventListener("click", e => {
+    if (!e.target.classList.contains("tab")) return;
+    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+    e.target.classList.add("active");
+    currentLeague = e.target.dataset.lg;
+    render();
+  });
+
+  const cacheBust = "?v=" + Date.now();
+
+  Promise.allSettled([
+    fetch("projections.json" + cacheBust).then(r => r.ok ? r.json() : null),
+    fetch("football_1h_projections.json" + cacheBust).then(r => r.ok ? r.json() : []),
+    fetch("team_1h_ratings.json" + cacheBust).then(r => r.ok ? r.json() : {}),
+    fetch("stats.json" + cacheBust).then(r => r.ok ? r.json() : null)
+  ]).then(([hoopsRes, fbRes, ratingsRes, statsRes]) => {
+    let updatedLabel = "";
+
+    if (hoopsRes.status === "fulfilled" && hoopsRes.value) {
+      const data = hoopsRes.value;
+      hoopCards = data.cards || (Array.isArray(data) ? data : []);
+      if (data.updated_utc) {
+        updatedLabel = "Auto-updated: " + data.updated_utc;
+      }
+    }
+
+    if (fbRes.status === "fulfilled" && Array.isArray(fbRes.value)) {
+      football1HCards = fbRes.value;
+    }
+
+    if (ratingsRes.status === "fulfilled" && ratingsRes.value) {
+      teamRatings = ratingsRes.value;
+    }
+
+    if (statsRes.status === "fulfilled" && statsRes.value) {
+      trackerStats = statsRes.value;
+    }
+
+    const baseLabel = updatedLabel || (football1HCards.length || hoopCards.length
+      ? "Live projections loaded"
+      : "Waiting for projections run...");
+    document.getElementById("updated").textContent = `${baseLabel} • Showing next ${WINDOW_DAYS} days`;
+    renderTrackerBar();
+    render();
+  });
+  </script>
+</body>
+</html>
