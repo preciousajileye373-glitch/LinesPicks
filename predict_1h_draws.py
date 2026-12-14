@@ -1,6 +1,7 @@
 import datetime
 import json
 import math
+import unicodedata
 import urllib.request
 import pandas as pd
 
@@ -10,6 +11,11 @@ HISTORICAL_LEAGUES = {
     "Serie A": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
     "Bundesliga": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
     "Ligue 1": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    "Championship": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    "Segunda Division": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+    "Serie B": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+    "2. Bundesliga": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+    "Ligue 2": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
 }
 
 FIXTURE_SOURCES = {
@@ -39,6 +45,24 @@ MIN_1H_XG = 0.14
 PRIOR_WEIGHT = 4.0
 
 TEAM_ALIASES = {
+    "Hull City": "Hull",
+    "Cardiff City": "Cardiff",
+    "Swansea City": "Swansea",
+    "Stoke City": "Stoke",
+    "Norwich City": "Norwich",
+    "Coventry City": "Coventry",
+    "Bristol City": "Bristol City",
+    "Birmingham City": "Birmingham",
+    "Sheffield United": "Sheffield United",
+    "Sheffield Wednesday": "Sheffield Weds",
+    "West Bromwich Albion": "West Brom",
+    "Queens Park Rangers": "QPR",
+    "Blackburn Rovers": "Blackburn",
+    "Preston North End": "Preston",
+    "Luton Town": "Luton",
+    "Burnley FC": "Burnley",
+    "Sunderland AFC": "Sunderland",
+    "Middlesbrough FC": "Middlesbrough",
     "Brighton & Hove Albion": "Brighton",
     "Brighton and Hove Albion": "Brighton",
     "Manchester United": "Man United",
@@ -59,6 +83,7 @@ TEAM_ALIASES = {
     "AS Roma": "Roma",
     "SS Lazio": "Lazio",
     "Hellas Verona": "Verona",
+    "AC Monza": "Monza",
     "Atlético Madrid": "Ath Madrid",
     "Atletico Madrid": "Ath Madrid",
     "Athletic Club": "Ath Bilbao",
@@ -107,8 +132,20 @@ TEAM_ALIASES = {
 }
 
 
+def strip_accents_lower(text):
+    normalized = unicodedata.normalize("NFD", str(text or ""))
+    without_marks = "".join(ch for ch in normalized if unicodedata.category(ch) != "Mn")
+    return " ".join(without_marks.lower().split())
+
+
+NORMALIZED_ALIASES = {strip_accents_lower(k): v for k, v in TEAM_ALIASES.items()}
+
+
 def normalize_team(name):
-    return TEAM_ALIASES.get(name.strip(), name.strip())
+    cleaned = " ".join(str(name or "").split())
+    if not cleaned:
+        return ""
+    return NORMALIZED_ALIASES.get(strip_accents_lower(cleaned), cleaned)
 
 
 def smooth_rate(raw_sum, count, baseline_avg, prior_weight=PRIOR_WEIGHT):
@@ -139,8 +176,15 @@ def build_ratings():
     league_averages = {}
 
     for league_name, url in HISTORICAL_LEAGUES.items():
-        df = pd.read_csv(url)
+        try:
+            df = pd.read_csv(url)
+        except Exception as e:
+            print(f"Warning: could not load {league_name} CSV ({url}): {e}")
+            continue
+
         df = df.dropna(subset=["HomeTeam", "AwayTeam", "HTHG", "HTAG"])
+        if df.empty:
+            continue
 
         avg_home_1h = float(df["HTHG"].mean())
         avg_away_1h = float(df["HTAG"].mean())
@@ -171,8 +215,12 @@ def build_ratings():
                 "away_def_1h": round(away_def, 3),
             }
 
-    overall_home_1h = sum(v["avg_home_1h"] for v in league_averages.values()) / len(league_averages)
-    overall_away_1h = sum(v["avg_away_1h"] for v in league_averages.values()) / len(league_averages)
+    if league_averages:
+        overall_home_1h = sum(v["avg_home_1h"] for v in league_averages.values()) / len(league_averages)
+        overall_away_1h = sum(v["avg_away_1h"] for v in league_averages.values()) / len(league_averages)
+    else:
+        overall_home_1h, overall_away_1h = 0.65, 0.50
+
     return team_stats, overall_home_1h, overall_away_1h
 
 
@@ -286,4 +334,4 @@ def run_model():
 
 if __name__ == "__main__":
     run_model()
-            
+                           
