@@ -520,6 +520,32 @@
     "ft_score": null
   },
   {
+    "id": "2026-12-17|Ajax Amsterdam|Getafe",
+    "competition": "Conference League",
+    "kickoff_utc": "2026-12-17T20:00Z",
+    "home": "Ajax Amsterdam",
+    "away": "Getafe",
+    "ht_draw_prob": 42.7,
+    "exp_1h_home_goals": 0.85,
+    "exp_1h_away_goals": 0.2,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2026-12-17|AS Monaco|Lincoln Red Imps",
+    "competition": "Conference League",
+    "kickoff_utc": "2026-12-17T20:00Z",
+    "home": "AS Monaco",
+    "away": "Lincoln Red Imps",
+    "ht_draw_prob": 42.2,
+    "exp_1h_home_goals": 0.77,
+    "exp_1h_away_goals": 0.53,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-14|Hull City|Tottenham Hotspur",
     "competition": "Premier League",
     "kickoff_utc": "2026-12-14T20:00Z",
