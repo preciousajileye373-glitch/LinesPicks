@@ -6,16 +6,70 @@ import urllib.request
 import pandas as pd
 
 HISTORICAL_LEAGUES = {
-    "Premier League": "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
-    "La Liga": "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
-    "Serie A": "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
-    "Bundesliga": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
-    "Ligue 1": "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
-    "Championship": "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
-    "Segunda Division": "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
-    "Serie B": "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
-    "2. Bundesliga": "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
-    "Ligue 2": "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+    "Premier League": [
+        "https://www.football-data.co.uk/mmz4281/2526/E0.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/E0.csv",
+    ],
+    "La Liga": [
+        "https://www.football-data.co.uk/mmz4281/2526/SP1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/SP1.csv",
+    ],
+    "Serie A": [
+        "https://www.football-data.co.uk/mmz4281/2526/I1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/I1.csv",
+    ],
+    "Bundesliga": [
+        "https://www.football-data.co.uk/mmz4281/2526/D1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
+    ],
+    "Ligue 1": [
+        "https://www.football-data.co.uk/mmz4281/2526/F1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/F1.csv",
+    ],
+    "Eredivisie": [
+        "https://www.football-data.co.uk/mmz4281/2526/N1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/N1.csv",
+    ],
+    "Primeira Liga": [
+        "https://www.football-data.co.uk/mmz4281/2526/P1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/P1.csv",
+    ],
+    "Belgian Pro League": [
+        "https://www.football-data.co.uk/mmz4281/2526/B1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/B1.csv",
+    ],
+    "Turkish Super Lig": [
+        "https://www.football-data.co.uk/mmz4281/2526/T1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/T1.csv",
+    ],
+    "Scottish Premiership": [
+        "https://www.football-data.co.uk/mmz4281/2526/SC0.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/SC0.csv",
+    ],
+    "Super League Greece": [
+        "https://www.football-data.co.uk/mmz4281/2526/G1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/G1.csv",
+    ],
+    "Championship": [
+        "https://www.football-data.co.uk/mmz4281/2526/E1.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/E1.csv",
+    ],
+    "Segunda Division": [
+        "https://www.football-data.co.uk/mmz4281/2526/SP2.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/SP2.csv",
+    ],
+    "Serie B": [
+        "https://www.football-data.co.uk/mmz4281/2526/I2.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/I2.csv",
+    ],
+    "2. Bundesliga": [
+        "https://www.football-data.co.uk/mmz4281/2526/D2.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/D2.csv",
+    ],
+    "Ligue 2": [
+        "https://www.football-data.co.uk/mmz4281/2526/F2.csv",
+        "https://www.football-data.co.uk/mmz4281/2627/F2.csv",
+    ],
 }
 
 FIXTURE_SOURCES = {
@@ -45,6 +99,7 @@ MIN_1H_XG = 0.14
 PRIOR_WEIGHT = 4.0
 
 TEAM_ALIASES = {
+    # England
     "Hull City": "Hull",
     "Cardiff City": "Cardiff",
     "Swansea City": "Swansea",
@@ -76,6 +131,7 @@ TEAM_ALIASES = {
     "Leeds United": "Leeds",
     "Leicester City": "Leicester",
     "Ipswich Town": "Ipswich",
+    # Italy
     "Atalanta BC": "Atalanta",
     "AC Milan": "Milan",
     "Inter Milan": "Inter",
@@ -84,6 +140,7 @@ TEAM_ALIASES = {
     "SS Lazio": "Lazio",
     "Hellas Verona": "Verona",
     "AC Monza": "Monza",
+    # Spain
     "Atlético Madrid": "Ath Madrid",
     "Atletico Madrid": "Ath Madrid",
     "Athletic Club": "Ath Bilbao",
@@ -95,6 +152,7 @@ TEAM_ALIASES = {
     "Deportivo Alavés": "Alaves",
     "RCD Espanyol": "Espanol",
     "RCD Mallorca": "Mallorca",
+    # Germany
     "Bayern Munich": "Bayern Munich",
     "Borussia Dortmund": "Dortmund",
     "Bayer Leverkusen": "Leverkusen",
@@ -111,6 +169,7 @@ TEAM_ALIASES = {
     "TSG Hoffenheim": "Hoffenheim",
     "1. FC Heidenheim 1846": "Heidenheim",
     "FC St. Pauli": "St Pauli",
+    # France
     "Paris Saint-Germain": "Paris SG",
     "Olympique de Marseille": "Marseille",
     "Olympique Lyonnais": "Lyon",
@@ -129,6 +188,61 @@ TEAM_ALIASES = {
     "AS Saint-Étienne": "St Etienne",
     "Montpellier HSC": "Montpellier",
     "Stade de Reims": "Reims",
+    # Netherlands, Portugal, Belgium, Turkey, Scotland, Greece
+    "Ajax Amsterdam": "Ajax",
+    "AFC Ajax": "Ajax",
+    "PSV Eindhoven": "PSV",
+    "Feyenoord Rotterdam": "Feyenoord",
+    "AZ Alkmaar": "AZ Alkmaar",
+    "FC Twente": "Twente",
+    "FC Utrecht": "Utrecht",
+    "Go Ahead Eagles": "Go Ahead Eagles",
+    "FC Porto": "Porto",
+    "Sporting CP": "Sp Lisbon",
+    "Sporting Lisbon": "Sp Lisbon",
+    "SL Benfica": "Benfica",
+    "SC Braga": "Sp Braga",
+    "Vitória SC": "Guimaraes",
+    "Vitoria Guimaraes": "Guimaraes",
+    "Club Brugge KV": "Club Brugge",
+    "RSC Anderlecht": "Anderlecht",
+    "Union Saint-Gilloise": "St. Gilloise",
+    "Royale Union Saint-Gilloise": "St. Gilloise",
+    "KAA Gent": "Gent",
+    "KRC Genk": "Genk",
+    "Standard Liège": "Standard",
+    "Galatasaray SK": "Galatasaray",
+    "Fenerbahçe SK": "Fenerbahce",
+    "Fenerbahce": "Fenerbahce",
+    "Beşiktaş JK": "Besiktas",
+    "Besiktas": "Besiktas",
+    "Trabzonspor": "Trabzonspor",
+    "İstanbul Başakşehir": "Buyuksehyr",
+    "Celtic FC": "Celtic",
+    "Rangers FC": "Rangers",
+    "Heart of Midlothian": "Hearts",
+    "Aberdeen FC": "Aberdeen",
+    "Olympiacos FC": "Olympiakos",
+    "Olympiacos": "Olympiakos",
+    "Panathinaikos FC": "Panathinaikos",
+    "PAOK FC": "PAOK",
+    "PAOK Salonika": "PAOK",
+    "AEK Athens": "AEK",
+    "AEK Athens FC": "AEK",
+}
+
+TOP_TIER_LEAGUES = {
+    "Premier League",
+    "La Liga",
+    "Serie A",
+    "Bundesliga",
+    "Ligue 1",
+    "Eredivisie",
+    "Primeira Liga",
+    "Belgian Pro League",
+    "Turkish Super Lig",
+    "Scottish Premiership",
+    "Super League Greece",
 }
 
 
@@ -175,16 +289,21 @@ def build_ratings():
     team_stats = {}
     league_averages = {}
 
-    for league_name, url in HISTORICAL_LEAGUES.items():
-        try:
-            df = pd.read_csv(url)
-        except Exception as e:
-            print(f"Warning: could not load {league_name} CSV ({url}): {e}")
+    for league_name, urls in HISTORICAL_LEAGUES.items():
+        frames = []
+        for url in urls:
+            try:
+                part = pd.read_csv(url)
+                part = part.dropna(subset=["HomeTeam", "AwayTeam", "HTHG", "HTAG"])
+                if not part.empty:
+                    frames.append(part)
+            except Exception as e:
+                print(f"Warning: could not load {league_name} CSV ({url}): {e}")
+
+        if not frames:
             continue
 
-        df = df.dropna(subset=["HomeTeam", "AwayTeam", "HTHG", "HTAG"])
-        if df.empty:
-            continue
+        df = pd.concat(frames, ignore_index=True)
 
         avg_home_1h = float(df["HTHG"].mean())
         avg_away_1h = float(df["HTAG"].mean())
@@ -206,6 +325,9 @@ def build_ratings():
             home_def = smooth_rate(float(home_games["HTAG"].sum()), h_count, avg_away_1h)
             away_att = smooth_rate(float(away_games["HTAG"].sum()), a_count, avg_away_1h)
             away_def = smooth_rate(float(away_games["HTHG"].sum()), a_count, avg_home_1h)
+
+            if clean_name in team_stats and team_stats[clean_name]["league"] in TOP_TIER_LEAGUES:
+                continue
 
             team_stats[clean_name] = {
                 "league": league_name,
@@ -326,12 +448,4 @@ def run_model():
     with open("team_1h_ratings.json", "w", encoding="utf-8") as f:
         json.dump(team_stats, f, indent=2, ensure_ascii=False)
 
-    with open("football_1h_projections.json", "w", encoding="utf-8") as f:
-        json.dump(high_prob_picks, f, indent=2, ensure_ascii=False)
-
-    print(f"Scanned {len(fixtures)} upcoming matches -> kept {len(high_prob_picks)} high-probability 1H draws (>= {MIN_DRAW_PROB}%).")
-
-
-if __name__ == "__main__":
-    run_model()
-                           
+    with open("football_1h_
