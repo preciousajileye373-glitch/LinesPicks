@@ -448,4 +448,11 @@ def run_model():
     with open("team_1h_ratings.json", "w", encoding="utf-8") as f:
         json.dump(team_stats, f, indent=2, ensure_ascii=False)
 
-    with open("football_1h_
+    with open("football_1h_projections.json", "w", encoding="utf-8") as f:
+        json.dump(high_prob_picks, f, indent=2, ensure_ascii=False)
+
+    print(f"Scanned {len(fixtures)} upcoming matches -> kept {len(high_prob_picks)} high-probability 1H draws (>= {MIN_DRAW_PROB}%).")
+
+
+if __name__ == "__main__":
+    run_model()
