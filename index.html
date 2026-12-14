@@ -238,7 +238,7 @@
 
   <script>
   const WINDOW_DAYS = 4;
-  const GRACE_MS = 2 * 60 * 60 * 1000; // keep matches started within last 2h
+  const GRACE_MS = 2 * 60 * 60 * 1000;
 
   let hoopCards = [];
   let football1HCards = [];
@@ -247,6 +247,25 @@
   let currentLeague = "ALL";
 
   const TEAM_ALIASES = {
+    // England
+    "Hull City": "Hull",
+    "Cardiff City": "Cardiff",
+    "Swansea City": "Swansea",
+    "Stoke City": "Stoke",
+    "Norwich City": "Norwich",
+    "Coventry City": "Coventry",
+    "Bristol City": "Bristol City",
+    "Birmingham City": "Birmingham",
+    "Sheffield United": "Sheffield United",
+    "Sheffield Wednesday": "Sheffield Weds",
+    "West Bromwich Albion": "West Brom",
+    "Queens Park Rangers": "QPR",
+    "Blackburn Rovers": "Blackburn",
+    "Preston North End": "Preston",
+    "Luton Town": "Luton",
+    "Burnley FC": "Burnley",
+    "Sunderland AFC": "Sunderland",
+    "Middlesbrough FC": "Middlesbrough",
     "Brighton & Hove Albion": "Brighton",
     "Brighton and Hove Albion": "Brighton",
     "Manchester United": "Man United",
@@ -260,6 +279,7 @@
     "Leeds United": "Leeds",
     "Leicester City": "Leicester",
     "Ipswich Town": "Ipswich",
+    // Italy
     "Atalanta BC": "Atalanta",
     "AC Milan": "Milan",
     "Inter Milan": "Inter",
@@ -267,6 +287,8 @@
     "AS Roma": "Roma",
     "SS Lazio": "Lazio",
     "Hellas Verona": "Verona",
+    "AC Monza": "Monza",
+    // Spain
     "Atlético Madrid": "Ath Madrid",
     "Atletico Madrid": "Ath Madrid",
     "Athletic Club": "Ath Bilbao",
@@ -278,8 +300,11 @@
     "Deportivo Alavés": "Alaves",
     "RCD Espanyol": "Espanol",
     "RCD Mallorca": "Mallorca",
+    // Germany
+    "Bayern Munich": "Bayern Munich",
     "Borussia Dortmund": "Dortmund",
     "Bayer Leverkusen": "Leverkusen",
+    "RB Leipzig": "RB Leipzig",
     "Eintracht Frankfurt": "Ein Frankfurt",
     "VfB Stuttgart": "Stuttgart",
     "SC Freiburg": "Freiburg",
@@ -292,6 +317,7 @@
     "TSG Hoffenheim": "Hoffenheim",
     "1. FC Heidenheim 1846": "Heidenheim",
     "FC St. Pauli": "St Pauli",
+    // France
     "Paris Saint-Germain": "Paris SG",
     "Olympique de Marseille": "Marseille",
     "Olympique Lyonnais": "Lyon",
@@ -309,292 +335,43 @@
     "Le Havre AC": "Le Havre",
     "AS Saint-Étienne": "St Etienne",
     "Montpellier HSC": "Montpellier",
-    "Stade de Reims": "Reims"
-  };
-
-  let normalizedAliases = {};
-  let normalizedRatings = {};
-
-  function normalizeTeamKey(name) {
-    return String(name || "")
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-
-  function rebuildRatingLookups() {
-    normalizedAliases = {};
-    for (const [alias, canonical] of Object.entries(TEAM_ALIASES)) {
-      normalizedAliases[normalizeTeamKey(alias)] = canonical;
-    }
-
-    normalizedRatings = {};
-    for (const [teamName, ratingObj] of Object.entries(teamRatings || {})) {
-      normalizedRatings[normalizeTeamKey(teamName)] = ratingObj;
-    }
-  }
-
-  function isWithinNextDays(isoStr, days = WINDOW_DAYS) {
-    if (!isoStr) return true;
-    const ms = Date.parse(isoStr);
-    if (Number.isNaN(ms)) return true;
-    const now = Date.now();
-    const limit = now + days * 24 * 60 * 60 * 1000;
-    return ms >= (now - GRACE_MS) && ms <= limit;
-  }
-
-  function getStartTime(card) {
-    return card.kickoff_utc || card.tipoff_utc || card.start_time || "";
-  }
-
-  function getTeamRating(name) {
-    const key = normalizeTeamKey(name);
-    if (!key) return null;
-
-    const aliased = normalizedAliases[key] || name;
-    const aliasedKey = normalizeTeamKey(aliased);
-
-    return (
-      teamRatings[aliased] ||
-      teamRatings[name] ||
-      normalizedRatings[aliasedKey] ||
-      normalizedRatings[key] ||
-      null
-    );
-  }
-
-  function formatKickoff(isoStr) {
-    if (!isoStr) return "";
-    const d = new Date(isoStr);
-    if (isNaN(d.getTime())) return isoStr;
-    return d.toLocaleString([], {
-      weekday: "short",
-      month: "short",
-      day: "numeric",
-      hour: "2-digit",
-      minute: "2-digit"
-    });
-  }
-
-  function renderTrackerBar() {
-    const bar = document.getElementById("tracker");
-    if (!trackerStats) {
-      bar.innerHTML = "";
-      return;
-    }
-    const { total_graded, wins, losses, hit_rate, high_conf_graded, high_conf_hit_rate, pending_count } = trackerStats;
-    const recordText = total_graded > 0
-      ? `${wins}W–${losses}L (${hit_rate}%)`
-      : `0 graded yet`;
-    const hcText = high_conf_graded > 0
-      ? `${high_conf_hit_rate}%`
-      : `—`;
-
-    bar.innerHTML = `
-      <div class="stat-chip verified">1H Draw Record: <strong>${recordText}</strong></div>
-      <div class="stat-chip">50%+ Tier: <strong>${hcText}</strong></div>
-      <div class="stat-chip">Active Queue: <strong>${pending_count || 0}</strong></div>
-    `;
-  }
-
-  function renderBasketballCard(c) {
-    const timeLabel = formatKickoff(getStartTime(c));
-    return `
-      <div class="card">
-        <div class="top">
-          <span class="badge">${c.league}</span>
-          <span class="badge ${c.confidence}">CONF: ${c.confidence}</span>
-        </div>
-        <div class="match">${c.home_team} vs ${c.away_team}</div>
-        <div class="row">
-          <span>1H Proj: <strong>${c.proj_1h}</strong> (Line: ${c.line_1h})</span>
-          <span class="pill ${c.signal}">${c.signal}</span>
-        </div>
-        <div class="row">
-          <span>FT Total: <strong>${c.ft_total}</strong> (${c.ft_home} / ${c.ft_away})</span>
-          <span class="pill ${c.ft_lean}">${c.ft_lean}</span>
-        </div>
-        <div class="pick">
-          <span>Direct Pick: ${c.pick}</span>
-          ${timeLabel ? `<span class="tap-hint">${timeLabel}</span>` : ""}
-        </div>
-      </div>
-    `;
-  }
-
-  function renderFootball1HCard(g) {
-    const prob = Number(g.ht_draw_prob || 0);
-    const confClass = prob >= 55 ? "HIGH" : prob >= 47 ? "MED" : "LOW";
-    const kickoffText = formatKickoff(g.kickoff_utc);
-    const total1HXg = (Number(g.exp_1h_home_goals || 0) + Number(g.exp_1h_away_goals || 0)).toFixed(2);
-
-    const hRat = getTeamRating(g.home);
-    const aRat = getTeamRating(g.away);
-
-    const homeMetrics = hRat
-      ? `Att ${hRat.home_att_1h}x • Def ${hRat.home_def_1h}x`
-      : `League baseline (1.00x)`;
-    const awayMetrics = aRat
-      ? `Att ${aRat.away_att_1h}x • Def ${aRat.away_def_1h}x`
-      : `League baseline (1.00x)`;
-
-    let edgeReason = `Combined 1H expected goals sit at just <strong>${total1HXg}</strong>, keeping 0–0 and 1–1 halftime scorelines heavily favored.`;
-    if (hRat && aRat && (hRat.home_att_1h < 0.9 || aRat.away_att_1h < 0.9)) {
-      edgeReason += ` Slow first-half attacking tempo (${g.home} ${hRat.home_att_1h}x home 1H attack, ${g.away} ${aRat.away_att_1h}x away 1H attack) suppresses early breakthroughs.`;
-    }
-
-    return `
-      <div class="card expandable" onclick="this.classList.toggle('open')">
-        <div class="top">
-          <span class="badge">${g.competition} • 1H DRAW</span>
-          <span class="badge ${confClass}">${prob}% DRAW</span>
-        </div>
-        <div class="match">${g.home} vs ${g.away}</div>
-        <div class="row">
-          <span>Exp 1H Goals: <strong>${g.exp_1h_home_goals}</strong> – <strong>${g.exp_1h_away_goals}</strong></span>
-          <span class="pill EVEN">${kickoffText}</span>
-        </div>
-        <div class="pick">
-          <span>Direct Pick: 1H Draw (${prob}%)</span>
-          <span class="tap-hint">Tap for stats ▾</span>
-        </div>
-        <div class="details">
-          <div class="stat-grid">
-            <div class="stat-box">
-              <div class="stat-box-title">${g.home} (Home 1H)</div>
-              <div class="stat-box-val">${homeMetrics}</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-box-title">${g.away} (Away 1H)</div>
-              <div class="stat-box-val">${awayMetrics}</div>
-            </div>
-          </div>
-          <div class="reason-note">${edgeReason}</div>
-        </div>
-      </div>
-    `;
-  }
-
-  function renderResultCard(r) {
-    const kickoffText = formatKickoff(r.kickoff_utc);
-    const status = r.status || "PENDING";
-    return `
-      <div class="card">
-        <div class="top">
-          <span class="badge">${r.competition} • 1H DRAW</span>
-          <span class="badge ${status}">${status}</span>
-        </div>
-        <div class="match">${r.home} vs ${r.away}</div>
-        <div class="row">
-          <span>HT Score: <strong>${r.ht_score || "—"}</strong> (FT: ${r.ft_score || "—"})</span>
-          <span class="pill EVEN">${kickoffText}</span>
-        </div>
-        <div class="pick">Model Pick: 1H Draw (${r.ht_draw_prob}%)</div>
-      </div>
-    `;
-  }
-
-  function render() {
-    const box = document.getElementById("cards");
-    const upcomingFb = football1HCards.filter(g => isWithinNextDays(getStartTime(g), WINDOW_DAYS));
-    const upcomingHoops = hoopCards.filter(c => isWithinNextDays(getStartTime(c), WINDOW_DAYS));
-
-    if (currentLeague === "RESULTS") {
-      const results = (trackerStats && trackerStats.recent_results) || [];
-      if (!results.length) {
-        box.innerHTML = `<div class="card">No graded 1H draw matches yet—results will appear here automatically once queued matches finish.</div>`;
-        return;
-      }
-      box.innerHTML = results.map(renderResultCard).join("");
-      return;
-    }
-
-    if (currentLeague === "1H_DRAWS") {
-      if (!upcomingFb.length) {
-        box.innerHTML = `<div class="card">No 1H draw picks in the next ${WINDOW_DAYS} days.</div>`;
-        return;
-      }
-      box.innerHTML = upcomingFb.map(renderFootball1HCard).join("");
-      return;
-    }
-
-    if (currentLeague === "ALL") {
-      const fbHtml = upcomingFb.map(renderFootball1HCard).join("");
-      const bbHtml = upcomingHoops.map(renderBasketballCard).join("");
-      if (!fbHtml && !bbHtml) {
-        box.innerHTML = `<div class="card">No upcoming games in the next ${WINDOW_DAYS} days.</div>`;
-        return;
-      }
-      box.innerHTML = fbHtml + bbHtml;
-      return;
-    }
-
-    const normalizeLg = val =>
-      String(val || "")
-        .trim()
-        .toUpperCase()
-        .replace(/EUROULEAGUE/g, "EUROLEAGUE");
-
-    const list = upcomingHoops.filter(
-      c => normalizeLg(c.league) === normalizeLg(currentLeague)
-    );
-
-    if (!list.length) {
-      box.innerHTML = `<div class="card">No upcoming ${currentLeague} games in the next ${WINDOW_DAYS} days.</div>`;
-      return;
-    }
-
-    box.innerHTML = list.map(renderBasketballCard).join("");
-  }
-
-  document.getElementById("tabs").addEventListener("click", e => {
-    if (!e.target.classList.contains("tab")) return;
-    document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
-    e.target.classList.add("active");
-    currentLeague = e.target.dataset.lg;
-    render();
-  });
-
-  const cacheBust = "?v=" + Date.now();
-
-  Promise.allSettled([
-    fetch("projections.json" + cacheBust).then(r => r.ok ? r.json() : null),
-    fetch("football_1h_projections.json" + cacheBust).then(r => r.ok ? r.json() : []),
-    fetch("team_1h_ratings.json" + cacheBust).then(r => r.ok ? r.json() : {}),
-    fetch("stats.json" + cacheBust).then(r => r.ok ? r.json() : null)
-  ]).then(([hoopsRes, fbRes, ratingsRes, statsRes]) => {
-    let updatedLabel = "";
-
-    if (hoopsRes.status === "fulfilled" && hoopsRes.value) {
-      const data = hoopsRes.value;
-      hoopCards = data.cards || (Array.isArray(data) ? data : []);
-      if (data.updated_utc) {
-        updatedLabel = "Auto-updated: " + data.updated_utc;
-      }
-    }
-
-    if (fbRes.status === "fulfilled" && Array.isArray(fbRes.value)) {
-      football1HCards = fbRes.value;
-    }
-
-    if (ratingsRes.status === "fulfilled" && ratingsRes.value) {
-      teamRatings = ratingsRes.value;
-    }
-    rebuildRatingLookups();
-
-    if (statsRes.status === "fulfilled" && statsRes.value) {
-      trackerStats = statsRes.value;
-    }
-
-    const baseLabel = updatedLabel || (football1HCards.length || hoopCards.length
-      ? "Live projections loaded"
-      : "Waiting for projections run...");
-    document.getElementById("updated").textContent = `${baseLabel} • Showing next ${WINDOW_DAYS} days`;
-    renderTrackerBar();
-    render();
-  });
-  </script>
-</body>
-</html>
+    "Stade de Reims": "Reims",
+    // Netherlands, Portugal, Belgium, Turkey, Scotland, Greece
+    "Ajax Amsterdam": "Ajax",
+    "AFC Ajax": "Ajax",
+    "PSV Eindhoven": "PSV",
+    "Feyenoord Rotterdam": "Feyenoord",
+    "AZ Alkmaar": "AZ Alkmaar",
+    "FC Twente": "Twente",
+    "FC Utrecht": "Utrecht",
+    "Go Ahead Eagles": "Go Ahead Eagles",
+    "FC Porto": "Porto",
+    "Sporting CP": "Sp Lisbon",
+    "Sporting Lisbon": "Sp Lisbon",
+    "SL Benfica": "Benfica",
+    "SC Braga": "Sp Braga",
+    "Vitória SC": "Guimaraes",
+    "Vitoria Guimaraes": "Guimaraes",
+    "Club Brugge KV": "Club Brugge",
+    "RSC Anderlecht": "Anderlecht",
+    "Union Saint-Gilloise": "St. Gilloise",
+    "Royale Union Saint-Gilloise": "St. Gilloise",
+    "KAA Gent": "Gent",
+    "KRC Genk": "Genk",
+    "Standard Liège": "Standard",
+    "Galatasaray SK": "Galatasaray",
+    "Fenerbahçe SK": "Fenerbahce",
+    "Fenerbahce": "Fenerbahce",
+    "Beşiktaş JK": "Besiktas",
+    "Besiktas": "Besiktas",
+    "Trabzonspor": "Trabzonspor",
+    "İstanbul Başakşehir": "Buyuksehyr",
+    "Celtic FC": "Celtic",
+    "Rangers FC": "Rangers",
+    "Heart of Midlothian": "Hearts",
+    "Aberdeen FC": "Aberdeen",
+    "Olympiacos FC": "Olympiakos",
+    "Olympiacos": "Olympiakos",
+    "Panathinaikos FC": "Panathinaikos",
+    "PAOK FC": "PA
+    
