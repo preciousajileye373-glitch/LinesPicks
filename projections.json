@@ -1,142 +1,9 @@
 {
-  "updated_utc": "2026-12-15 17:21 UTC",
-  "count": 20,
+  "updated_utc": "2026-12-16 08:51 UTC",
+  "count": 13,
   "cards": [
     {
-      "id": "euroleague-1-MACCAB-ZALGIR",
-      "league": "EUROLEAGUE",
-      "home_team": "MACCABI RAPYD TEL AVIV",
-      "away_team": "ZALGIRIS KAUNAS",
-      "matchup": "MACCABI RAPYD TEL AVIV vs ZALGIRIS KAUNAS",
-      "tipoff_utc": "2026-12-15T18:00:00+00:00",
-      "proj_1h": 86.4,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 3.9,
-      "signal": "STRONG OVER",
-      "confidence": "HIGH",
-      "ft_total": 172.8,
-      "ft_home": 87.4,
-      "ft_away": 85.4,
-      "ft_lean": "OVER",
-      "pick": "1H STRONG OVER (82.5)"
-    },
-    {
-      "id": "euroleague-2-ANADOL-PARTIZ",
-      "league": "EUROLEAGUE",
-      "home_team": "ANADOLU EFES ISTANBUL",
-      "away_team": "PARTIZAN MOZZART BET BELGRADE",
-      "matchup": "ANADOLU EFES ISTANBUL vs PARTIZAN MOZZART BET BELGRADE",
-      "tipoff_utc": "2026-12-15T18:15:00+00:00",
-      "proj_1h": 79.9,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": -2.6,
-      "signal": "LEAN UNDER",
-      "confidence": "MEDIUM",
-      "ft_total": 159.8,
-      "ft_home": 82.0,
-      "ft_away": 77.8,
-      "ft_lean": "UNDER",
-      "pick": "1H LEAN UNDER (82.5)"
-    },
-    {
-      "id": "euroleague-3-FENERB-HAPOEL",
-      "league": "EUROLEAGUE",
-      "home_team": "FENERBAHCE TARFIN ISTANBUL",
-      "away_team": "HAPOEL IBI TEL AVIV",
-      "matchup": "FENERBAHCE TARFIN ISTANBUL vs HAPOEL IBI TEL AVIV",
-      "tipoff_utc": "2026-12-15T20:15:00+00:00",
-      "proj_1h": 84.8,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 2.3,
-      "signal": "LEAN OVER",
-      "confidence": "MEDIUM",
-      "ft_total": 169.6,
-      "ft_home": 86.2,
-      "ft_away": 83.4,
-      "ft_lean": "OVER",
-      "pick": "1H LEAN OVER (82.5)"
-    },
-    {
-      "id": "euroleague-4-VIRTUS-LDLC A",
-      "league": "EUROLEAGUE",
-      "home_team": "VIRTUS BOLOGNA",
-      "away_team": "LDLC ASVEL VILLEURBANNE",
-      "matchup": "VIRTUS BOLOGNA vs LDLC ASVEL VILLEURBANNE",
-      "tipoff_utc": "2026-12-15T20:30:00+00:00",
-      "proj_1h": 92.9,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 10.4,
-      "signal": "STRONG OVER",
-      "confidence": "HIGH",
-      "ft_total": 185.8,
-      "ft_home": 98.6,
-      "ft_away": 87.2,
-      "ft_lean": "OVER",
-      "pick": "1H STRONG OVER (82.5)"
-    },
-    {
-      "id": "euroleague-5-VALENC-DUBAI ",
-      "league": "EUROLEAGUE",
-      "home_team": "VALENCIA BASKET",
-      "away_team": "DUBAI BASKETBALL",
-      "matchup": "VALENCIA BASKET vs DUBAI BASKETBALL",
-      "tipoff_utc": "2026-12-15T20:30:00+00:00",
-      "proj_1h": 94.1,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 11.6,
-      "signal": "STRONG OVER",
-      "confidence": "HIGH",
-      "ft_total": 188.2,
-      "ft_home": 94.8,
-      "ft_away": 93.4,
-      "ft_lean": "OVER",
-      "pick": "1H STRONG OVER (82.5)"
-    },
-    {
-      "id": "euroleague-6-REAL M-FC BAY",
-      "league": "EUROLEAGUE",
-      "home_team": "REAL MADRID",
-      "away_team": "FC BAYERN MUNICH",
-      "matchup": "REAL MADRID vs FC BAYERN MUNICH",
-      "tipoff_utc": "2026-12-15T20:45:00+00:00",
-      "proj_1h": 86.3,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 3.8,
-      "signal": "STRONG OVER",
-      "confidence": "HIGH",
-      "ft_total": 172.6,
-      "ft_home": 90.0,
-      "ft_away": 82.6,
-      "ft_lean": "OVER",
-      "pick": "1H STRONG OVER (82.5)"
-    },
-    {
-      "id": "euroleague-7-PARIS -OLYMPI",
-      "league": "EUROLEAGUE",
-      "home_team": "PARIS BASKETBALL",
-      "away_team": "OLYMPIACOS PIRAEUS",
-      "matchup": "PARIS BASKETBALL vs OLYMPIACOS PIRAEUS",
-      "tipoff_utc": "2026-12-15T20:45:00+00:00",
-      "proj_1h": 86.8,
-      "bias_adj_1h": 0.0,
-      "line_1h": 82.5,
-      "edge_1h": 4.3,
-      "signal": "STRONG OVER",
-      "confidence": "HIGH",
-      "ft_total": 173.6,
-      "ft_home": 85.6,
-      "ft_away": 88.0,
-      "ft_lean": "OVER",
-      "pick": "1H STRONG OVER (82.5)"
-    },
-    {
-      "id": "euroleague-8-BESIKT-ARMANI",
+      "id": "euroleague-1-BESIKT-ARMANI",
       "league": "EUROLEAGUE",
       "home_team": "BESIKTAS",
       "away_team": "ARMANI OLIMPIA MILAN",
@@ -155,7 +22,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-9-PANATH-CRVENA",
+      "id": "euroleague-2-PANATH-CRVENA",
       "league": "EUROLEAGUE",
       "home_team": "PANATHINAIKOS AKTOR ATHENS",
       "away_team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
@@ -174,7 +41,7 @@
       "pick": "1H STRONG UNDER (82.5)"
     },
     {
-      "id": "euroleague-10-KOSNER-FC BAR",
+      "id": "euroleague-3-KOSNER-FC BAR",
       "league": "EUROLEAGUE",
       "home_team": "KOSNER BASKONIA VITORIA-GASTEIZ",
       "away_team": "FC BARCELONA",
@@ -193,7 +60,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-11-HAPOEL-ZALGIR",
+      "id": "euroleague-4-HAPOEL-ZALGIR",
       "league": "EUROLEAGUE",
       "home_team": "HAPOEL IBI TEL AVIV",
       "away_team": "ZALGIRIS KAUNAS",
@@ -212,7 +79,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-12-FENERB-MACCAB",
+      "id": "euroleague-5-FENERB-MACCAB",
       "league": "EUROLEAGUE",
       "home_team": "FENERBAHCE TARFIN ISTANBUL",
       "away_team": "MACCABI RAPYD TEL AVIV",
@@ -231,7 +98,7 @@
       "pick": "1H LEAN OVER (82.5)"
     },
     {
-      "id": "euroleague-13-LDLC A-DUBAI ",
+      "id": "euroleague-6-LDLC A-DUBAI ",
       "league": "EUROLEAGUE",
       "home_team": "LDLC ASVEL VILLEURBANNE",
       "away_team": "DUBAI BASKETBALL",
@@ -250,7 +117,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-14-REAL M-VALENC",
+      "id": "euroleague-7-REAL M-VALENC",
       "league": "EUROLEAGUE",
       "home_team": "REAL MADRID",
       "away_team": "VALENCIA BASKET",
@@ -269,7 +136,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-15-ANADOL-ARMANI",
+      "id": "euroleague-8-ANADOL-ARMANI",
       "league": "EUROLEAGUE",
       "home_team": "ANADOLU EFES ISTANBUL",
       "away_team": "ARMANI OLIMPIA MILAN",
@@ -288,7 +155,7 @@
       "pick": "1H STRONG OVER (82.5)"
     },
     {
-      "id": "euroleague-16-OLYMPI-PARTIZ",
+      "id": "euroleague-9-OLYMPI-PARTIZ",
       "league": "EUROLEAGUE",
       "home_team": "OLYMPIACOS PIRAEUS",
       "away_team": "PARTIZAN MOZZART BET BELGRADE",
@@ -307,7 +174,7 @@
       "pick": "No bet (OLYMPIACOS PIRAEUS vs PARTIZAN MOZZART BET BELGRADE)"
     },
     {
-      "id": "euroleague-17-FC BAY-PANATH",
+      "id": "euroleague-10-FC BAY-PANATH",
       "league": "EUROLEAGUE",
       "home_team": "FC BAYERN MUNICH",
       "away_team": "PANATHINAIKOS AKTOR ATHENS",
@@ -326,7 +193,7 @@
       "pick": "No bet (FC BAYERN MUNICH vs PANATHINAIKOS AKTOR ATHENS)"
     },
     {
-      "id": "euroleague-18-KOSNER-PARIS ",
+      "id": "euroleague-11-KOSNER-PARIS ",
       "league": "EUROLEAGUE",
       "home_team": "KOSNER BASKONIA VITORIA-GASTEIZ",
       "away_team": "PARIS BASKETBALL",
@@ -345,7 +212,7 @@
       "pick": "1H LEAN OVER (82.5)"
     },
     {
-      "id": "euroleague-19-CRVENA-BESIKT",
+      "id": "euroleague-12-CRVENA-BESIKT",
       "league": "EUROLEAGUE",
       "home_team": "CRVENA ZVEZDA MERIDIANBET BELGRADE",
       "away_team": "BESIKTAS",
@@ -364,7 +231,7 @@
       "pick": "1H LEAN UNDER (82.5)"
     },
     {
-      "id": "euroleague-20-FC BAR-VIRTUS",
+      "id": "euroleague-13-FC BAR-VIRTUS",
       "league": "EUROLEAGUE",
       "home_team": "FC BARCELONA",
       "away_team": "VIRTUS BOLOGNA",
