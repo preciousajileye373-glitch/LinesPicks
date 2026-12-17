@@ -13,6 +13,19 @@
     "ft_score": null
   },
   {
+    "id": "2026-12-21|Chelsea|Aston Villa",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-21T20:00Z",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "ht_draw_prob": 43.3,
+    "exp_1h_home_goals": 0.7,
+    "exp_1h_away_goals": 0.57,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-20|Deportivo|Real Madrid",
     "competition": "La Liga",
     "kickoff_utc": "2026-12-20T20:00Z",
@@ -117,6 +130,19 @@
     "ft_score": null
   },
   {
+    "id": "2026-12-20|SC Freiburg|VfB Stuttgart",
+    "competition": "Bundesliga",
+    "kickoff_utc": "2026-12-20T14:30Z",
+    "home": "SC Freiburg",
+    "away": "VfB Stuttgart",
+    "ht_draw_prob": 42.6,
+    "exp_1h_home_goals": 0.78,
+    "exp_1h_away_goals": 0.47,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-20|Nottingham Forest|Everton",
     "competition": "Premier League",
     "kickoff_utc": "2026-12-20T14:00Z",
@@ -164,6 +190,19 @@
     "ht_draw_prob": 46.4,
     "exp_1h_home_goals": 0.63,
     "exp_1h_away_goals": 0.46,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2026-12-20|Brighton & Hove Albion|Ipswich Town",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-20T14:00Z",
+    "home": "Brighton & Hove Albion",
+    "away": "Ipswich Town",
+    "ht_draw_prob": 45.3,
+    "exp_1h_home_goals": 0.69,
+    "exp_1h_away_goals": 0.43,
     "status": "pending",
     "ht_score": null,
     "ft_score": null
