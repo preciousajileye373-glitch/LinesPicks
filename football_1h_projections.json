@@ -64,6 +64,24 @@
   },
   {
     "competition": "Premier League",
+    "kickoff_utc": "2026-12-26T12:30Z",
+    "home": "Aston Villa",
+    "away": "Leeds United",
+    "exp_1h_home_goals": 0.49,
+    "exp_1h_away_goals": 0.55,
+    "ht_draw_prob": 47.8
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-26T17:30Z",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "exp_1h_home_goals": 0.68,
+    "exp_1h_away_goals": 0.27,
+    "ht_draw_prob": 47.7
+  },
+  {
+    "competition": "Premier League",
     "kickoff_utc": "2026-12-20T14:00Z",
     "home": "Sunderland",
     "away": "Crystal Palace",
@@ -99,6 +117,15 @@
     "ht_draw_prob": 46.8
   },
   {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-26T15:00Z",
+    "home": "Fulham",
+    "away": "Brighton & Hove Albion",
+    "exp_1h_home_goals": 0.65,
+    "exp_1h_away_goals": 0.4,
+    "ht_draw_prob": 46.7
+  },
+  {
     "competition": "La Liga",
     "kickoff_utc": "2026-12-20T13:00Z",
     "home": "Rayo Vallecano",
@@ -106,6 +133,15 @@
     "exp_1h_home_goals": 0.62,
     "exp_1h_away_goals": 0.49,
     "ht_draw_prob": 46.3
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-26T15:00Z",
+    "home": "Everton",
+    "away": "Sunderland",
+    "exp_1h_home_goals": 0.66,
+    "exp_1h_away_goals": 0.43,
+    "ht_draw_prob": 46.2
   },
   {
     "competition": "Premier League",
@@ -180,15 +216,6 @@
     "ht_draw_prob": 43.5
   },
   {
-    "competition": "Serie A",
-    "kickoff_utc": "2026-12-18T17:30Z",
-    "home": "Frosinone",
-    "away": "Lazio",
-    "exp_1h_home_goals": 0.75,
-    "exp_1h_away_goals": 0.47,
-    "ht_draw_prob": 43.4
-  },
-  {
     "competition": "La Liga",
     "kickoff_utc": "2026-12-20T17:30Z",
     "home": "Alavés",
@@ -213,6 +240,15 @@
     "away": "TSG Hoffenheim",
     "exp_1h_home_goals": 0.58,
     "exp_1h_away_goals": 0.71,
+    "ht_draw_prob": 42.7
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-26T20:00Z",
+    "home": "Newcastle United",
+    "away": "Manchester City",
+    "exp_1h_home_goals": 0.39,
+    "exp_1h_away_goals": 0.81,
     "ht_draw_prob": 42.7
   },
   {
