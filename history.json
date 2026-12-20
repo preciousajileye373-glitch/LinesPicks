@@ -1,5 +1,18 @@
 [
   {
+    "id": "2026-12-27|Crystal Palace|Arsenal",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-27T19:00Z",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "ht_draw_prob": 44.9,
+    "exp_1h_home_goals": 0.26,
+    "exp_1h_away_goals": 0.77,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-26|Newcastle United|Manchester City",
     "competition": "Premier League",
     "kickoff_utc": "2026-12-26T20:00Z",
