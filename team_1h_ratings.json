@@ -1,10 +1,24 @@
 {
-  "Wolves": {
+  "Aston Villa": {
     "league": "Premier League",
-    "home_att_1h": 0.795,
-    "home_def_1h": 1.647,
-    "away_att_1h": 0.434,
-    "away_def_1h": 1.23
+    "home_att_1h": 0.866,
+    "home_def_1h": 1.093,
+    "away_att_1h": 1.196,
+    "away_def_1h": 1.086
+  },
+  "Liverpool": {
+    "league": "Premier League",
+    "home_att_1h": 1.235,
+    "home_def_1h": 0.579,
+    "away_att_1h": 0.731,
+    "away_def_1h": 0.943
+  },
+  "Brighton": {
+    "league": "Premier League",
+    "home_att_1h": 1.324,
+    "home_def_1h": 0.997,
+    "away_att_1h": 0.772,
+    "away_def_1h": 1.005
   },
   "Crystal Palace": {
     "league": "Premier League",
@@ -13,27 +27,6 @@
     "away_att_1h": 1.286,
     "away_def_1h": 1.189
   },
-  "Everton": {
-    "league": "Premier League",
-    "home_att_1h": 0.8,
-    "home_def_1h": 0.997,
-    "away_att_1h": 0.772,
-    "away_def_1h": 0.82
-  },
-  "Aston Villa": {
-    "league": "Premier League",
-    "home_att_1h": 0.866,
-    "home_def_1h": 1.093,
-    "away_att_1h": 1.196,
-    "away_def_1h": 1.086
-  },
-  "Bournemouth": {
-    "league": "Premier League",
-    "home_att_1h": 0.959,
-    "home_def_1h": 0.707,
-    "away_att_1h": 1.594,
-    "away_def_1h": 1.133
-  },
   "Coventry": {
     "league": "Premier League",
     "home_att_1h": 1.048,
@@ -41,26 +34,33 @@
     "away_att_1h": 0.364,
     "away_def_1h": 1.532
   },
-  "Man City": {
+  "Man United": {
     "league": "Premier League",
-    "home_att_1h": 1.696,
-    "home_def_1h": 0.965,
-    "away_att_1h": 1.329,
-    "away_def_1h": 0.514
+    "home_att_1h": 1.276,
+    "home_def_1h": 1.063,
+    "away_att_1h": 0.9,
+    "away_def_1h": 0.82
   },
-  "Brentford": {
+  "Fulham": {
     "league": "Premier League",
-    "home_att_1h": 1.051,
-    "home_def_1h": 0.9,
-    "away_att_1h": 1.262,
-    "away_def_1h": 1.038
+    "home_att_1h": 0.943,
+    "home_def_1h": 0.93,
+    "away_att_1h": 0.707,
+    "away_def_1h": 0.959
   },
-  "Burnley": {
+  "Newcastle": {
     "league": "Premier League",
-    "home_att_1h": 0.671,
-    "home_def_1h": 1.82,
-    "away_att_1h": 0.867,
-    "away_def_1h": 1.354
+    "home_att_1h": 1.097,
+    "home_def_1h": 1.093,
+    "away_att_1h": 1.196,
+    "away_def_1h": 0.848
+  },
+  "Tottenham": {
+    "league": "Premier League",
+    "home_att_1h": 0.728,
+    "home_def_1h": 1.286,
+    "away_att_1h": 0.93,
+    "away_def_1h": 0.99
   },
   "Chelsea": {
     "league": "Premier League",
@@ -68,13 +68,6 @@
     "home_def_1h": 0.965,
     "away_att_1h": 1.262,
     "away_def_1h": 1.038
-  },
-  "Leeds": {
-    "league": "Premier League",
-    "home_att_1h": 1.086,
-    "home_def_1h": 0.598,
-    "away_att_1h": 0.9,
-    "away_def_1h": 0.82
   },
   "Ipswich": {
     "league": "Premier League",
@@ -90,11 +83,11 @@
     "away_att_1h": 1.088,
     "away_def_1h": 0.883
   },
-  "Man United": {
+  "Everton": {
     "league": "Premier League",
-    "home_att_1h": 1.276,
-    "home_def_1h": 1.063,
-    "away_att_1h": 0.9,
+    "home_att_1h": 0.8,
+    "home_def_1h": 0.997,
+    "away_att_1h": 0.772,
     "away_def_1h": 0.82
   },
   "Nott'm Forest": {
@@ -104,19 +97,47 @@
     "away_att_1h": 1.157,
     "away_def_1h": 1.235
   },
-  "Brighton": {
+  "Sunderland": {
     "league": "Premier League",
-    "home_att_1h": 1.324,
-    "home_def_1h": 0.997,
+    "home_att_1h": 0.61,
+    "home_def_1h": 0.797,
     "away_att_1h": 0.772,
-    "away_def_1h": 1.005
+    "away_def_1h": 1.189
   },
-  "Newcastle": {
+  "Wolves": {
     "league": "Premier League",
-    "home_att_1h": 1.097,
-    "home_def_1h": 1.093,
-    "away_att_1h": 1.196,
-    "away_def_1h": 0.848
+    "home_att_1h": 0.795,
+    "home_def_1h": 1.647,
+    "away_att_1h": 0.434,
+    "away_def_1h": 1.23
+  },
+  "Burnley": {
+    "league": "Premier League",
+    "home_att_1h": 0.671,
+    "home_def_1h": 1.82,
+    "away_att_1h": 0.867,
+    "away_def_1h": 1.354
+  },
+  "Bournemouth": {
+    "league": "Premier League",
+    "home_att_1h": 0.959,
+    "home_def_1h": 0.707,
+    "away_att_1h": 1.594,
+    "away_def_1h": 1.133
+  },
+  "Leeds": {
+    "league": "Premier League",
+    "home_att_1h": 1.086,
+    "home_def_1h": 0.598,
+    "away_att_1h": 0.9,
+    "away_def_1h": 0.82
+  },
+  "Brentford": {
+    "league": "Premier League",
+    "home_att_1h": 1.051,
+    "home_def_1h": 0.9,
+    "away_att_1h": 1.262,
+    "away_def_1h": 1.038
   },
   "Arsenal": {
     "league": "Premier League",
@@ -125,26 +146,12 @@
     "away_att_1h": 1.093,
     "away_def_1h": 0.544
   },
-  "Tottenham": {
+  "Man City": {
     "league": "Premier League",
-    "home_att_1h": 0.728,
-    "home_def_1h": 1.286,
-    "away_att_1h": 0.93,
-    "away_def_1h": 0.99
-  },
-  "Fulham": {
-    "league": "Premier League",
-    "home_att_1h": 0.943,
-    "home_def_1h": 0.93,
-    "away_att_1h": 0.707,
-    "away_def_1h": 0.959
-  },
-  "Liverpool": {
-    "league": "Premier League",
-    "home_att_1h": 1.235,
-    "home_def_1h": 0.579,
-    "away_att_1h": 0.731,
-    "away_def_1h": 0.943
+    "home_att_1h": 1.696,
+    "home_def_1h": 0.965,
+    "away_att_1h": 1.329,
+    "away_def_1h": 0.514
   },
   "West Ham": {
     "league": "Premier League",
@@ -153,47 +160,12 @@
     "away_att_1h": 0.78,
     "away_def_1h": 1.168
   },
-  "Sunderland": {
-    "league": "Premier League",
-    "home_att_1h": 0.61,
-    "home_def_1h": 0.797,
-    "away_att_1h": 0.772,
-    "away_def_1h": 1.189
-  },
-  "Ath Bilbao": {
+  "Espanol": {
     "league": "La Liga",
-    "home_att_1h": 0.796,
-    "home_def_1h": 0.751,
-    "away_att_1h": 1.125,
-    "away_def_1h": 1.034
-  },
-  "Betis": {
-    "league": "La Liga",
-    "home_att_1h": 1.225,
-    "home_def_1h": 1.187,
-    "away_att_1h": 1.062,
-    "away_def_1h": 0.987
-  },
-  "Barcelona": {
-    "league": "La Liga",
-    "home_att_1h": 2.063,
-    "home_def_1h": 0.788,
-    "away_att_1h": 2.12,
-    "away_def_1h": 0.987
-  },
-  "Villarreal": {
-    "league": "La Liga",
-    "home_att_1h": 1.654,
-    "home_def_1h": 0.813,
-    "away_att_1h": 1.249,
-    "away_def_1h": 0.939
-  },
-  "Alaves": {
-    "league": "La Liga",
-    "home_att_1h": 1.034,
-    "home_def_1h": 0.751,
-    "away_att_1h": 0.689,
-    "away_def_1h": 1.082
+    "home_att_1h": 0.605,
+    "home_def_1h": 1.0,
+    "away_att_1h": 0.876,
+    "away_def_1h": 0.844
   },
   "Girona": {
     "league": "La Liga",
@@ -202,26 +174,33 @@
     "away_att_1h": 0.845,
     "away_def_1h": 0.752
   },
-  "Vallecano": {
+  "Alaves": {
     "league": "La Liga",
-    "home_att_1h": 0.891,
-    "home_def_1h": 0.876,
-    "away_att_1h": 0.876,
-    "away_def_1h": 1.129
+    "home_att_1h": 1.034,
+    "home_def_1h": 0.751,
+    "away_att_1h": 0.689,
+    "away_def_1h": 1.082
   },
-  "Espanol": {
+  "Betis": {
     "league": "La Liga",
-    "home_att_1h": 0.605,
-    "home_def_1h": 1.0,
-    "away_att_1h": 0.876,
-    "away_def_1h": 0.844
+    "home_att_1h": 1.225,
+    "home_def_1h": 1.187,
+    "away_att_1h": 1.062,
+    "away_def_1h": 0.987
   },
-  "Levante": {
+  "Celta": {
     "league": "La Liga",
     "home_att_1h": 0.939,
-    "home_def_1h": 1.373,
-    "away_att_1h": 0.813,
-    "away_def_1h": 0.987
+    "home_def_1h": 1.062,
+    "away_att_1h": 0.627,
+    "away_def_1h": 0.748
+  },
+  "Mallorca": {
+    "league": "La Liga",
+    "home_att_1h": 0.88,
+    "home_def_1h": 1.348,
+    "away_att_1h": 0.845,
+    "away_def_1h": 1.265
   },
   "Santander": {
     "league": "La Liga",
@@ -230,26 +209,33 @@
     "away_att_1h": 0.976,
     "away_def_1h": 1.687
   },
-  "Ath Madrid": {
-    "league": "La Liga",
-    "home_att_1h": 1.129,
-    "home_def_1h": 1.0,
-    "away_att_1h": 1.572,
-    "away_def_1h": 0.817
-  },
-  "Real Madrid": {
-    "league": "La Liga",
-    "home_att_1h": 1.558,
-    "home_def_1h": 0.689,
-    "away_att_1h": 1.451,
-    "away_def_1h": 0.54
-  },
   "Sociedad": {
     "league": "La Liga",
     "home_att_1h": 1.048,
     "home_def_1h": 1.21,
     "away_att_1h": 1.311,
     "away_def_1h": 1.034
+  },
+  "Levante": {
+    "league": "La Liga",
+    "home_att_1h": 0.939,
+    "home_def_1h": 1.373,
+    "away_att_1h": 0.813,
+    "away_def_1h": 0.987
+  },
+  "Valencia": {
+    "league": "La Liga",
+    "home_att_1h": 0.415,
+    "home_def_1h": 0.689,
+    "away_att_1h": 0.876,
+    "away_def_1h": 1.034
+  },
+  "Barcelona": {
+    "league": "La Liga",
+    "home_att_1h": 2.063,
+    "home_def_1h": 0.788,
+    "away_att_1h": 2.12,
+    "away_def_1h": 0.987
   },
   "Malaga": {
     "league": "La Liga",
@@ -272,19 +258,19 @@
     "away_att_1h": 0.761,
     "away_def_1h": 1.458
   },
-  "Getafe": {
+  "Real Madrid": {
     "league": "La Liga",
-    "home_att_1h": 0.558,
-    "home_def_1h": 0.627,
-    "away_att_1h": 0.502,
-    "away_def_1h": 0.987
+    "home_att_1h": 1.558,
+    "home_def_1h": 0.689,
+    "away_att_1h": 1.451,
+    "away_def_1h": 0.54
   },
-  "Sevilla": {
+  "Villarreal": {
     "league": "La Liga",
-    "home_att_1h": 0.891,
-    "home_def_1h": 1.125,
-    "away_att_1h": 0.876,
-    "away_def_1h": 1.034
+    "home_att_1h": 1.654,
+    "home_def_1h": 0.813,
+    "away_att_1h": 1.249,
+    "away_def_1h": 0.939
   },
   "Osasuna": {
     "league": "La Liga",
@@ -293,26 +279,33 @@
     "away_att_1h": 0.565,
     "away_def_1h": 0.939
   },
-  "Mallorca": {
+  "Ath Bilbao": {
     "league": "La Liga",
-    "home_att_1h": 0.88,
-    "home_def_1h": 1.348,
-    "away_att_1h": 0.845,
-    "away_def_1h": 1.265
-  },
-  "Valencia": {
-    "league": "La Liga",
-    "home_att_1h": 0.415,
-    "home_def_1h": 0.689,
-    "away_att_1h": 0.876,
+    "home_att_1h": 0.796,
+    "home_def_1h": 0.751,
+    "away_att_1h": 1.125,
     "away_def_1h": 1.034
   },
-  "Celta": {
+  "Ath Madrid": {
     "league": "La Liga",
-    "home_att_1h": 0.939,
-    "home_def_1h": 1.062,
-    "away_att_1h": 0.627,
-    "away_def_1h": 0.748
+    "home_att_1h": 1.129,
+    "home_def_1h": 1.0,
+    "away_att_1h": 1.572,
+    "away_def_1h": 0.817
+  },
+  "Vallecano": {
+    "league": "La Liga",
+    "home_att_1h": 0.891,
+    "home_def_1h": 0.876,
+    "away_att_1h": 0.876,
+    "away_def_1h": 1.129
+  },
+  "Sevilla": {
+    "league": "La Liga",
+    "home_att_1h": 0.891,
+    "home_def_1h": 1.125,
+    "away_att_1h": 0.876,
+    "away_def_1h": 1.034
   },
   "La Coruna": {
     "league": "La Liga",
@@ -321,6 +314,34 @@
     "away_att_1h": 0.976,
     "away_def_1h": 1.072
   },
+  "Getafe": {
+    "league": "La Liga",
+    "home_att_1h": 0.558,
+    "home_def_1h": 0.627,
+    "away_att_1h": 0.502,
+    "away_def_1h": 0.987
+  },
+  "Cremonese": {
+    "league": "Serie A",
+    "home_att_1h": 0.67,
+    "home_def_1h": 1.073,
+    "away_att_1h": 0.582,
+    "away_def_1h": 1.379
+  },
+  "Frosinone": {
+    "league": "Serie A",
+    "home_att_1h": 2.1,
+    "home_def_1h": 0.96,
+    "away_att_1h": 1.73,
+    "away_def_1h": 1.698
+  },
+  "Monza": {
+    "league": "Serie A",
+    "home_att_1h": 1.105,
+    "home_def_1h": 1.047,
+    "away_att_1h": 0.96,
+    "away_def_1h": 1.964
+  },
   "Udinese": {
     "league": "Serie A",
     "home_att_1h": 0.708,
@@ -328,25 +349,60 @@
     "away_att_1h": 1.198,
     "away_def_1h": 1.166
   },
-  "Verona": {
+  "Lecce": {
     "league": "Serie A",
-    "home_att_1h": 0.67,
-    "home_def_1h": 0.991,
-    "away_att_1h": 0.828,
-    "away_def_1h": 1.167
+    "home_att_1h": 0.894,
+    "home_def_1h": 1.386,
+    "away_att_1h": 0.735,
+    "away_def_1h": 0.918
   },
-  "Atalanta": {
+  "Cagliari": {
     "league": "Serie A",
-    "home_att_1h": 1.286,
-    "home_def_1h": 0.917,
-    "away_att_1h": 1.198,
-    "away_def_1h": 1.057
+    "home_att_1h": 0.786,
+    "home_def_1h": 0.885,
+    "away_att_1h": 0.796,
+    "away_def_1h": 1.181
+  },
+  "Venezia": {
+    "league": "Serie A",
+    "home_att_1h": 0.469,
+    "home_def_1h": 0.803,
+    "away_att_1h": 0.534,
+    "away_def_1h": 1.401
+  },
+  "Genoa": {
+    "league": "Serie A",
+    "home_att_1h": 0.918,
+    "home_def_1h": 1.281,
+    "away_att_1h": 0.885,
+    "away_def_1h": 1.112
   },
   "Como": {
     "league": "Serie A",
     "home_att_1h": 1.221,
     "home_def_1h": 0.572,
     "away_att_1h": 1.22,
+    "away_def_1h": 0.971
+  },
+  "Roma": {
+    "league": "Serie A",
+    "home_att_1h": 1.438,
+    "home_def_1h": 0.384,
+    "away_att_1h": 1.523,
+    "away_def_1h": 0.655
+  },
+  "Bologna": {
+    "league": "Serie A",
+    "home_att_1h": 0.786,
+    "home_def_1h": 0.948,
+    "away_att_1h": 1.16,
+    "away_def_1h": 0.602
+  },
+  "Sassuolo": {
+    "league": "Serie A",
+    "home_att_1h": 1.112,
+    "home_def_1h": 1.512,
+    "away_att_1h": 0.735,
     "away_def_1h": 0.971
   },
   "Milan": {
@@ -356,26 +412,26 @@
     "away_att_1h": 0.978,
     "away_def_1h": 0.602
   },
-  "Lecce": {
+  "Juventus": {
     "league": "Serie A",
-    "home_att_1h": 0.894,
-    "home_def_1h": 1.386,
-    "away_att_1h": 0.735,
-    "away_def_1h": 0.918
+    "home_att_1h": 1.023,
+    "home_def_1h": 0.735,
+    "away_att_1h": 1.01,
+    "away_def_1h": 0.731
   },
-  "Bologna": {
+  "Parma": {
     "league": "Serie A",
-    "home_att_1h": 0.786,
-    "home_def_1h": 0.948,
-    "away_att_1h": 1.16,
-    "away_def_1h": 0.602
+    "home_att_1h": 0.497,
+    "home_def_1h": 0.978,
+    "away_att_1h": 0.509,
+    "away_def_1h": 0.731
   },
-  "Frosinone": {
+  "Inter": {
     "league": "Serie A",
-    "home_att_1h": 2.1,
-    "home_def_1h": 0.96,
-    "away_att_1h": 1.73,
-    "away_def_1h": 1.698
+    "home_att_1h": 1.76,
+    "home_def_1h": 0.857,
+    "away_att_1h": 1.637,
+    "away_def_1h": 1.221
   },
   "Pisa": {
     "league": "Serie A",
@@ -391,12 +447,26 @@
     "away_att_1h": 0.857,
     "away_def_1h": 1.023
   },
+  "Torino": {
+    "league": "Serie A",
+    "home_att_1h": 0.949,
+    "home_def_1h": 1.261,
+    "away_att_1h": 0.796,
+    "away_def_1h": 1.234
+  },
   "Lazio": {
     "league": "Serie A",
     "home_att_1h": 1.234,
     "home_def_1h": 1.22,
     "away_att_1h": 0.885,
     "away_def_1h": 0.514
+  },
+  "Atalanta": {
+    "league": "Serie A",
+    "home_att_1h": 1.286,
+    "home_def_1h": 0.917,
+    "away_att_1h": 1.198,
+    "away_def_1h": 1.057
   },
   "Napoli": {
     "league": "Serie A",
@@ -405,180 +475,12 @@
     "away_att_1h": 1.261,
     "away_def_1h": 0.568
   },
-  "Monza": {
-    "league": "Serie A",
-    "home_att_1h": 1.105,
-    "home_def_1h": 1.047,
-    "away_att_1h": 0.96,
-    "away_def_1h": 1.964
-  },
-  "Parma": {
-    "league": "Serie A",
-    "home_att_1h": 0.497,
-    "home_def_1h": 0.978,
-    "away_att_1h": 0.509,
-    "away_def_1h": 0.731
-  },
-  "Venezia": {
-    "league": "Serie A",
-    "home_att_1h": 0.469,
-    "home_def_1h": 0.803,
-    "away_att_1h": 0.534,
-    "away_def_1h": 1.401
-  },
-  "Torino": {
-    "league": "Serie A",
-    "home_att_1h": 0.949,
-    "home_def_1h": 1.261,
-    "away_att_1h": 0.796,
-    "away_def_1h": 1.234
-  },
-  "Roma": {
-    "league": "Serie A",
-    "home_att_1h": 1.438,
-    "home_def_1h": 0.384,
-    "away_att_1h": 1.523,
-    "away_def_1h": 0.655
-  },
-  "Sassuolo": {
-    "league": "Serie A",
-    "home_att_1h": 1.112,
-    "home_def_1h": 1.512,
-    "away_att_1h": 0.735,
-    "away_def_1h": 0.971
-  },
-  "Inter": {
-    "league": "Serie A",
-    "home_att_1h": 1.76,
-    "home_def_1h": 0.857,
-    "away_att_1h": 1.637,
-    "away_def_1h": 1.221
-  },
-  "Cremonese": {
+  "Verona": {
     "league": "Serie A",
     "home_att_1h": 0.67,
-    "home_def_1h": 1.073,
-    "away_att_1h": 0.582,
-    "away_def_1h": 1.379
-  },
-  "Cagliari": {
-    "league": "Serie A",
-    "home_att_1h": 0.786,
-    "home_def_1h": 0.885,
-    "away_att_1h": 0.796,
-    "away_def_1h": 1.181
-  },
-  "Genoa": {
-    "league": "Serie A",
-    "home_att_1h": 0.918,
-    "home_def_1h": 1.281,
-    "away_att_1h": 0.885,
-    "away_def_1h": 1.112
-  },
-  "Juventus": {
-    "league": "Serie A",
-    "home_att_1h": 1.023,
-    "home_def_1h": 0.735,
-    "away_att_1h": 1.01,
-    "away_def_1h": 0.731
-  },
-  "Augsburg": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.79,
-    "home_def_1h": 1.052,
-    "away_att_1h": 1.208,
-    "away_def_1h": 1.357
-  },
-  "Paderborn": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.023,
-    "home_def_1h": 1.086,
-    "away_att_1h": 0.718,
-    "away_def_1h": 0.763
-  },
-  "Hamburg": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.775,
-    "home_def_1h": 1.208,
-    "away_att_1h": 0.597,
-    "away_def_1h": 1.006
-  },
-  "Dortmund": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.351,
-    "home_def_1h": 0.484,
-    "away_att_1h": 0.914,
-    "away_def_1h": 0.461
-  },
-  "Elversberg": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.729,
-    "home_def_1h": 0.718,
-    "away_att_1h": 0.797,
-    "away_def_1h": 0.913
-  },
-  "St Pauli": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.478,
-    "home_def_1h": 0.948,
-    "away_att_1h": 0.645,
-    "away_def_1h": 0.939
-  },
-  "Union Berlin": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.747,
-    "home_def_1h": 1.052,
-    "away_att_1h": 0.502,
-    "away_def_1h": 1.133
-  },
-  "Leverkusen": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.267,
-    "home_def_1h": 0.973,
-    "away_att_1h": 1.619,
-    "away_def_1h": 1.049
-  },
-  "Werder Bremen": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.445,
-    "home_def_1h": 1.279,
-    "away_att_1h": 0.678,
-    "away_def_1h": 0.909
-  },
-  "Schalke 04": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.4,
-    "home_def_1h": 0.877,
-    "away_att_1h": 1.086,
-    "away_def_1h": 1.133
-  },
-  "Freiburg": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.092,
-    "home_def_1h": 1.052,
-    "away_att_1h": 0.796,
-    "away_def_1h": 0.82
-  },
-  "Stuttgart": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.999,
-    "home_def_1h": 0.678,
-    "away_att_1h": 1.392,
-    "away_def_1h": 1.092
-  },
-  "FC Koln": {
-    "league": "Bundesliga",
-    "home_att_1h": 0.963,
-    "home_def_1h": 1.108,
-    "away_att_1h": 0.678,
-    "away_def_1h": 0.999
-  },
-  "Hoffenheim": {
-    "league": "Bundesliga",
-    "home_att_1h": 1.308,
-    "home_def_1h": 0.938,
-    "away_att_1h": 1.208,
-    "away_def_1h": 1.133
+    "home_def_1h": 0.991,
+    "away_att_1h": 0.828,
+    "away_def_1h": 1.167
   },
   "M'gladbach": {
     "league": "Bundesliga",
@@ -587,19 +489,61 @@
     "away_att_1h": 0.768,
     "away_def_1h": 1.136
   },
-  "Bayern Munich": {
+  "FC Koln": {
     "league": "Bundesliga",
-    "home_att_1h": 2.207,
-    "home_def_1h": 0.796,
-    "away_att_1h": 1.222,
-    "away_def_1h": 0.618
+    "home_att_1h": 0.963,
+    "home_def_1h": 1.108,
+    "away_att_1h": 0.678,
+    "away_def_1h": 0.999
   },
-  "Ein Frankfurt": {
+  "Schalke 04": {
     "league": "Bundesliga",
-    "home_att_1h": 0.82,
-    "home_def_1h": 0.914,
-    "away_att_1h": 1.563,
-    "away_def_1h": 1.222
+    "home_att_1h": 0.4,
+    "home_def_1h": 0.877,
+    "away_att_1h": 1.086,
+    "away_def_1h": 1.133
+  },
+  "Hamburg": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.775,
+    "home_def_1h": 1.208,
+    "away_att_1h": 0.597,
+    "away_def_1h": 1.006
+  },
+  "Freiburg": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.092,
+    "home_def_1h": 1.052,
+    "away_att_1h": 0.796,
+    "away_def_1h": 0.82
+  },
+  "Leverkusen": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.267,
+    "home_def_1h": 0.973,
+    "away_att_1h": 1.619,
+    "away_def_1h": 1.049
+  },
+  "Paderborn": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.023,
+    "home_def_1h": 1.086,
+    "away_att_1h": 0.718,
+    "away_def_1h": 0.763
+  },
+  "Union Berlin": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.747,
+    "home_def_1h": 1.052,
+    "away_att_1h": 0.502,
+    "away_def_1h": 1.133
+  },
+  "St Pauli": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.478,
+    "home_def_1h": 0.948,
+    "away_att_1h": 0.645,
+    "away_def_1h": 0.939
   },
   "RB Leipzig": {
     "league": "Bundesliga",
@@ -608,12 +552,12 @@
     "away_att_1h": 1.052,
     "away_def_1h": 1.136
   },
-  "Mainz": {
+  "Augsburg": {
     "league": "Bundesliga",
-    "home_att_1h": 0.747,
-    "home_def_1h": 1.279,
-    "away_att_1h": 1.267,
-    "away_def_1h": 1.043
+    "home_att_1h": 0.79,
+    "home_def_1h": 1.052,
+    "away_att_1h": 1.208,
+    "away_def_1h": 1.357
   },
   "Wolfsburg": {
     "league": "Bundesliga",
@@ -622,6 +566,34 @@
     "away_att_1h": 1.175,
     "away_def_1h": 0.881
   },
+  "Werder Bremen": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.445,
+    "home_def_1h": 1.279,
+    "away_att_1h": 0.678,
+    "away_def_1h": 0.909
+  },
+  "Elversberg": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.729,
+    "home_def_1h": 0.718,
+    "away_att_1h": 0.797,
+    "away_def_1h": 0.913
+  },
+  "Stuttgart": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.999,
+    "home_def_1h": 0.678,
+    "away_att_1h": 1.392,
+    "away_def_1h": 1.092
+  },
+  "Hoffenheim": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.308,
+    "home_def_1h": 0.938,
+    "away_att_1h": 1.208,
+    "away_def_1h": 1.133
+  },
   "Heidenheim": {
     "league": "Bundesliga",
     "home_att_1h": 0.708,
@@ -629,26 +601,33 @@
     "away_att_1h": 0.721,
     "away_def_1h": 1.111
   },
-  "Nice": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.02,
-    "home_def_1h": 1.349,
-    "away_att_1h": 0.994,
-    "away_def_1h": 1.263
+  "Ein Frankfurt": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.82,
+    "home_def_1h": 0.914,
+    "away_att_1h": 1.563,
+    "away_def_1h": 1.222
   },
-  "Monaco": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.096,
-    "home_def_1h": 0.994,
-    "away_att_1h": 0.986,
-    "away_def_1h": 1.02
+  "Mainz": {
+    "league": "Bundesliga",
+    "home_att_1h": 0.747,
+    "home_def_1h": 1.279,
+    "away_att_1h": 1.267,
+    "away_def_1h": 1.043
   },
-  "Le Havre": {
-    "league": "Ligue 1",
-    "home_att_1h": 0.709,
-    "home_def_1h": 1.288,
-    "away_att_1h": 0.603,
-    "away_def_1h": 0.984
+  "Bayern Munich": {
+    "league": "Bundesliga",
+    "home_att_1h": 2.207,
+    "home_def_1h": 0.796,
+    "away_att_1h": 1.222,
+    "away_def_1h": 0.618
+  },
+  "Dortmund": {
+    "league": "Bundesliga",
+    "home_att_1h": 1.351,
+    "home_def_1h": 0.484,
+    "away_att_1h": 0.914,
+    "away_def_1h": 0.461
   },
   "Lorient": {
     "league": "Ligue 1",
@@ -657,26 +636,26 @@
     "away_att_1h": 0.582,
     "away_def_1h": 0.788
   },
+  "Angers": {
+    "league": "Ligue 1",
+    "home_att_1h": 0.709,
+    "home_def_1h": 1.41,
+    "away_att_1h": 0.473,
+    "away_def_1h": 1.152
+  },
+  "Le Havre": {
+    "league": "Ligue 1",
+    "home_att_1h": 0.709,
+    "home_def_1h": 1.288,
+    "away_att_1h": 0.603,
+    "away_def_1h": 0.984
+  },
   "Lens": {
     "league": "Ligue 1",
     "home_att_1h": 1.003,
     "home_def_1h": 0.895,
     "away_att_1h": 1.334,
     "away_def_1h": 1.057
-  },
-  "Paris SG": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.43,
-    "home_def_1h": 0.603,
-    "away_att_1h": 1.531,
-    "away_def_1h": 0.761
-  },
-  "Marseille": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.379,
-    "home_def_1h": 0.645,
-    "away_att_1h": 1.209,
-    "away_def_1h": 0.788
   },
   "Auxerre": {
     "league": "Ligue 1",
@@ -685,19 +664,61 @@
     "away_att_1h": 1.146,
     "away_def_1h": 1.003
   },
-  "Strasbourg": {
+  "Le Mans": {
     "league": "Ligue 1",
-    "home_att_1h": 0.984,
-    "home_def_1h": 0.734,
-    "away_att_1h": 1.107,
-    "away_def_1h": 1.072
+    "home_att_1h": 1.153,
+    "home_def_1h": 0.927,
+    "away_att_1h": 0.626,
+    "away_def_1h": 1.337
   },
-  "Nantes": {
+  "Brest": {
     "league": "Ligue 1",
-    "home_att_1h": 0.836,
-    "home_def_1h": 1.278,
-    "away_att_1h": 0.776,
-    "away_def_1h": 0.836
+    "home_att_1h": 1.326,
+    "home_def_1h": 1.146,
+    "away_att_1h": 1.021,
+    "away_def_1h": 1.003
+  },
+  "Monaco": {
+    "league": "Ligue 1",
+    "home_att_1h": 1.096,
+    "home_def_1h": 0.994,
+    "away_att_1h": 0.986,
+    "away_def_1h": 1.02
+  },
+  "Troyes": {
+    "league": "Ligue 1",
+    "home_att_1h": 0.911,
+    "home_def_1h": 1.322,
+    "away_att_1h": 0.843,
+    "away_def_1h": 1.048
+  },
+  "Nice": {
+    "league": "Ligue 1",
+    "home_att_1h": 1.02,
+    "home_def_1h": 1.349,
+    "away_att_1h": 0.994,
+    "away_def_1h": 1.263
+  },
+  "Metz": {
+    "league": "Ligue 1",
+    "home_att_1h": 0.621,
+    "home_def_1h": 1.361,
+    "away_att_1h": 0.859,
+    "away_def_1h": 1.624
+  },
+  "Paris FC": {
+    "league": "Ligue 1",
+    "home_att_1h": 1.164,
+    "home_def_1h": 1.021,
+    "away_att_1h": 0.833,
+    "away_def_1h": 0.788
+  },
+  "Paris SG": {
+    "league": "Ligue 1",
+    "home_att_1h": 1.43,
+    "home_def_1h": 0.603,
+    "away_att_1h": 1.531,
+    "away_def_1h": 0.761
   },
   "Lyon": {
     "league": "Ligue 1",
@@ -713,40 +734,19 @@
     "away_att_1h": 1.514,
     "away_def_1h": 1.375
   },
+  "Marseille": {
+    "league": "Ligue 1",
+    "home_att_1h": 1.379,
+    "home_def_1h": 0.645,
+    "away_att_1h": 1.209,
+    "away_def_1h": 0.788
+  },
   "Lille": {
     "league": "Ligue 1",
     "home_att_1h": 0.68,
     "home_def_1h": 0.707,
     "away_att_1h": 0.895,
     "away_def_1h": 0.734
-  },
-  "Brest": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.326,
-    "home_def_1h": 1.146,
-    "away_att_1h": 1.021,
-    "away_def_1h": 1.003
-  },
-  "Paris FC": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.164,
-    "home_def_1h": 1.021,
-    "away_att_1h": 0.833,
-    "away_def_1h": 0.788
-  },
-  "Le Mans": {
-    "league": "Ligue 1",
-    "home_att_1h": 1.153,
-    "home_def_1h": 0.927,
-    "away_att_1h": 0.626,
-    "away_def_1h": 1.337
-  },
-  "Troyes": {
-    "league": "Ligue 1",
-    "home_att_1h": 0.911,
-    "home_def_1h": 1.322,
-    "away_att_1h": 0.843,
-    "away_def_1h": 1.048
   },
   "Toulouse": {
     "league": "Ligue 1",
@@ -755,54 +755,19 @@
     "away_att_1h": 1.084,
     "away_def_1h": 1.111
   },
-  "Angers": {
+  "Nantes": {
     "league": "Ligue 1",
-    "home_att_1h": 0.709,
-    "home_def_1h": 1.41,
-    "away_att_1h": 0.473,
-    "away_def_1h": 1.152
+    "home_att_1h": 0.836,
+    "home_def_1h": 1.278,
+    "away_att_1h": 0.776,
+    "away_def_1h": 0.836
   },
-  "Metz": {
+  "Strasbourg": {
     "league": "Ligue 1",
-    "home_att_1h": 0.621,
-    "home_def_1h": 1.361,
-    "away_att_1h": 0.859,
-    "away_def_1h": 1.624
-  },
-  "Nijmegen": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.933,
-    "home_def_1h": 1.446,
-    "away_att_1h": 1.346,
-    "away_def_1h": 0.892
-  },
-  "Willem II": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.536,
-    "home_def_1h": 1.185,
-    "away_att_1h": 0.698,
-    "away_def_1h": 1.042
-  },
-  "Den Haag": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.584,
-    "home_def_1h": 1.69,
-    "away_att_1h": 0.698,
-    "away_def_1h": 1.042
-  },
-  "Heracles": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.884,
-    "home_def_1h": 1.372,
-    "away_att_1h": 0.607,
-    "away_def_1h": 1.405
-  },
-  "PSV": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.854,
-    "home_def_1h": 0.993,
-    "away_att_1h": 2.0,
-    "away_def_1h": 0.682
+    "home_att_1h": 0.984,
+    "home_def_1h": 0.734,
+    "away_att_1h": 1.107,
+    "away_def_1h": 1.072
   },
   "AZ Alkmaar": {
     "league": "Eredivisie",
@@ -811,68 +776,12 @@
     "away_att_1h": 0.742,
     "away_def_1h": 1.059
   },
-  "Cambuur": {
+  "Willem II": {
     "league": "Eredivisie",
-    "home_att_1h": 1.143,
-    "home_def_1h": 1.914,
-    "away_att_1h": 1.063,
-    "away_def_1h": 0.637
-  },
-  "Ajax": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.509,
-    "home_def_1h": 0.717,
-    "away_att_1h": 1.394,
-    "away_def_1h": 0.663
-  },
-  "Sparta Rotterdam": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.766,
-    "home_def_1h": 1.044,
-    "away_att_1h": 0.664,
-    "away_def_1h": 0.967
-  },
-  "Telstar": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.017,
-    "home_def_1h": 1.295,
-    "away_att_1h": 0.641,
-    "away_def_1h": 0.933
-  },
-  "Groningen": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.105,
-    "home_def_1h": 1.058,
-    "away_att_1h": 1.133,
-    "away_def_1h": 0.837
-  },
-  "Utrecht": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.808,
-    "home_def_1h": 0.691,
-    "away_att_1h": 0.842,
-    "away_def_1h": 1.143
-  },
-  "Zwolle": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.85,
-    "home_def_1h": 0.943,
-    "away_att_1h": 0.842,
-    "away_def_1h": 1.436
-  },
-  "Feyenoord": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.227,
-    "home_def_1h": 0.768,
-    "away_att_1h": 1.593,
-    "away_def_1h": 0.943
-  },
-  "Go Ahead Eagles": {
-    "league": "Eredivisie",
-    "home_att_1h": 1.053,
-    "home_def_1h": 0.82,
-    "away_att_1h": 0.668,
-    "away_def_1h": 1.226
+    "home_att_1h": 0.536,
+    "home_def_1h": 1.185,
+    "away_att_1h": 0.698,
+    "away_def_1h": 1.042
   },
   "NAC Breda": {
     "league": "Eredivisie",
@@ -881,26 +790,12 @@
     "away_att_1h": 0.538,
     "away_def_1h": 1.058
   },
-  "Excelsior": {
+  "Cambuur": {
     "league": "Eredivisie",
-    "home_att_1h": 0.663,
-    "home_def_1h": 1.029,
-    "away_att_1h": 1.245,
-    "away_def_1h": 0.892
-  },
-  "Volendam": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.769,
-    "home_def_1h": 0.885,
-    "away_att_1h": 0.399,
-    "away_def_1h": 1.462
-  },
-  "For Sittard": {
-    "league": "Eredivisie",
-    "home_att_1h": 0.975,
-    "home_def_1h": 0.842,
-    "away_att_1h": 0.943,
-    "away_def_1h": 1.185
+    "home_att_1h": 1.143,
+    "home_def_1h": 1.914,
+    "away_att_1h": 1.063,
+    "away_def_1h": 0.637
   },
   "Heerenveen": {
     "league": "Eredivisie",
@@ -909,6 +804,90 @@
     "away_att_1h": 0.977,
     "away_def_1h": 0.88
   },
+  "Zwolle": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.85,
+    "home_def_1h": 0.943,
+    "away_att_1h": 0.842,
+    "away_def_1h": 1.436
+  },
+  "Go Ahead Eagles": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.053,
+    "home_def_1h": 0.82,
+    "away_att_1h": 0.668,
+    "away_def_1h": 1.226
+  },
+  "Utrecht": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.808,
+    "home_def_1h": 0.691,
+    "away_att_1h": 0.842,
+    "away_def_1h": 1.143
+  },
+  "Den Haag": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.584,
+    "home_def_1h": 1.69,
+    "away_att_1h": 0.698,
+    "away_def_1h": 1.042
+  },
+  "For Sittard": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.975,
+    "home_def_1h": 0.842,
+    "away_att_1h": 0.943,
+    "away_def_1h": 1.185
+  },
+  "Feyenoord": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.227,
+    "home_def_1h": 0.768,
+    "away_att_1h": 1.593,
+    "away_def_1h": 0.943
+  },
+  "Sparta Rotterdam": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.766,
+    "home_def_1h": 1.044,
+    "away_att_1h": 0.664,
+    "away_def_1h": 0.967
+  },
+  "Nijmegen": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.933,
+    "home_def_1h": 1.446,
+    "away_att_1h": 1.346,
+    "away_def_1h": 0.892
+  },
+  "PSV": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.854,
+    "home_def_1h": 0.993,
+    "away_att_1h": 2.0,
+    "away_def_1h": 0.682
+  },
+  "Ajax": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.509,
+    "home_def_1h": 0.717,
+    "away_att_1h": 1.394,
+    "away_def_1h": 0.663
+  },
+  "Telstar": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.017,
+    "home_def_1h": 1.295,
+    "away_att_1h": 0.641,
+    "away_def_1h": 0.933
+  },
+  "Excelsior": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.663,
+    "home_def_1h": 1.029,
+    "away_att_1h": 1.245,
+    "away_def_1h": 0.892
+  },
   "Twente": {
     "league": "Eredivisie",
     "home_att_1h": 0.75,
@@ -916,26 +895,26 @@
     "away_att_1h": 1.245,
     "away_def_1h": 0.682
   },
-  "Moreirense": {
-    "league": "Primeira Liga",
-    "home_att_1h": 0.761,
-    "home_def_1h": 0.994,
-    "away_att_1h": 1.06,
-    "away_def_1h": 1.042
+  "Volendam": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.769,
+    "home_def_1h": 0.885,
+    "away_att_1h": 0.399,
+    "away_def_1h": 1.462
   },
-  "Sp Lisbon": {
-    "league": "Primeira Liga",
-    "home_att_1h": 1.884,
-    "home_def_1h": 0.47,
-    "away_att_1h": 1.453,
-    "away_def_1h": 0.648
+  "Groningen": {
+    "league": "Eredivisie",
+    "home_att_1h": 1.105,
+    "home_def_1h": 1.058,
+    "away_att_1h": 1.133,
+    "away_def_1h": 0.837
   },
-  "Benfica": {
-    "league": "Primeira Liga",
-    "home_att_1h": 1.716,
-    "home_def_1h": 0.667,
-    "away_att_1h": 1.649,
-    "away_def_1h": 0.424
+  "Heracles": {
+    "league": "Eredivisie",
+    "home_att_1h": 0.884,
+    "home_def_1h": 1.372,
+    "away_att_1h": 0.607,
+    "away_def_1h": 1.405
   },
   "Nacional": {
     "league": "Primeira Liga",
@@ -944,40 +923,26 @@
     "away_att_1h": 0.994,
     "away_def_1h": 0.929
   },
-  "Arouca": {
+  "Alverca": {
     "league": "Primeira Liga",
-    "home_att_1h": 1.022,
-    "home_def_1h": 1.303,
-    "away_att_1h": 0.834,
-    "away_def_1h": 1.331
+    "home_att_1h": 0.648,
+    "home_def_1h": 0.994,
+    "away_att_1h": 1.06,
+    "away_def_1h": 1.21
   },
-  "Maritimo": {
+  "Casa Pia": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.507,
-    "home_def_1h": 1.531,
-    "away_att_1h": 1.134,
-    "away_def_1h": 1.501
+    "home_att_1h": 0.873,
+    "home_def_1h": 1.191,
+    "away_att_1h": 0.667,
+    "away_def_1h": 1.21
   },
-  "AVS": {
+  "Tondela": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.64,
-    "home_def_1h": 1.151,
-    "away_att_1h": 0.54,
-    "away_def_1h": 1.763
-  },
-  "Porto": {
-    "league": "Primeira Liga",
-    "home_att_1h": 1.491,
-    "home_def_1h": 0.274,
-    "away_att_1h": 1.453,
-    "away_def_1h": 0.48
-  },
-  "Estoril": {
-    "league": "Primeira Liga",
-    "home_att_1h": 0.986,
-    "home_def_1h": 1.453,
-    "away_att_1h": 0.963,
-    "away_def_1h": 1.313
+    "home_att_1h": 0.565,
+    "home_def_1h": 0.889,
+    "away_att_1h": 0.627,
+    "away_def_1h": 1.239
   },
   "Academico Viseu": {
     "league": "Primeira Liga",
@@ -993,26 +958,26 @@
     "away_att_1h": 0.536,
     "away_def_1h": 0.761
   },
-  "Santa Clara": {
+  "Gil Vicente": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.817,
-    "home_def_1h": 0.798,
-    "away_att_1h": 0.929,
-    "away_def_1h": 0.929
+    "home_att_1h": 0.952,
+    "home_def_1h": 0.707,
+    "away_att_1h": 1.099,
+    "away_def_1h": 0.906
   },
-  "Guimaraes": {
+  "Maritimo": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.897,
-    "home_def_1h": 0.77,
-    "away_att_1h": 0.692,
-    "away_def_1h": 1.255
+    "home_att_1h": 0.507,
+    "home_def_1h": 1.531,
+    "away_att_1h": 1.134,
+    "away_def_1h": 1.501
   },
-  "Casa Pia": {
+  "AVS": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.873,
-    "home_def_1h": 1.191,
-    "away_att_1h": 0.667,
-    "away_def_1h": 1.21
+    "home_att_1h": 0.64,
+    "home_def_1h": 1.151,
+    "away_att_1h": 0.54,
+    "away_def_1h": 1.763
   },
   "Estrela": {
     "league": "Primeira Liga",
@@ -1021,26 +986,12 @@
     "away_att_1h": 0.929,
     "away_def_1h": 1.266
   },
-  "Tondela": {
+  "Estoril": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.565,
-    "home_def_1h": 0.889,
-    "away_att_1h": 0.627,
-    "away_def_1h": 1.239
-  },
-  "Famalicao": {
-    "league": "Primeira Liga",
-    "home_att_1h": 0.964,
-    "home_def_1h": 0.827,
-    "away_att_1h": 0.77,
-    "away_def_1h": 0.626
-  },
-  "Alverca": {
-    "league": "Primeira Liga",
-    "home_att_1h": 0.648,
-    "home_def_1h": 0.994,
-    "away_att_1h": 1.06,
-    "away_def_1h": 1.21
+    "home_att_1h": 0.986,
+    "home_def_1h": 1.453,
+    "away_att_1h": 0.963,
+    "away_def_1h": 1.313
   },
   "Sp Braga": {
     "league": "Primeira Liga",
@@ -1049,110 +1000,61 @@
     "away_att_1h": 1.34,
     "away_def_1h": 0.897
   },
-  "Gil Vicente": {
+  "Porto": {
     "league": "Primeira Liga",
-    "home_att_1h": 0.952,
-    "home_def_1h": 0.707,
-    "away_att_1h": 1.099,
-    "away_def_1h": 0.906
+    "home_att_1h": 1.491,
+    "home_def_1h": 0.274,
+    "away_att_1h": 1.453,
+    "away_def_1h": 0.48
   },
-  "Waregem": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.064,
-    "home_def_1h": 1.378,
-    "away_att_1h": 1.006,
-    "away_def_1h": 1.167
+  "Sp Lisbon": {
+    "league": "Primeira Liga",
+    "home_att_1h": 1.884,
+    "home_def_1h": 0.47,
+    "away_att_1h": 1.453,
+    "away_def_1h": 0.648
   },
-  "St. Gilloise": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.236,
-    "home_def_1h": 0.477,
-    "away_att_1h": 1.173,
-    "away_def_1h": 0.658
+  "Santa Clara": {
+    "league": "Primeira Liga",
+    "home_att_1h": 0.817,
+    "home_def_1h": 0.798,
+    "away_att_1h": 0.929,
+    "away_def_1h": 0.929
   },
-  "Anderlecht": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.995,
-    "home_def_1h": 0.883,
-    "away_att_1h": 0.767,
-    "away_def_1h": 1.332
+  "Benfica": {
+    "league": "Primeira Liga",
+    "home_att_1h": 1.716,
+    "home_def_1h": 0.667,
+    "away_att_1h": 1.649,
+    "away_def_1h": 0.424
   },
-  "Gent": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.091,
-    "home_def_1h": 0.941,
-    "away_att_1h": 0.941,
-    "away_def_1h": 0.995
+  "Moreirense": {
+    "league": "Primeira Liga",
+    "home_att_1h": 0.761,
+    "home_def_1h": 0.994,
+    "away_att_1h": 1.06,
+    "away_def_1h": 1.042
   },
-  "Cercle Brugge": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.012,
-    "home_def_1h": 1.378,
-    "away_att_1h": 1.502,
-    "away_def_1h": 0.909
+  "Guimaraes": {
+    "league": "Primeira Liga",
+    "home_att_1h": 0.897,
+    "home_def_1h": 0.77,
+    "away_att_1h": 0.692,
+    "away_def_1h": 1.255
   },
-  "Lommel SK": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.635,
-    "home_def_1h": 0.691,
-    "away_att_1h": 1.018,
-    "away_def_1h": 0.906
+  "Famalicao": {
+    "league": "Primeira Liga",
+    "home_att_1h": 0.964,
+    "home_def_1h": 0.827,
+    "away_att_1h": 0.77,
+    "away_def_1h": 0.626
   },
-  "Club Brugge": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.813,
-    "home_def_1h": 0.593,
-    "away_att_1h": 1.521,
-    "away_def_1h": 0.851
-  },
-  "Beveren": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.77,
-    "home_def_1h": 0.691,
-    "away_att_1h": 0.691,
-    "away_def_1h": 1.448
-  },
-  "Westerlo": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.947,
-    "home_def_1h": 1.579,
-    "away_att_1h": 0.941,
-    "away_def_1h": 1.091
-  },
-  "Oud-Heverlee Leuven": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.851,
-    "home_def_1h": 1.057,
-    "away_att_1h": 0.709,
-    "away_def_1h": 0.61
-  },
-  "Charleroi": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.091,
-    "home_def_1h": 1.057,
-    "away_att_1h": 0.999,
-    "away_def_1h": 0.851
-  },
-  "Genk": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.091,
-    "home_def_1h": 1.173,
-    "away_att_1h": 1.173,
-    "away_def_1h": 0.851
-  },
-  "St Truiden": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 1.043,
-    "home_def_1h": 0.883,
-    "away_att_1h": 1.115,
-    "away_def_1h": 1.091
-  },
-  "Mechelen": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.947,
-    "home_def_1h": 0.999,
-    "away_att_1h": 0.941,
-    "away_def_1h": 1.284
+  "Arouca": {
+    "league": "Primeira Liga",
+    "home_att_1h": 1.022,
+    "home_def_1h": 1.303,
+    "away_att_1h": 0.834,
+    "away_def_1h": 1.331
   },
   "Antwerp": {
     "league": "Belgian Pro League",
@@ -1161,19 +1063,12 @@
     "away_att_1h": 0.883,
     "away_def_1h": 0.803
   },
-  "Standard": {
+  "Westerlo": {
     "league": "Belgian Pro League",
-    "home_att_1h": 0.658,
-    "home_def_1h": 0.883,
-    "away_att_1h": 1.289,
-    "away_def_1h": 0.947
-  },
-  "Dender": {
-    "league": "Belgian Pro League",
-    "home_att_1h": 0.83,
-    "home_def_1h": 1.047,
-    "away_att_1h": 0.591,
-    "away_def_1h": 1.063
+    "home_att_1h": 0.947,
+    "home_def_1h": 1.579,
+    "away_att_1h": 0.941,
+    "away_def_1h": 1.091
   },
   "Kortrijk": {
     "league": "Belgian Pro League",
@@ -1182,6 +1077,34 @@
     "away_att_1h": 0.527,
     "away_def_1h": 1.448
   },
+  "Club Brugge": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.813,
+    "home_def_1h": 0.593,
+    "away_att_1h": 1.521,
+    "away_def_1h": 0.851
+  },
+  "Anderlecht": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.995,
+    "home_def_1h": 0.883,
+    "away_att_1h": 0.767,
+    "away_def_1h": 1.332
+  },
+  "Waregem": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.064,
+    "home_def_1h": 1.378,
+    "away_att_1h": 1.006,
+    "away_def_1h": 1.167
+  },
+  "Mechelen": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.947,
+    "home_def_1h": 0.999,
+    "away_att_1h": 0.941,
+    "away_def_1h": 1.284
+  },
   "RAAL La Louviere": {
     "league": "Belgian Pro League",
     "home_att_1h": 0.807,
@@ -1189,61 +1112,89 @@
     "away_att_1h": 0.592,
     "away_def_1h": 1.261
   },
-  "Konyaspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.806,
-    "home_def_1h": 0.905,
-    "away_att_1h": 0.871,
-    "away_def_1h": 1.26
+  "Charleroi": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.091,
+    "home_def_1h": 1.057,
+    "away_att_1h": 0.999,
+    "away_def_1h": 0.851
   },
-  "Rizespor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 1.047,
-    "home_def_1h": 0.805,
-    "away_att_1h": 0.969,
-    "away_def_1h": 1.011
+  "Cercle Brugge": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.012,
+    "home_def_1h": 1.378,
+    "away_att_1h": 1.502,
+    "away_def_1h": 0.909
   },
-  "Gaziantep": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.754,
-    "home_def_1h": 1.671,
-    "away_att_1h": 0.937,
-    "away_def_1h": 0.728
+  "Beveren": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.77,
+    "home_def_1h": 0.691,
+    "away_att_1h": 0.691,
+    "away_def_1h": 1.448
   },
-  "Kayserispor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.332,
-    "home_def_1h": 1.426,
-    "away_att_1h": 0.279,
-    "away_def_1h": 1.113
+  "Dender": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.83,
+    "home_def_1h": 1.047,
+    "away_att_1h": 0.591,
+    "away_def_1h": 1.063
   },
-  "Erzurumspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.706,
-    "home_def_1h": 1.105,
-    "away_att_1h": 0.532,
-    "away_def_1h": 0.77
+  "St Truiden": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.043,
+    "home_def_1h": 0.883,
+    "away_att_1h": 1.115,
+    "away_def_1h": 1.091
   },
-  "Genclerbirligi": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.96,
-    "home_def_1h": 1.032,
-    "away_att_1h": 0.54,
-    "away_def_1h": 1.526
+  "St. Gilloise": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.236,
+    "home_def_1h": 0.477,
+    "away_att_1h": 1.173,
+    "away_def_1h": 0.658
   },
-  "Alanyaspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.781,
-    "home_def_1h": 1.136,
-    "away_att_1h": 0.905,
-    "away_def_1h": 0.703
+  "Genk": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.091,
+    "home_def_1h": 1.173,
+    "away_att_1h": 1.173,
+    "away_def_1h": 0.851
   },
-  "Kocaelispor": {
+  "Gent": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 1.091,
+    "home_def_1h": 0.941,
+    "away_att_1h": 0.941,
+    "away_def_1h": 0.995
+  },
+  "Lommel SK": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.635,
+    "home_def_1h": 0.691,
+    "away_att_1h": 1.018,
+    "away_def_1h": 0.906
+  },
+  "Standard": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.658,
+    "home_def_1h": 0.883,
+    "away_att_1h": 1.289,
+    "away_def_1h": 0.947
+  },
+  "Oud-Heverlee Leuven": {
+    "league": "Belgian Pro League",
+    "home_att_1h": 0.851,
+    "home_def_1h": 1.057,
+    "away_att_1h": 0.709,
+    "away_def_1h": 0.61
+  },
+  "Samsunspor": {
     "league": "Turkish Super Lig",
-    "home_att_1h": 0.728,
-    "home_def_1h": 0.606,
-    "away_att_1h": 0.777,
-    "away_def_1h": 0.806
+    "home_att_1h": 0.941,
+    "home_def_1h": 1.069,
+    "away_att_1h": 1.096,
+    "away_def_1h": 1.32
   },
   "Fenerbahce": {
     "league": "Turkish Super Lig",
@@ -1252,68 +1203,12 @@
     "away_att_1h": 1.48,
     "away_def_1h": 0.96
   },
-  "Karagumruk": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.971,
-    "home_def_1h": 1.073,
-    "away_att_1h": 0.543,
-    "away_def_1h": 1.113
-  },
   "Goztep": {
     "league": "Turkish Super Lig",
     "home_att_1h": 1.101,
     "home_def_1h": 0.805,
     "away_att_1h": 0.905,
     "away_def_1h": 0.703
-  },
-  "Trabzonspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 1.367,
-    "home_def_1h": 0.871,
-    "away_att_1h": 1.544,
-    "away_def_1h": 1.063
-  },
-  "Galatasaray": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 1.371,
-    "home_def_1h": 0.457,
-    "away_att_1h": 1.93,
-    "away_def_1h": 0.622
-  },
-  "Amedspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 1.202,
-    "home_def_1h": 0.797,
-    "away_att_1h": 0.869,
-    "away_def_1h": 1.041
-  },
-  "Corum": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.77,
-    "home_def_1h": 1.543,
-    "away_att_1h": 1.26,
-    "away_def_1h": 1.202
-  },
-  "Antalyaspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.9,
-    "home_def_1h": 1.161,
-    "away_att_1h": 0.543,
-    "away_def_1h": 1.113
-  },
-  "Eyupspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.549,
-    "home_def_1h": 1.416,
-    "away_att_1h": 0.606,
-    "away_def_1h": 1.313
-  },
-  "Samsunspor": {
-    "league": "Turkish Super Lig",
-    "home_att_1h": 0.941,
-    "home_def_1h": 1.069,
-    "away_att_1h": 1.096,
-    "away_def_1h": 1.32
   },
   "Kasimpasa": {
     "league": "Turkish Super Lig",
@@ -1329,6 +1224,41 @@
     "away_att_1h": 1.202,
     "away_def_1h": 0.675
   },
+  "Kayserispor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.332,
+    "home_def_1h": 1.426,
+    "away_att_1h": 0.279,
+    "away_def_1h": 1.113
+  },
+  "Karagumruk": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.971,
+    "home_def_1h": 1.073,
+    "away_att_1h": 0.543,
+    "away_def_1h": 1.113
+  },
+  "Amedspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 1.202,
+    "home_def_1h": 0.797,
+    "away_att_1h": 0.869,
+    "away_def_1h": 1.041
+  },
+  "Genclerbirligi": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.96,
+    "home_def_1h": 1.032,
+    "away_att_1h": 0.54,
+    "away_def_1h": 1.526
+  },
+  "Konyaspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.806,
+    "home_def_1h": 0.905,
+    "away_att_1h": 0.871,
+    "away_def_1h": 1.26
+  },
   "Besiktas": {
     "league": "Turkish Super Lig",
     "home_att_1h": 1.525,
@@ -1336,19 +1266,82 @@
     "away_att_1h": 1.466,
     "away_def_1h": 0.835
   },
-  "Hearts": {
-    "league": "Scottish Premiership",
-    "home_att_1h": 1.204,
-    "home_def_1h": 0.734,
-    "away_att_1h": 1.439,
-    "away_def_1h": 1.065
+  "Gaziantep": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.754,
+    "home_def_1h": 1.671,
+    "away_att_1h": 0.937,
+    "away_def_1h": 0.728
   },
-  "Aberdeen": {
+  "Galatasaray": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 1.371,
+    "home_def_1h": 0.457,
+    "away_att_1h": 1.93,
+    "away_def_1h": 0.622
+  },
+  "Erzurumspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.706,
+    "home_def_1h": 1.105,
+    "away_att_1h": 0.532,
+    "away_def_1h": 0.77
+  },
+  "Antalyaspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.9,
+    "home_def_1h": 1.161,
+    "away_att_1h": 0.543,
+    "away_def_1h": 1.113
+  },
+  "Trabzonspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 1.367,
+    "home_def_1h": 0.871,
+    "away_att_1h": 1.544,
+    "away_def_1h": 1.063
+  },
+  "Corum": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.77,
+    "home_def_1h": 1.543,
+    "away_att_1h": 1.26,
+    "away_def_1h": 1.202
+  },
+  "Eyupspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.549,
+    "home_def_1h": 1.416,
+    "away_att_1h": 0.606,
+    "away_def_1h": 1.313
+  },
+  "Rizespor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 1.047,
+    "home_def_1h": 0.805,
+    "away_att_1h": 0.969,
+    "away_def_1h": 1.011
+  },
+  "Alanyaspor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.781,
+    "home_def_1h": 1.136,
+    "away_att_1h": 0.905,
+    "away_def_1h": 0.703
+  },
+  "Kocaelispor": {
+    "league": "Turkish Super Lig",
+    "home_att_1h": 0.728,
+    "home_def_1h": 0.606,
+    "away_att_1h": 0.777,
+    "away_def_1h": 0.806
+  },
+  "Dundee": {
     "league": "Scottish Premiership",
-    "home_att_1h": 0.773,
-    "home_def_1h": 0.836,
-    "away_att_1h": 0.836,
-    "away_def_1h": 1.075
+    "home_att_1h": 0.989,
+    "home_def_1h": 1.394,
+    "away_att_1h": 0.633,
+    "away_def_1h": 0.902
   },
   "Motherwell": {
     "league": "Scottish Premiership",
@@ -1364,27 +1357,6 @@
     "away_att_1h": 1.14,
     "away_def_1h": 1.075
   },
-  "Livingston": {
-    "league": "Scottish Premiership",
-    "home_att_1h": 0.873,
-    "home_def_1h": 1.511,
-    "away_att_1h": 0.573,
-    "away_def_1h": 1.145
-  },
-  "St Johnstone": {
-    "league": "Scottish Premiership",
-    "home_att_1h": 1.024,
-    "home_def_1h": 1.01,
-    "away_att_1h": 1.057,
-    "away_def_1h": 1.052
-  },
-  "St Mirren": {
-    "league": "Scottish Premiership",
-    "home_att_1h": 0.6,
-    "home_def_1h": 0.886,
-    "away_att_1h": 0.734,
-    "away_def_1h": 0.989
-  },
   "Kilmarnock": {
     "league": "Scottish Premiership",
     "home_att_1h": 1.032,
@@ -1392,19 +1364,19 @@
     "away_att_1h": 0.836,
     "away_def_1h": 1.334
   },
-  "Hibernian": {
+  "Livingston": {
     "league": "Scottish Premiership",
-    "home_att_1h": 0.945,
-    "home_def_1h": 1.14,
-    "away_att_1h": 1.072,
-    "away_def_1h": 0.931
+    "home_att_1h": 0.873,
+    "home_def_1h": 1.511,
+    "away_att_1h": 0.573,
+    "away_def_1h": 1.145
   },
-  "Dundee": {
+  "St Mirren": {
     "league": "Scottish Premiership",
-    "home_att_1h": 0.989,
-    "home_def_1h": 1.394,
-    "away_att_1h": 0.633,
-    "away_def_1h": 0.902
+    "home_att_1h": 0.6,
+    "home_def_1h": 0.886,
+    "away_att_1h": 0.734,
+    "away_def_1h": 0.989
   },
   "Celtic": {
     "league": "Scottish Premiership",
@@ -1420,6 +1392,20 @@
     "away_att_1h": 1.343,
     "away_def_1h": 0.773
   },
+  "Aberdeen": {
+    "league": "Scottish Premiership",
+    "home_att_1h": 0.773,
+    "home_def_1h": 0.836,
+    "away_att_1h": 0.836,
+    "away_def_1h": 1.075
+  },
+  "Hearts": {
+    "league": "Scottish Premiership",
+    "home_att_1h": 1.204,
+    "home_def_1h": 0.734,
+    "away_att_1h": 1.439,
+    "away_def_1h": 1.065
+  },
   "Falkirk": {
     "league": "Scottish Premiership",
     "home_att_1h": 1.126,
@@ -1427,12 +1413,26 @@
     "away_att_1h": 0.863,
     "away_def_1h": 1.02
   },
-  "Kifisia": {
+  "Hibernian": {
+    "league": "Scottish Premiership",
+    "home_att_1h": 0.945,
+    "home_def_1h": 1.14,
+    "away_att_1h": 1.072,
+    "away_def_1h": 0.931
+  },
+  "St Johnstone": {
+    "league": "Scottish Premiership",
+    "home_att_1h": 1.024,
+    "home_def_1h": 1.01,
+    "away_att_1h": 1.057,
+    "away_def_1h": 1.052
+  },
+  "Larisa": {
     "league": "Super League Greece",
-    "home_att_1h": 0.837,
-    "home_def_1h": 1.048,
-    "away_att_1h": 1.118,
-    "away_def_1h": 1.087
+    "home_att_1h": 0.708,
+    "home_def_1h": 1.659,
+    "away_att_1h": 0.643,
+    "away_def_1h": 1.169
   },
   "OFI Crete": {
     "league": "Super League Greece",
@@ -1441,20 +1441,6 @@
     "away_att_1h": 0.9,
     "away_def_1h": 1.221
   },
-  "Panathinaikos": {
-    "league": "Super League Greece",
-    "home_att_1h": 1.274,
-    "home_def_1h": 0.75,
-    "away_att_1h": 1.201,
-    "away_def_1h": 0.684
-  },
-  "Asteras Tripolis": {
-    "league": "Super League Greece",
-    "home_att_1h": 0.954,
-    "home_def_1h": 1.487,
-    "away_att_1h": 0.796,
-    "away_def_1h": 0.97
-  },
   "Panserraikos": {
     "league": "Super League Greece",
     "home_att_1h": 0.379,
@@ -1462,19 +1448,19 @@
     "away_att_1h": 0.92,
     "away_def_1h": 1.695
   },
-  "PAOK": {
+  "Volos NFC": {
     "league": "Super League Greece",
-    "home_att_1h": 1.332,
-    "home_def_1h": 0.65,
-    "away_att_1h": 1.638,
-    "away_def_1h": 0.822
+    "home_att_1h": 0.544,
+    "home_def_1h": 1.247,
+    "away_att_1h": 0.941,
+    "away_def_1h": 1.332
   },
-  "Aris": {
+  "Kalamata": {
     "league": "Super League Greece",
-    "home_att_1h": 1.045,
-    "home_def_1h": 0.701,
-    "away_att_1h": 0.868,
-    "away_def_1h": 0.867
+    "home_att_1h": 1.057,
+    "home_def_1h": 0.841,
+    "away_att_1h": 0.806,
+    "away_def_1h": 1.413
   },
   "Levadeiakos": {
     "league": "Super League Greece",
@@ -1490,20 +1476,6 @@
     "away_att_1h": 1.01,
     "away_def_1h": 1.057
   },
-  "AEK": {
-    "league": "Super League Greece",
-    "home_att_1h": 1.274,
-    "home_def_1h": 0.449,
-    "away_att_1h": 0.935,
-    "away_def_1h": 0.599
-  },
-  "Panetolikos": {
-    "league": "Super League Greece",
-    "home_att_1h": 0.737,
-    "home_def_1h": 1.468,
-    "away_att_1h": 0.698,
-    "away_def_1h": 1.236
-  },
   "Olympiakos": {
     "league": "Super League Greece",
     "home_att_1h": 0.933,
@@ -1511,19 +1483,12 @@
     "away_att_1h": 1.351,
     "away_def_1h": 0.255
   },
-  "Volos NFC": {
+  "Kifisia": {
     "league": "Super League Greece",
-    "home_att_1h": 0.544,
-    "home_def_1h": 1.247,
-    "away_att_1h": 0.941,
-    "away_def_1h": 1.332
-  },
-  "Larisa": {
-    "league": "Super League Greece",
-    "home_att_1h": 0.708,
-    "home_def_1h": 1.659,
-    "away_att_1h": 0.643,
-    "away_def_1h": 1.169
+    "home_att_1h": 0.837,
+    "home_def_1h": 1.048,
+    "away_att_1h": 1.118,
+    "away_def_1h": 1.087
   },
   "Atromitos": {
     "league": "Super League Greece",
@@ -1532,40 +1497,68 @@
     "away_att_1h": 1.188,
     "away_def_1h": 0.987
   },
-  "Kalamata": {
+  "Panathinaikos": {
     "league": "Super League Greece",
-    "home_att_1h": 1.057,
-    "home_def_1h": 0.841,
-    "away_att_1h": 0.806,
-    "away_def_1h": 1.413
+    "home_att_1h": 1.274,
+    "home_def_1h": 0.75,
+    "away_att_1h": 1.201,
+    "away_def_1h": 0.684
   },
-  "Middlesbrough": {
-    "league": "Championship",
-    "home_att_1h": 0.999,
-    "home_def_1h": 0.852,
-    "away_att_1h": 1.458,
-    "away_def_1h": 0.671
+  "AEK": {
+    "league": "Super League Greece",
+    "home_att_1h": 1.274,
+    "home_def_1h": 0.449,
+    "away_att_1h": 0.935,
+    "away_def_1h": 0.599
   },
-  "Lincoln": {
+  "PAOK": {
+    "league": "Super League Greece",
+    "home_att_1h": 1.332,
+    "home_def_1h": 0.65,
+    "away_att_1h": 1.638,
+    "away_def_1h": 0.822
+  },
+  "Panetolikos": {
+    "league": "Super League Greece",
+    "home_att_1h": 0.737,
+    "home_def_1h": 1.468,
+    "away_att_1h": 0.698,
+    "away_def_1h": 1.236
+  },
+  "Asteras Tripolis": {
+    "league": "Super League Greece",
+    "home_att_1h": 0.954,
+    "home_def_1h": 1.487,
+    "away_att_1h": 0.796,
+    "away_def_1h": 0.97
+  },
+  "Aris": {
+    "league": "Super League Greece",
+    "home_att_1h": 1.045,
+    "home_def_1h": 0.701,
+    "away_att_1h": 0.868,
+    "away_def_1h": 0.867
+  },
+  "Sheffield United": {
     "league": "Championship",
-    "home_att_1h": 0.935,
-    "home_def_1h": 1.123,
+    "home_att_1h": 1.048,
+    "home_def_1h": 1.023,
+    "away_att_1h": 1.348,
+    "away_def_1h": 0.805
+  },
+  "Portsmouth": {
+    "league": "Championship",
+    "home_att_1h": 0.822,
+    "home_def_1h": 0.926,
+    "away_att_1h": 0.654,
+    "away_def_1h": 1.038
+  },
+  "Cardiff": {
+    "league": "Championship",
+    "home_att_1h": 1.795,
+    "home_def_1h": 1.368,
     "away_att_1h": 0.81,
-    "away_def_1h": 1.002
-  },
-  "Oxford": {
-    "league": "Championship",
-    "home_att_1h": 0.944,
-    "home_def_1h": 1.236,
-    "away_att_1h": 1.032,
-    "away_def_1h": 1.157
-  },
-  "Leicester": {
-    "league": "Championship",
-    "home_att_1h": 1.157,
-    "home_def_1h": 1.168,
-    "away_att_1h": 0.896,
-    "away_def_1h": 1.157
+    "away_def_1h": 1.207
   },
   "Preston": {
     "league": "Championship",
@@ -1574,6 +1567,34 @@
     "away_att_1h": 1.249,
     "away_def_1h": 1.193
   },
+  "Millwall": {
+    "league": "Championship",
+    "home_att_1h": 1.038,
+    "home_def_1h": 0.555,
+    "away_att_1h": 0.782,
+    "away_def_1h": 0.935
+  },
+  "Oxford": {
+    "league": "Championship",
+    "home_att_1h": 0.944,
+    "home_def_1h": 1.236,
+    "away_att_1h": 1.032,
+    "away_def_1h": 1.157
+  },
+  "West Brom": {
+    "league": "Championship",
+    "home_att_1h": 0.844,
+    "home_def_1h": 0.803,
+    "away_att_1h": 0.878,
+    "away_def_1h": 0.935
+  },
+  "Stoke": {
+    "league": "Championship",
+    "home_att_1h": 1.161,
+    "home_def_1h": 0.492,
+    "away_att_1h": 0.703,
+    "away_def_1h": 0.883
+  },
   "Watford": {
     "league": "Championship",
     "home_att_1h": 0.844,
@@ -1581,12 +1602,19 @@
     "away_att_1h": 0.637,
     "away_def_1h": 1.501
   },
-  "Bolton": {
+  "Birmingham": {
     "league": "Championship",
-    "home_att_1h": 1.318,
-    "home_def_1h": 1.368,
-    "away_att_1h": 1.335,
-    "away_def_1h": 0.798
+    "home_att_1h": 1.503,
+    "home_def_1h": 0.951,
+    "away_att_1h": 0.733,
+    "away_def_1h": 1.161
+  },
+  "Wrexham": {
+    "league": "Championship",
+    "home_att_1h": 1.154,
+    "home_def_1h": 1.249,
+    "away_att_1h": 0.782,
+    "away_def_1h": 0.746
   },
   "Southampton": {
     "league": "Championship",
@@ -1595,18 +1623,39 @@
     "away_att_1h": 1.216,
     "away_def_1h": 0.897
   },
-  "Blackburn": {
+  "Derby": {
     "league": "Championship",
-    "home_att_1h": 0.596,
-    "home_def_1h": 0.975,
-    "away_att_1h": 1.1,
-    "away_def_1h": 0.96
+    "home_att_1h": 0.805,
+    "home_def_1h": 1.299,
+    "away_att_1h": 1.168,
+    "away_def_1h": 0.86
   },
-  "West Brom": {
+  "Charlton": {
     "league": "Championship",
-    "home_att_1h": 0.844,
-    "home_def_1h": 0.803,
-    "away_att_1h": 0.878,
+    "home_att_1h": 0.709,
+    "home_def_1h": 1.216,
+    "away_att_1h": 0.505,
+    "away_def_1h": 0.844
+  },
+  "Bolton": {
+    "league": "Championship",
+    "home_att_1h": 1.318,
+    "home_def_1h": 1.368,
+    "away_att_1h": 1.335,
+    "away_def_1h": 0.798
+  },
+  "Swansea": {
+    "league": "Championship",
+    "home_att_1h": 0.96,
+    "home_def_1h": 1.1,
+    "away_att_1h": 0.782,
+    "away_def_1h": 1.086
+  },
+  "Norwich": {
+    "league": "Championship",
+    "home_att_1h": 0.805,
+    "home_def_1h": 0.902,
+    "away_att_1h": 1.41,
     "away_def_1h": 0.935
   },
   "Sheffield Weds": {
@@ -1616,47 +1665,12 @@
     "away_att_1h": 0.624,
     "away_def_1h": 1.422
   },
-  "Sheffield United": {
+  "Blackburn": {
     "league": "Championship",
-    "home_att_1h": 1.048,
-    "home_def_1h": 1.023,
-    "away_att_1h": 1.348,
-    "away_def_1h": 0.805
-  },
-  "Norwich": {
-    "league": "Championship",
-    "home_att_1h": 0.805,
-    "home_def_1h": 0.902,
-    "away_att_1h": 1.41,
-    "away_def_1h": 0.935
-  },
-  "Derby": {
-    "league": "Championship",
-    "home_att_1h": 0.805,
-    "home_def_1h": 1.299,
-    "away_att_1h": 1.168,
-    "away_def_1h": 0.86
-  },
-  "Birmingham": {
-    "league": "Championship",
-    "home_att_1h": 1.503,
-    "home_def_1h": 0.951,
-    "away_att_1h": 0.733,
-    "away_def_1h": 1.161
-  },
-  "Millwall": {
-    "league": "Championship",
-    "home_att_1h": 1.038,
-    "home_def_1h": 0.555,
-    "away_att_1h": 0.782,
-    "away_def_1h": 0.935
-  },
-  "Portsmouth": {
-    "league": "Championship",
-    "home_att_1h": 0.822,
-    "home_def_1h": 0.926,
-    "away_att_1h": 0.654,
-    "away_def_1h": 1.038
+    "home_att_1h": 0.596,
+    "home_def_1h": 0.975,
+    "away_att_1h": 1.1,
+    "away_def_1h": 0.96
   },
   "Bristol City": {
     "league": "Championship",
@@ -1665,131 +1679,33 @@
     "away_att_1h": 1.071,
     "away_def_1h": 0.973
   },
+  "Lincoln": {
+    "league": "Championship",
+    "home_att_1h": 0.935,
+    "home_def_1h": 1.123,
+    "away_att_1h": 0.81,
+    "away_def_1h": 1.002
+  },
+  "Middlesbrough": {
+    "league": "Championship",
+    "home_att_1h": 0.999,
+    "home_def_1h": 0.852,
+    "away_att_1h": 1.458,
+    "away_def_1h": 0.671
+  },
+  "Leicester": {
+    "league": "Championship",
+    "home_att_1h": 1.157,
+    "home_def_1h": 1.168,
+    "away_att_1h": 0.896,
+    "away_def_1h": 1.157
+  },
   "QPR": {
     "league": "Championship",
     "home_att_1h": 1.199,
     "home_def_1h": 1.023,
     "away_att_1h": 0.852,
     "away_def_1h": 1.309
-  },
-  "Swansea": {
-    "league": "Championship",
-    "home_att_1h": 0.96,
-    "home_def_1h": 1.1,
-    "away_att_1h": 0.782,
-    "away_def_1h": 1.086
-  },
-  "Charlton": {
-    "league": "Championship",
-    "home_att_1h": 0.709,
-    "home_def_1h": 1.216,
-    "away_att_1h": 0.505,
-    "away_def_1h": 0.844
-  },
-  "Cardiff": {
-    "league": "Championship",
-    "home_att_1h": 1.795,
-    "home_def_1h": 1.368,
-    "away_att_1h": 0.81,
-    "away_def_1h": 1.207
-  },
-  "Wrexham": {
-    "league": "Championship",
-    "home_att_1h": 1.154,
-    "home_def_1h": 1.249,
-    "away_att_1h": 0.782,
-    "away_def_1h": 0.746
-  },
-  "Stoke": {
-    "league": "Championship",
-    "home_att_1h": 1.161,
-    "home_def_1h": 0.492,
-    "away_att_1h": 0.703,
-    "away_def_1h": 0.883
-  },
-  "Albacete": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.977,
-    "home_def_1h": 0.993,
-    "away_att_1h": 0.772,
-    "away_def_1h": 1.049
-  },
-  "Sabadell": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.829,
-    "home_def_1h": 0.653,
-    "away_att_1h": 0.56,
-    "away_def_1h": 1.347
-  },
-  "Cultural Leonesa": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.457,
-    "home_def_1h": 1.234,
-    "away_att_1h": 1.234,
-    "away_def_1h": 1.29
-  },
-  "Las Palmas": {
-    "league": "Segunda Division",
-    "home_att_1h": 1.167,
-    "home_def_1h": 0.795,
-    "away_att_1h": 0.964,
-    "away_def_1h": 0.686
-  },
-  "Sp Gijon": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.948,
-    "home_def_1h": 1.021,
-    "away_att_1h": 1.021,
-    "away_def_1h": 0.817
-  },
-  "Mirandes": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.695,
-    "home_def_1h": 1.465,
-    "away_att_1h": 1.081,
-    "away_def_1h": 1.052
-  },
-  "Almeria": {
-    "league": "Segunda Division",
-    "home_att_1h": 1.735,
-    "home_def_1h": 0.795,
-    "away_att_1h": 1.303,
-    "away_def_1h": 0.861
-  },
-  "Castellon": {
-    "league": "Segunda Division",
-    "home_att_1h": 1.337,
-    "home_def_1h": 0.761,
-    "away_att_1h": 1.375,
-    "away_def_1h": 0.666
-  },
-  "Leganes": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.817,
-    "home_def_1h": 1.077,
-    "away_att_1h": 0.682,
-    "away_def_1h": 0.861
-  },
-  "Sociedad B": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.905,
-    "home_def_1h": 1.19,
-    "away_att_1h": 0.908,
-    "away_def_1h": 1.123
-  },
-  "Ceuta": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.948,
-    "home_def_1h": 1.133,
-    "away_att_1h": 1.077,
-    "away_def_1h": 1.429
-  },
-  "Cordoba": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.905,
-    "home_def_1h": 0.964,
-    "away_att_1h": 1.246,
-    "away_def_1h": 1.298
   },
   "Granada": {
     "league": "Segunda Division",
@@ -1798,68 +1714,40 @@
     "away_att_1h": 0.908,
     "away_def_1h": 1.036
   },
-  "Eldense": {
+  "Albacete": {
     "league": "Segunda Division",
-    "home_att_1h": 0.879,
-    "home_def_1h": 1.046,
-    "away_att_1h": 0.75,
-    "away_def_1h": 1.337
+    "home_att_1h": 0.977,
+    "home_def_1h": 0.993,
+    "away_att_1h": 0.772,
+    "away_def_1h": 1.049
   },
-  "Burgos": {
+  "Leganes": {
     "league": "Segunda Division",
-    "home_att_1h": 0.921,
-    "home_def_1h": 0.882,
-    "away_att_1h": 1.051,
-    "away_def_1h": 1.112
-  },
-  "Valladolid": {
-    "league": "Segunda Division",
-    "home_att_1h": 1.123,
-    "home_def_1h": 1.021,
-    "away_att_1h": 1.077,
-    "away_def_1h": 0.948
-  },
-  "Andorra": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.905,
-    "home_def_1h": 1.359,
-    "away_att_1h": 1.133,
+    "home_att_1h": 0.817,
+    "home_def_1h": 1.077,
+    "away_att_1h": 0.682,
     "away_def_1h": 0.861
   },
-  "Zaragoza": {
+  "Ceuta": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.948,
+    "home_def_1h": 1.133,
+    "away_att_1h": 1.077,
+    "away_def_1h": 1.429
+  },
+  "Cultural Leonesa": {
     "league": "Segunda Division",
     "home_att_1h": 0.457,
-    "home_def_1h": 0.927,
-    "away_att_1h": 0.774,
-    "away_def_1h": 0.933
+    "home_def_1h": 1.234,
+    "away_att_1h": 1.234,
+    "away_def_1h": 1.29
   },
-  "Cadiz": {
+  "Castellon": {
     "league": "Segunda Division",
-    "home_att_1h": 0.751,
-    "home_def_1h": 1.265,
-    "away_att_1h": 0.761,
-    "away_def_1h": 1.112
-  },
-  "Huesca": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.636,
-    "home_def_1h": 1.158,
-    "away_att_1h": 0.697,
-    "away_def_1h": 1.052
-  },
-  "Celta B": {
-    "league": "Segunda Division",
-    "home_att_1h": 0.994,
-    "home_def_1h": 1.341,
-    "away_att_1h": 0.75,
-    "away_def_1h": 1.451
-  },
-  "Tenerife": {
-    "league": "Segunda Division",
-    "home_att_1h": 1.222,
-    "home_def_1h": 0.603,
-    "away_att_1h": 0.898,
-    "away_def_1h": 1.451
+    "home_att_1h": 1.337,
+    "home_def_1h": 0.761,
+    "away_att_1h": 1.375,
+    "away_def_1h": 0.666
   },
   "Eibar": {
     "league": "Segunda Division",
@@ -1868,54 +1756,117 @@
     "away_att_1h": 0.908,
     "away_def_1h": 0.861
   },
-  "Benevento": {
-    "league": "Serie B",
-    "home_att_1h": 1.275,
-    "home_def_1h": 0.609,
-    "away_att_1h": 0.496,
-    "away_def_1h": 1.25
+  "Huesca": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.636,
+    "home_def_1h": 1.158,
+    "away_att_1h": 0.697,
+    "away_def_1h": 1.052
   },
-  "Spezia": {
-    "league": "Serie B",
-    "home_att_1h": 0.925,
-    "home_def_1h": 1.621,
-    "away_att_1h": 0.855,
-    "away_def_1h": 1.062
+  "Cordoba": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.905,
+    "home_def_1h": 0.964,
+    "away_att_1h": 1.246,
+    "away_def_1h": 1.298
   },
-  "Mantova": {
-    "league": "Serie B",
-    "home_att_1h": 0.911,
-    "home_def_1h": 1.165,
-    "away_att_1h": 1.392,
-    "away_def_1h": 0.94
+  "Zaragoza": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.457,
+    "home_def_1h": 0.927,
+    "away_att_1h": 0.774,
+    "away_def_1h": 0.933
   },
-  "Empoli": {
-    "league": "Serie B",
-    "home_att_1h": 0.788,
-    "home_def_1h": 1.266,
-    "away_att_1h": 0.981,
-    "away_def_1h": 0.911
+  "Burgos": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.921,
+    "home_def_1h": 0.882,
+    "away_att_1h": 1.051,
+    "away_def_1h": 1.112
   },
-  "Palermo": {
-    "league": "Serie B",
-    "home_att_1h": 1.7,
-    "home_def_1h": 0.634,
-    "away_att_1h": 0.798,
-    "away_def_1h": 0.665
+  "Tenerife": {
+    "league": "Segunda Division",
+    "home_att_1h": 1.222,
+    "home_def_1h": 0.603,
+    "away_att_1h": 0.898,
+    "away_def_1h": 1.451
   },
-  "Carrarese": {
-    "league": "Serie B",
-    "home_att_1h": 0.665,
-    "home_def_1h": 0.737,
-    "away_att_1h": 0.76,
-    "away_def_1h": 1.244
+  "Sabadell": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.829,
+    "home_def_1h": 0.653,
+    "away_att_1h": 0.56,
+    "away_def_1h": 1.347
   },
-  "Juve Stabia": {
-    "league": "Serie B",
-    "home_att_1h": 0.94,
-    "home_def_1h": 0.76,
-    "away_att_1h": 1.042,
-    "away_def_1h": 0.911
+  "Sociedad B": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.905,
+    "home_def_1h": 1.19,
+    "away_att_1h": 0.908,
+    "away_def_1h": 1.123
+  },
+  "Celta B": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.994,
+    "home_def_1h": 1.341,
+    "away_att_1h": 0.75,
+    "away_def_1h": 1.451
+  },
+  "Almeria": {
+    "league": "Segunda Division",
+    "home_att_1h": 1.735,
+    "home_def_1h": 0.795,
+    "away_att_1h": 1.303,
+    "away_def_1h": 0.861
+  },
+  "Andorra": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.905,
+    "home_def_1h": 1.359,
+    "away_att_1h": 1.133,
+    "away_def_1h": 0.861
+  },
+  "Sp Gijon": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.948,
+    "home_def_1h": 1.021,
+    "away_att_1h": 1.021,
+    "away_def_1h": 0.817
+  },
+  "Las Palmas": {
+    "league": "Segunda Division",
+    "home_att_1h": 1.167,
+    "home_def_1h": 0.795,
+    "away_att_1h": 0.964,
+    "away_def_1h": 0.686
+  },
+  "Cadiz": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.751,
+    "home_def_1h": 1.265,
+    "away_att_1h": 0.761,
+    "away_def_1h": 1.112
+  },
+  "Mirandes": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.695,
+    "home_def_1h": 1.465,
+    "away_att_1h": 1.081,
+    "away_def_1h": 1.052
+  },
+  "Eldense": {
+    "league": "Segunda Division",
+    "home_att_1h": 0.879,
+    "home_def_1h": 1.046,
+    "away_att_1h": 0.75,
+    "away_def_1h": 1.337
+  },
+  "Valladolid": {
+    "league": "Segunda Division",
+    "home_att_1h": 1.123,
+    "home_def_1h": 1.021,
+    "away_att_1h": 1.077,
+    "away_def_1h": 0.948
   },
   "Modena": {
     "league": "Serie B",
@@ -1924,19 +1875,33 @@
     "away_att_1h": 1.202,
     "away_def_1h": 0.991
   },
-  "Ascoli": {
+  "Padova": {
     "league": "Serie B",
-    "home_att_1h": 0.912,
-    "home_def_1h": 0.91,
-    "away_att_1h": 1.475,
-    "away_def_1h": 1.119
+    "home_att_1h": 0.839,
+    "home_def_1h": 1.202,
+    "away_att_1h": 0.92,
+    "away_def_1h": 1.205
   },
-  "Virtus Entella": {
+  "Benevento": {
     "league": "Serie B",
-    "home_att_1h": 0.763,
-    "home_def_1h": 0.92,
-    "away_att_1h": 0.634,
-    "away_def_1h": 1.041
+    "home_att_1h": 1.275,
+    "home_def_1h": 0.609,
+    "away_att_1h": 0.496,
+    "away_def_1h": 1.25
+  },
+  "Sampdoria": {
+    "league": "Serie B",
+    "home_att_1h": 0.839,
+    "home_def_1h": 1.013,
+    "away_att_1h": 0.553,
+    "away_def_1h": 1.107
+  },
+  "Empoli": {
+    "league": "Serie B",
+    "home_att_1h": 0.788,
+    "home_def_1h": 1.266,
+    "away_att_1h": 0.981,
+    "away_def_1h": 0.911
   },
   "Pescara": {
     "league": "Serie B",
@@ -1945,12 +1910,19 @@
     "away_att_1h": 1.28,
     "away_def_1h": 0.925
   },
-  "Arezzo": {
+  "Bari": {
     "league": "Serie B",
-    "home_att_1h": 0.726,
-    "home_def_1h": 0.823,
-    "away_att_1h": 0.458,
-    "away_def_1h": 0.912
+    "home_att_1h": 0.857,
+    "home_def_1h": 1.11,
+    "away_att_1h": 1.025,
+    "away_def_1h": 0.994
+  },
+  "Carrarese": {
+    "league": "Serie B",
+    "home_att_1h": 0.665,
+    "home_def_1h": 0.737,
+    "away_att_1h": 0.76,
+    "away_def_1h": 1.244
   },
   "Vicenza": {
     "league": "Serie B",
@@ -1958,6 +1930,48 @@
     "home_def_1h": 1.964,
     "away_att_1h": 1.06,
     "away_def_1h": 1.275
+  },
+  "Sudtirol": {
+    "league": "Serie B",
+    "home_att_1h": 0.862,
+    "home_def_1h": 0.859,
+    "away_att_1h": 0.697,
+    "away_def_1h": 1.194
+  },
+  "Cesena": {
+    "league": "Serie B",
+    "home_att_1h": 1.009,
+    "home_def_1h": 1.287,
+    "away_att_1h": 1.013,
+    "away_def_1h": 0.991
+  },
+  "Juve Stabia": {
+    "league": "Serie B",
+    "home_att_1h": 0.94,
+    "home_def_1h": 0.76,
+    "away_att_1h": 1.042,
+    "away_def_1h": 0.911
+  },
+  "Virtus Entella": {
+    "league": "Serie B",
+    "home_att_1h": 0.763,
+    "home_def_1h": 0.92,
+    "away_att_1h": 0.634,
+    "away_def_1h": 1.041
+  },
+  "Arezzo": {
+    "league": "Serie B",
+    "home_att_1h": 0.726,
+    "home_def_1h": 0.823,
+    "away_att_1h": 0.458,
+    "away_def_1h": 0.912
+  },
+  "Mantova": {
+    "league": "Serie B",
+    "home_att_1h": 0.911,
+    "home_def_1h": 1.165,
+    "away_att_1h": 1.392,
+    "away_def_1h": 0.94
   },
   "Catanzaro": {
     "league": "Serie B",
@@ -1973,26 +1987,12 @@
     "away_att_1h": 0.855,
     "away_def_1h": 1.267
   },
-  "Sampdoria": {
+  "Ascoli": {
     "league": "Serie B",
-    "home_att_1h": 0.839,
-    "home_def_1h": 1.013,
-    "away_att_1h": 0.553,
-    "away_def_1h": 1.107
-  },
-  "Bari": {
-    "league": "Serie B",
-    "home_att_1h": 0.857,
-    "home_def_1h": 1.11,
-    "away_att_1h": 1.025,
-    "away_def_1h": 0.994
-  },
-  "Cesena": {
-    "league": "Serie B",
-    "home_att_1h": 1.009,
-    "home_def_1h": 1.287,
-    "away_att_1h": 1.013,
-    "away_def_1h": 0.991
+    "home_att_1h": 0.912,
+    "home_def_1h": 0.91,
+    "away_att_1h": 1.475,
+    "away_def_1h": 1.119
   },
   "Avellino": {
     "league": "Serie B",
@@ -2001,82 +2001,19 @@
     "away_att_1h": 0.824,
     "away_def_1h": 1.194
   },
-  "Sudtirol": {
+  "Palermo": {
     "league": "Serie B",
-    "home_att_1h": 0.862,
-    "home_def_1h": 0.859,
-    "away_att_1h": 0.697,
-    "away_def_1h": 1.194
+    "home_att_1h": 1.7,
+    "home_def_1h": 0.634,
+    "away_att_1h": 0.798,
+    "away_def_1h": 0.665
   },
-  "Padova": {
+  "Spezia": {
     "league": "Serie B",
-    "home_att_1h": 0.839,
-    "home_def_1h": 1.202,
-    "away_att_1h": 0.92,
-    "away_def_1h": 1.205
-  },
-  "Magdeburg": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.853,
-    "home_def_1h": 0.995,
-    "away_att_1h": 1.623,
-    "away_def_1h": 1.032
-  },
-  "Dresden": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 1.427,
-    "home_def_1h": 0.913,
-    "away_att_1h": 1.281,
-    "away_def_1h": 0.996
-  },
-  "Fortuna Dusseldorf": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.717,
-    "home_def_1h": 0.901,
-    "away_att_1h": 0.664,
-    "away_def_1h": 0.915
-  },
-  "Preußen Münster": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.717,
-    "home_def_1h": 1.296,
-    "away_att_1h": 0.664,
-    "away_def_1h": 1.31
-  },
-  "Nurnberg": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.996,
-    "home_def_1h": 0.71,
-    "away_att_1h": 1.149,
-    "away_def_1h": 0.982
-  },
-  "Osnabruck": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.564,
-    "home_def_1h": 0.748,
-    "away_att_1h": 1.117,
-    "away_def_1h": 1.243
-  },
-  "Braunschweig": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.996,
-    "home_def_1h": 1.053,
-    "away_att_1h": 0.972,
-    "away_def_1h": 1.032
-  },
-  "Greuther Furth": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 1.081,
-    "home_def_1h": 1.564,
-    "away_att_1h": 0.652,
-    "away_def_1h": 0.948
-  },
-  "Karlsruhe": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 0.948,
-    "home_def_1h": 1.224,
-    "away_att_1h": 0.676,
-    "away_def_1h": 1.328
+    "home_att_1h": 0.925,
+    "home_def_1h": 1.621,
+    "away_att_1h": 0.855,
+    "away_def_1h": 1.062
   },
   "Darmstadt": {
     "league": "2. Bundesliga",
@@ -2085,12 +2022,19 @@
     "away_att_1h": 0.794,
     "away_def_1h": 1.13
   },
-  "Cottbus": {
+  "Magdeburg": {
     "league": "2. Bundesliga",
-    "home_att_1h": 0.992,
-    "home_def_1h": 0.967,
-    "away_att_1h": 0.886,
-    "away_def_1h": 1.37
+    "home_att_1h": 0.853,
+    "home_def_1h": 0.995,
+    "away_att_1h": 1.623,
+    "away_def_1h": 1.032
+  },
+  "Fortuna Dusseldorf": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.717,
+    "home_def_1h": 0.901,
+    "away_att_1h": 0.664,
+    "away_def_1h": 0.915
   },
   "Hertha": {
     "league": "2. Bundesliga",
@@ -2099,19 +2043,19 @@
     "away_att_1h": 1.453,
     "away_def_1h": 0.805
   },
-  "Kaiserslautern": {
-    "league": "2. Bundesliga",
-    "home_att_1h": 1.13,
-    "home_def_1h": 0.853,
-    "away_att_1h": 0.595,
-    "away_def_1h": 0.805
-  },
-  "Holstein Kiel": {
+  "Bochum": {
     "league": "2. Bundesliga",
     "home_att_1h": 0.996,
-    "home_def_1h": 0.881,
+    "home_def_1h": 0.995,
     "away_att_1h": 0.913,
-    "away_def_1h": 0.933
+    "away_def_1h": 0.982
+  },
+  "Karlsruhe": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.948,
+    "home_def_1h": 1.224,
+    "away_att_1h": 0.676,
+    "away_def_1h": 1.328
   },
   "Bielefeld": {
     "league": "2. Bundesliga",
@@ -2120,6 +2064,27 @@
     "away_att_1h": 0.913,
     "away_def_1h": 0.933
   },
+  "Holstein Kiel": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.996,
+    "home_def_1h": 0.881,
+    "away_att_1h": 0.913,
+    "away_def_1h": 0.933
+  },
+  "Braunschweig": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.996,
+    "home_def_1h": 1.053,
+    "away_att_1h": 0.972,
+    "away_def_1h": 1.032
+  },
+  "Kaiserslautern": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 1.13,
+    "home_def_1h": 0.853,
+    "away_att_1h": 0.595,
+    "away_def_1h": 0.805
+  },
   "Hannover": {
     "league": "2. Bundesliga",
     "home_att_1h": 0.982,
@@ -2127,18 +2092,67 @@
     "away_att_1h": 1.11,
     "away_def_1h": 1.044
   },
-  "Bochum": {
+  "Preußen Münster": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.717,
+    "home_def_1h": 1.296,
+    "away_att_1h": 0.664,
+    "away_def_1h": 1.31
+  },
+  "Osnabruck": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.564,
+    "home_def_1h": 0.748,
+    "away_att_1h": 1.117,
+    "away_def_1h": 1.243
+  },
+  "Greuther Furth": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 1.081,
+    "home_def_1h": 1.564,
+    "away_att_1h": 0.652,
+    "away_def_1h": 0.948
+  },
+  "Dresden": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 1.427,
+    "home_def_1h": 0.913,
+    "away_att_1h": 1.281,
+    "away_def_1h": 0.996
+  },
+  "Nurnberg": {
     "league": "2. Bundesliga",
     "home_att_1h": 0.996,
-    "home_def_1h": 0.995,
-    "away_att_1h": 0.913,
+    "home_def_1h": 0.71,
+    "away_att_1h": 1.149,
     "away_def_1h": 0.982
   },
-  "Bastia": {
+  "Cottbus": {
+    "league": "2. Bundesliga",
+    "home_att_1h": 0.992,
+    "home_def_1h": 0.967,
+    "away_att_1h": 0.886,
+    "away_def_1h": 1.37
+  },
+  "Dijon": {
     "league": "Ligue 2",
-    "home_att_1h": 0.649,
-    "home_def_1h": 1.362,
-    "away_att_1h": 0.86,
+    "home_att_1h": 1.384,
+    "home_def_1h": 1.003,
+    "away_att_1h": 0.626,
+    "away_def_1h": 1.002
+  },
+  "Guingamp": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.912,
+    "home_def_1h": 1.168,
+    "away_att_1h": 1.084,
+    "away_def_1h": 1.116
+  },
+  "Amiens": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.725,
+    "home_def_1h": 1.696,
+    "away_att_1h": 1.027,
     "away_def_1h": 1.107
   },
   "Reims": {
@@ -2148,19 +2162,33 @@
     "away_att_1h": 1.228,
     "away_def_1h": 1.244
   },
+  "Rodez": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.887,
+    "home_def_1h": 0.959,
+    "away_att_1h": 0.986,
+    "away_def_1h": 1.189
+  },
+  "Laval": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.912,
+    "home_def_1h": 1.047,
+    "away_att_1h": 0.77,
+    "away_def_1h": 1.059
+  },
+  "Red Star": {
+    "league": "Ligue 2",
+    "home_att_1h": 1.059,
+    "home_def_1h": 1.021,
+    "away_att_1h": 1.289,
+    "away_def_1h": 0.58
+  },
   "Grenoble": {
     "league": "Ligue 2",
     "home_att_1h": 0.773,
     "home_def_1h": 0.582,
     "away_att_1h": 0.926,
     "away_def_1h": 0.857
-  },
-  "Sochaux": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.801,
-    "home_def_1h": 1.162,
-    "away_att_1h": 0.333,
-    "away_def_1h": 1.002
   },
   "Boulogne": {
     "league": "Ligue 2",
@@ -2169,18 +2197,32 @@
     "away_att_1h": 0.394,
     "away_def_1h": 0.773
   },
-  "Annecy": {
+  "St Etienne": {
     "league": "Ligue 2",
-    "home_att_1h": 1.231,
-    "home_def_1h": 0.77,
-    "away_att_1h": 1.168,
-    "away_def_1h": 0.912
+    "home_att_1h": 1.689,
+    "home_def_1h": 0.708,
+    "away_att_1h": 1.228,
+    "away_def_1h": 0.802
   },
-  "Red Star": {
+  "Dunkerque": {
     "league": "Ligue 2",
-    "home_att_1h": 1.059,
-    "home_def_1h": 1.021,
-    "away_att_1h": 1.289,
+    "home_att_1h": 0.967,
+    "home_def_1h": 1.047,
+    "away_att_1h": 1.272,
+    "away_def_1h": 1.346
+  },
+  "Bastia": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.649,
+    "home_def_1h": 1.362,
+    "away_att_1h": 0.86,
+    "away_def_1h": 1.107
+  },
+  "Montpellier": {
+    "league": "Ligue 2",
+    "home_att_1h": 0.83,
+    "home_def_1h": 1.147,
+    "away_att_1h": 0.683,
     "away_def_1h": 0.58
   },
   "Nancy": {
@@ -2190,53 +2232,11 @@
     "away_att_1h": 0.833,
     "away_def_1h": 0.83
   },
-  "Montpellier": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.83,
-    "home_def_1h": 1.147,
-    "away_att_1h": 0.683,
-    "away_def_1h": 0.58
-  },
   "Clermont": {
     "league": "Ligue 2",
     "home_att_1h": 0.525,
     "home_def_1h": 0.744,
     "away_att_1h": 0.833,
-    "away_def_1h": 1.346
-  },
-  "Amiens": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.725,
-    "home_def_1h": 1.696,
-    "away_att_1h": 1.027,
-    "away_def_1h": 1.107
-  },
-  "Rodez": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.887,
-    "home_def_1h": 0.959,
-    "away_att_1h": 0.986,
-    "away_def_1h": 1.189
-  },
-  "Guingamp": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.912,
-    "home_def_1h": 1.168,
-    "away_att_1h": 1.084,
-    "away_def_1h": 1.116
-  },
-  "Dijon": {
-    "league": "Ligue 2",
-    "home_att_1h": 1.384,
-    "home_def_1h": 1.003,
-    "away_att_1h": 0.626,
-    "away_def_1h": 1.002
-  },
-  "Dunkerque": {
-    "league": "Ligue 2",
-    "home_att_1h": 0.967,
-    "home_def_1h": 1.047,
-    "away_att_1h": 1.272,
     "away_def_1h": 1.346
   },
   "Pau FC": {
@@ -2246,18 +2246,18 @@
     "away_att_1h": 1.461,
     "away_def_1h": 1.632
   },
-  "Laval": {
+  "Annecy": {
     "league": "Ligue 2",
-    "home_att_1h": 0.912,
-    "home_def_1h": 1.047,
-    "away_att_1h": 0.77,
-    "away_def_1h": 1.059
+    "home_att_1h": 1.231,
+    "home_def_1h": 0.77,
+    "away_att_1h": 1.168,
+    "away_def_1h": 0.912
   },
-  "St Etienne": {
+  "Sochaux": {
     "league": "Ligue 2",
-    "home_att_1h": 1.689,
-    "home_def_1h": 0.708,
-    "away_att_1h": 1.228,
-    "away_def_1h": 0.802
+    "home_att_1h": 0.801,
+    "home_def_1h": 1.162,
+    "away_att_1h": 0.333,
+    "away_def_1h": 1.002
   }
 }
