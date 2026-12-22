@@ -1,5 +1,44 @@
 [
   {
+    "id": "2026-12-29|Everton|Manchester City",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-29T20:15Z",
+    "home": "Everton",
+    "away": "Manchester City",
+    "ht_draw_prob": 45.8,
+    "exp_1h_home_goals": 0.28,
+    "exp_1h_away_goals": 0.74,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2026-12-29|Hull City|Leeds United",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-29T19:30Z",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "ht_draw_prob": 49.7,
+    "exp_1h_home_goals": 0.59,
+    "exp_1h_away_goals": 0.33,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2026-12-29|Tottenham Hotspur|Brighton & Hove Albion",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-29T19:30Z",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "ht_draw_prob": 47.5,
+    "exp_1h_home_goals": 0.5,
+    "exp_1h_away_goals": 0.55,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-27|Crystal Palace|Arsenal",
     "competition": "Premier League",
     "kickoff_utc": "2026-12-27T19:00Z",
