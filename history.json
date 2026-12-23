@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-30|Aston Villa|Liverpool",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-30T20:15Z",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "ht_draw_prob": 48.4,
+    "exp_1h_home_goals": 0.56,
+    "exp_1h_away_goals": 0.44,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2026-12-30|Fulham|Arsenal",
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-30T19:30Z",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "ht_draw_prob": 50.2,
+    "exp_1h_home_goals": 0.35,
+    "exp_1h_away_goals": 0.57,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2026-12-29|Everton|Manchester City",
     "competition": "Premier League",
     "kickoff_utc": "2026-12-29T20:15Z",
