@@ -1,6 +1,15 @@
 [
   {
     "competition": "Premier League",
+    "kickoff_utc": "2027-01-01T20:00Z",
+    "home": "Leeds United",
+    "away": "Everton",
+    "exp_1h_home_goals": 0.61,
+    "exp_1h_away_goals": 0.24,
+    "ht_draw_prob": 50.8
+  },
+  {
+    "competition": "Premier League",
     "kickoff_utc": "2026-12-30T19:30Z",
     "home": "Fulham",
     "away": "Arsenal",
