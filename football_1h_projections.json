@@ -153,15 +153,6 @@
     "ht_draw_prob": 45.8
   },
   {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-27T19:00Z",
-    "home": "Crystal Palace",
-    "away": "Arsenal",
-    "exp_1h_home_goals": 0.26,
-    "exp_1h_away_goals": 0.77,
-    "ht_draw_prob": 45.0
-  },
-  {
     "competition": "Serie A",
     "kickoff_utc": "2027-01-03T14:00Z",
     "home": "Como",
