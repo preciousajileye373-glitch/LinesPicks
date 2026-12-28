@@ -1,6 +1,8 @@
 import datetime
 import json
 import os
+import re
+import unicodedata
 import urllib.request
 
 FIXTURE_SOURCES = {
@@ -18,6 +20,13 @@ HISTORY_FILE = "history.json"
 STATS_FILE = "stats.json"
 PROJECTIONS_FILE = "football_1h_projections.json"
 
+CLUB_STOPWORDS = {
+    "fc", "afc", "cfc", "sc", "ac", "as", "rc", "rcd", "cd", "sd", "ud",
+    "cf", "bv", "sv", "vfb", "fsv", "ssc", "us", "calcio", "de", "del",
+    "la", "las", "el", "los", "club", "real", "atletico", "inter", "united",
+    "city", "albion", "hotspur", "rovers", "wanderers", "athletic",
+}
+
 
 def load_json(path, default):
     if not os.path.exists(path):
@@ -32,6 +41,23 @@ def load_json(path, default):
 def save_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
+
+
+def normalize_team_name(name):
+    text = unicodedata.normalize("NFKD", name or "")
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = re.sub(r"[^a-zA-Z0-9\s]", " ", text.lower())
+    tokens = [t for t in text.split() if t and t not in CLUB_STOPWORDS]
+    return " ".join(tokens) if tokens else text.strip()
+
+
+def team_keys(name):
+    raw = (name or "").strip().lower()
+    norm = normalize_team_name(name)
+    keys = {k for k in (raw, norm) if k}
+    if norm:
+        keys.add(norm.split()[0])
+    return keys
 
 
 def make_pick_id(pick):
@@ -74,7 +100,7 @@ def fetch_finished_1h_scores(comp_name, date_yyyymmdd):
     """Fetch completed match 1H scores from ESPN scoreboard for a league & date."""
     slug = FIXTURE_SOURCES.get(comp_name)
     if not slug:
-        return {}
+        return []
 
     url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard?dates={date_yyyymmdd}&limit=100"
     try:
@@ -83,9 +109,9 @@ def fetch_finished_1h_scores(comp_name, date_yyyymmdd):
             data = json.loads(resp.read().decode("utf-8"))
     except Exception as e:
         print(f"Warning: could not fetch scores for {comp_name} on {date_yyyymmdd}: {e}")
-        return {}
+        return []
 
-    results = {}
+    results = []
     for event in data.get("events", []):
         state = event.get("status", {}).get("type", {}).get("state", "")
         if state != "post":
@@ -116,14 +142,32 @@ def fetch_finished_1h_scores(comp_name, date_yyyymmdd):
                 away_ft = ft_val
 
         if home_name and away_name and home_ht is not None and away_ht is not None:
-            results[(home_name, away_name)] = {
+            results.append({
+                "home": home_name,
+                "away": away_name,
                 "ht_home": home_ht,
                 "ht_away": away_ht,
                 "ft_home": home_ft,
                 "ft_away": away_ft,
-            }
+            })
 
     return results
+
+
+def match_score(item_home, item_away, games):
+    h_keys = team_keys(item_home)
+    a_keys = team_keys(item_away)
+
+    for g in games:
+        if g["home"].strip().lower() == item_home.strip().lower() and g["away"].strip().lower() == item_away.strip().lower():
+            return g
+
+    for g in games:
+        gh = team_keys(g["home"])
+        ga = team_keys(g["away"])
+        if (h_keys & gh) and (a_keys & ga):
+            return g
+    return None
 
 
 def grade_pending_picks(history):
@@ -142,10 +186,10 @@ def grade_pending_picks(history):
         except ValueError:
             continue
 
-        # Only check matches that kicked off at least 2 hours ago
         if now_utc - ko >= datetime.timedelta(hours=2):
-            date_yyyymmdd = ko.strftime("%Y%m%d")
-            queries_needed.add((item["competition"], date_yyyymmdd))
+            for offset in (-1, 0, 1):
+                day = (ko + datetime.timedelta(days=offset)).strftime("%Y%m%d")
+                queries_needed.add((item["competition"], day))
 
     scoreboard_cache = {}
     for comp, date_str in queries_needed:
@@ -161,10 +205,12 @@ def grade_pending_picks(history):
         except ValueError:
             continue
 
-        date_str = ko.strftime("%Y%m%d")
-        scores_map = scoreboard_cache.get((item["competition"], date_str), {})
-        match_res = scores_map.get((item["home"], item["away"]))
+        candidate_games = []
+        for offset in (0, -1, 1):
+            day = (ko + datetime.timedelta(days=offset)).strftime("%Y%m%d")
+            candidate_games.extend(scoreboard_cache.get((item["competition"], day), []))
 
+        match_res = match_score(item.get("home", ""), item.get("away", ""), candidate_games)
         if match_res:
             ht_h = match_res["ht_home"]
             ht_a = match_res["ht_away"]
@@ -185,7 +231,6 @@ def build_stats(history):
     total = len(graded)
     hit_rate = round((wins / total) * 100, 1) if total > 0 else 0.0
 
-    # High-confidence tier (>= 50% predicted 1H draw probability)
     high_conf = [x for x in graded if x.get("ht_draw_prob", 0) >= 50.0]
     hc_wins = sum(1 for x in high_conf if x["status"] == "WON")
     hc_total = len(high_conf)
@@ -214,7 +259,6 @@ def main():
     history = sync_new_picks(history)
     history = grade_pending_picks(history)
 
-    # Sort history newest first
     history.sort(key=lambda x: x.get("kickoff_utc", ""), reverse=True)
     save_json(HISTORY_FILE, history)
 
@@ -225,4 +269,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-  
+    
