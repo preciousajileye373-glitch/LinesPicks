@@ -1,0 +1,26 @@
+name: Debug ESPN Scoreboard
+on:
+  workflow_dispatch:
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check ESPN eng.1 on 2026-12-14
+        run: |
+          python - <<'EOF'
+          import json, urllib.request
+          url = "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261214&limit=100"
+          data = json.loads(urllib.request.urlopen(url, timeout=15).read().decode())
+          events = data.get("events", [])
+          print("Events count:", len(events))
+          for ev in events:
+              st = ev.get("status", {}).get("type", {}).get("state")
+              comp = ev["competitions"][0]
+              teams = [
+                  (c.get("homeAway"), c["team"].get("displayName"), c.get("score"), c.get("linescores"))
+                  for c in comp["competitors"]
+              ]
+              print(st, teams)
+          EOF
+          
