@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-05|Sunderland|Liverpool",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T20:15Z",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "ht_draw_prob": 55.4,
+    "exp_1h_home_goals": 0.38,
+    "exp_1h_away_goals": 0.38,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-05|Nottingham Forest|Hull City",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T19:30Z",
+    "home": "Nottingham Forest",
+    "away": "Hull City",
+    "ht_draw_prob": 54.1,
+    "exp_1h_home_goals": 0.44,
+    "exp_1h_away_goals": 0.36,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-05|Everton|Aston Villa",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T19:30Z",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "ht_draw_prob": 42.6,
+    "exp_1h_home_goals": 0.57,
+    "exp_1h_away_goals": 0.73,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-05|Venezia|AS Roma",
+    "competition": "Serie A",
+    "kickoff_utc": "2027-01-05T17:30Z",
+    "home": "Venezia",
+    "away": "AS Roma",
+    "ht_draw_prob": 46.2,
+    "exp_1h_home_goals": 0.25,
+    "exp_1h_away_goals": 0.73,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2027-01-03|Celta Vigo|Deportivo",
     "competition": "La Liga",
     "kickoff_utc": "2027-01-03T20:00Z",

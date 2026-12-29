@@ -6,7 +6,25 @@
     "away": "Fulham",
     "exp_1h_home_goals": 0.44,
     "exp_1h_away_goals": 0.24,
-    "ht_draw_prob": 57.5
+    "ht_draw_prob": 57.3
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T20:15Z",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "exp_1h_home_goals": 0.38,
+    "exp_1h_away_goals": 0.38,
+    "ht_draw_prob": 55.4
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T19:30Z",
+    "home": "Nottingham Forest",
+    "away": "Hull City",
+    "exp_1h_home_goals": 0.44,
+    "exp_1h_away_goals": 0.36,
+    "ht_draw_prob": 54.1
   },
   {
     "competition": "Ligue 1",
@@ -15,7 +33,7 @@
     "away": "Angers",
     "exp_1h_home_goals": 0.54,
     "exp_1h_away_goals": 0.25,
-    "ht_draw_prob": 53.0
+    "ht_draw_prob": 53.1
   },
   {
     "competition": "Premier League",
@@ -28,21 +46,21 @@
   },
   {
     "competition": "Premier League",
-    "kickoff_utc": "2027-01-01T20:00Z",
-    "home": "Leeds United",
-    "away": "Everton",
-    "exp_1h_home_goals": 0.61,
-    "exp_1h_away_goals": 0.24,
-    "ht_draw_prob": 50.8
-  },
-  {
-    "competition": "Premier League",
     "kickoff_utc": "2026-12-30T19:30Z",
     "home": "Fulham",
     "away": "Arsenal",
-    "exp_1h_home_goals": 0.35,
-    "exp_1h_away_goals": 0.57,
-    "ht_draw_prob": 50.2
+    "exp_1h_home_goals": 0.34,
+    "exp_1h_away_goals": 0.56,
+    "ht_draw_prob": 50.6
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-01T20:00Z",
+    "home": "Leeds United",
+    "away": "Everton",
+    "exp_1h_home_goals": 0.62,
+    "exp_1h_away_goals": 0.24,
+    "ht_draw_prob": 50.6
   },
   {
     "competition": "Ligue 1",
@@ -51,16 +69,7 @@
     "away": "Strasbourg",
     "exp_1h_home_goals": 0.5,
     "exp_1h_away_goals": 0.44,
-    "ht_draw_prob": 50.1
-  },
-  {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-29T19:30Z",
-    "home": "Hull City",
-    "away": "Leeds United",
-    "exp_1h_home_goals": 0.59,
-    "exp_1h_away_goals": 0.33,
-    "ht_draw_prob": 49.7
+    "ht_draw_prob": 50.2
   },
   {
     "competition": "Serie A",
@@ -73,12 +82,12 @@
   },
   {
     "competition": "Premier League",
-    "kickoff_utc": "2026-12-30T20:15Z",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "exp_1h_home_goals": 0.56,
-    "exp_1h_away_goals": 0.44,
-    "ht_draw_prob": 48.4
+    "kickoff_utc": "2026-12-29T19:30Z",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "exp_1h_home_goals": 0.6,
+    "exp_1h_away_goals": 0.37,
+    "ht_draw_prob": 49.0
   },
   {
     "competition": "Serie A",
@@ -87,7 +96,7 @@
     "away": "AC Milan",
     "exp_1h_home_goals": 0.46,
     "exp_1h_away_goals": 0.56,
-    "ht_draw_prob": 48.2
+    "ht_draw_prob": 48.3
   },
   {
     "competition": "Serie A",
@@ -99,6 +108,15 @@
     "ht_draw_prob": 47.8
   },
   {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-30T20:15Z",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "exp_1h_home_goals": 0.59,
+    "exp_1h_away_goals": 0.45,
+    "ht_draw_prob": 47.6
+  },
+  {
     "competition": "Serie A",
     "kickoff_utc": "2027-01-02T11:30Z",
     "home": "Cagliari",
@@ -108,15 +126,6 @@
     "ht_draw_prob": 47.6
   },
   {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-29T19:30Z",
-    "home": "Tottenham Hotspur",
-    "away": "Brighton & Hove Albion",
-    "exp_1h_home_goals": 0.5,
-    "exp_1h_away_goals": 0.55,
-    "ht_draw_prob": 47.5
-  },
-  {
     "competition": "Serie A",
     "kickoff_utc": "2027-01-03T17:00Z",
     "home": "Parma",
@@ -124,6 +133,15 @@
     "exp_1h_home_goals": 0.21,
     "exp_1h_away_goals": 0.71,
     "ht_draw_prob": 47.5
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-29T19:30Z",
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "exp_1h_home_goals": 0.51,
+    "exp_1h_away_goals": 0.56,
+    "ht_draw_prob": 47.3
   },
   {
     "competition": "Ligue 1",
@@ -141,16 +159,16 @@
     "away": "Osasuna",
     "exp_1h_home_goals": 0.68,
     "exp_1h_away_goals": 0.37,
-    "ht_draw_prob": 46.3
+    "ht_draw_prob": 46.4
   },
   {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-29T20:15Z",
-    "home": "Everton",
-    "away": "Manchester City",
-    "exp_1h_home_goals": 0.28,
-    "exp_1h_away_goals": 0.74,
-    "ht_draw_prob": 45.8
+    "competition": "Serie A",
+    "kickoff_utc": "2027-01-05T17:30Z",
+    "home": "Venezia",
+    "away": "AS Roma",
+    "exp_1h_home_goals": 0.25,
+    "exp_1h_away_goals": 0.73,
+    "ht_draw_prob": 46.2
   },
   {
     "competition": "Serie A",
@@ -159,16 +177,16 @@
     "away": "Lecce",
     "exp_1h_home_goals": 0.78,
     "exp_1h_away_goals": 0.23,
-    "ht_draw_prob": 44.8
+    "ht_draw_prob": 44.9
   },
   {
     "competition": "Premier League",
     "kickoff_utc": "2027-01-02T17:30Z",
     "home": "AFC Bournemouth",
     "away": "Aston Villa",
-    "exp_1h_home_goals": 0.7,
+    "exp_1h_home_goals": 0.71,
     "exp_1h_away_goals": 0.49,
-    "ht_draw_prob": 44.2
+    "ht_draw_prob": 44.0
   },
   {
     "competition": "La Liga",
@@ -178,6 +196,15 @@
     "exp_1h_home_goals": 0.63,
     "exp_1h_away_goals": 0.6,
     "ht_draw_prob": 44.0
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2026-12-29T20:15Z",
+    "home": "Everton",
+    "away": "Manchester City",
+    "exp_1h_home_goals": 0.29,
+    "exp_1h_away_goals": 0.8,
+    "ht_draw_prob": 43.6
   },
   {
     "competition": "Serie A",
@@ -216,6 +243,15 @@
     "ht_draw_prob": 43.5
   },
   {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T19:30Z",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "exp_1h_home_goals": 0.57,
+    "exp_1h_away_goals": 0.73,
+    "ht_draw_prob": 42.6
+  },
+  {
     "competition": "La Liga",
     "kickoff_utc": "2027-01-02T15:15Z",
     "home": "Levante",
@@ -239,7 +275,7 @@
     "home": "Rayo Vallecano",
     "away": "Atlético Madrid",
     "exp_1h_home_goals": 0.5,
-    "exp_1h_away_goals": 0.79,
+    "exp_1h_away_goals": 0.78,
     "ht_draw_prob": 42.2
   },
   {
