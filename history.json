@@ -1,5 +1,57 @@
 [
   {
+    "id": "2027-01-06|Leeds United|Manchester City",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-06T20:15Z",
+    "home": "Leeds United",
+    "away": "Manchester City",
+    "ht_draw_prob": 52.6,
+    "exp_1h_home_goals": 0.4,
+    "exp_1h_away_goals": 0.45,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-06|Fulham|Tottenham Hotspur",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-06T19:30Z",
+    "home": "Fulham",
+    "away": "Tottenham Hotspur",
+    "ht_draw_prob": 45.9,
+    "exp_1h_home_goals": 0.64,
+    "exp_1h_away_goals": 0.48,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-06|Ipswich Town|Coventry City",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-06T19:30Z",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "ht_draw_prob": 45.0,
+    "exp_1h_home_goals": 0.73,
+    "exp_1h_away_goals": 0.37,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-06|Lecce|Parma",
+    "competition": "Serie A",
+    "kickoff_utc": "2027-01-06T14:00Z",
+    "home": "Lecce",
+    "away": "Parma",
+    "ht_draw_prob": 51.8,
+    "exp_1h_home_goals": 0.43,
+    "exp_1h_away_goals": 0.46,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2027-01-05|Sunderland|Liverpool",
     "competition": "Premier League",
     "kickoff_utc": "2027-01-05T20:15Z",
