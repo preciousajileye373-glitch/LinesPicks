@@ -64,15 +64,6 @@
   },
   {
     "competition": "Premier League",
-    "kickoff_utc": "2026-12-30T19:30Z",
-    "home": "Fulham",
-    "away": "Arsenal",
-    "exp_1h_home_goals": 0.34,
-    "exp_1h_away_goals": 0.56,
-    "ht_draw_prob": 50.6
-  },
-  {
-    "competition": "Premier League",
     "kickoff_utc": "2027-01-01T20:00Z",
     "home": "Leeds United",
     "away": "Everton",
@@ -115,15 +106,6 @@
     "exp_1h_home_goals": 0.28,
     "exp_1h_away_goals": 0.68,
     "ht_draw_prob": 47.8
-  },
-  {
-    "competition": "Premier League",
-    "kickoff_utc": "2026-12-30T20:15Z",
-    "home": "Aston Villa",
-    "away": "Liverpool",
-    "exp_1h_home_goals": 0.59,
-    "exp_1h_away_goals": 0.45,
-    "ht_draw_prob": 47.6
   },
   {
     "competition": "Serie A",
