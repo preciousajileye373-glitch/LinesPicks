@@ -1,5 +1,18 @@
 [
   {
+    "id": "2027-01-08|Elche|Getafe",
+    "competition": "La Liga",
+    "kickoff_utc": "2027-01-08T20:00Z",
+    "home": "Elche",
+    "away": "Getafe",
+    "ht_draw_prob": 53.2,
+    "exp_1h_home_goals": 0.48,
+    "exp_1h_away_goals": 0.34,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
     "id": "2027-01-06|Leeds United|Manchester City",
     "competition": "Premier League",
     "kickoff_utc": "2027-01-06T20:15Z",
@@ -242,6 +255,19 @@
     "ht_draw_prob": 43.6,
     "exp_1h_home_goals": 0.52,
     "exp_1h_away_goals": 0.71,
+    "status": "pending",
+    "ht_score": null,
+    "ft_score": null
+  },
+  {
+    "id": "2027-01-03|Chelsea|Newcastle United",
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-03T14:00Z",
+    "home": "Chelsea",
+    "away": "Newcastle United",
+    "ht_draw_prob": 42.2,
+    "exp_1h_home_goals": 0.64,
+    "exp_1h_away_goals": 0.69,
     "status": "pending",
     "ht_score": null,
     "ft_score": null

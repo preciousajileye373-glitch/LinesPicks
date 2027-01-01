@@ -6,16 +6,7 @@
     "away": "Fulham",
     "exp_1h_home_goals": 0.44,
     "exp_1h_away_goals": 0.24,
-    "ht_draw_prob": 57.3
-  },
-  {
-    "competition": "Premier League",
-    "kickoff_utc": "2027-01-05T20:15Z",
-    "home": "Sunderland",
-    "away": "Liverpool",
-    "exp_1h_home_goals": 0.38,
-    "exp_1h_away_goals": 0.38,
-    "ht_draw_prob": 55.4
+    "ht_draw_prob": 57.5
   },
   {
     "competition": "Premier League",
@@ -23,8 +14,35 @@
     "home": "Nottingham Forest",
     "away": "Hull City",
     "exp_1h_home_goals": 0.44,
-    "exp_1h_away_goals": 0.36,
-    "ht_draw_prob": 54.1
+    "exp_1h_away_goals": 0.35,
+    "ht_draw_prob": 54.4
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T20:15Z",
+    "home": "Sunderland",
+    "away": "Liverpool",
+    "exp_1h_home_goals": 0.4,
+    "exp_1h_away_goals": 0.39,
+    "ht_draw_prob": 54.4
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-06T20:15Z",
+    "home": "Leeds United",
+    "away": "Manchester City",
+    "exp_1h_home_goals": 0.38,
+    "exp_1h_away_goals": 0.43,
+    "ht_draw_prob": 53.8
+  },
+  {
+    "competition": "La Liga",
+    "kickoff_utc": "2027-01-08T20:00Z",
+    "home": "Elche",
+    "away": "Getafe",
+    "exp_1h_home_goals": 0.48,
+    "exp_1h_away_goals": 0.34,
+    "ht_draw_prob": 53.2
   },
   {
     "competition": "Ligue 1",
@@ -33,16 +51,16 @@
     "away": "Angers",
     "exp_1h_home_goals": 0.54,
     "exp_1h_away_goals": 0.25,
-    "ht_draw_prob": 53.1
+    "ht_draw_prob": 53.0
   },
   {
     "competition": "Premier League",
-    "kickoff_utc": "2027-01-06T20:15Z",
-    "home": "Leeds United",
-    "away": "Manchester City",
-    "exp_1h_home_goals": 0.4,
-    "exp_1h_away_goals": 0.45,
-    "ht_draw_prob": 52.6
+    "kickoff_utc": "2027-01-02T15:00Z",
+    "home": "Sunderland",
+    "away": "Hull City",
+    "exp_1h_home_goals": 0.38,
+    "exp_1h_away_goals": 0.48,
+    "ht_draw_prob": 52.1
   },
   {
     "competition": "Serie A",
@@ -51,15 +69,6 @@
     "away": "Parma",
     "exp_1h_home_goals": 0.43,
     "exp_1h_away_goals": 0.46,
-    "ht_draw_prob": 51.8
-  },
-  {
-    "competition": "Premier League",
-    "kickoff_utc": "2027-01-02T15:00Z",
-    "home": "Sunderland",
-    "away": "Hull City",
-    "exp_1h_home_goals": 0.38,
-    "exp_1h_away_goals": 0.5,
     "ht_draw_prob": 51.7
   },
   {
@@ -67,9 +76,9 @@
     "kickoff_utc": "2027-01-01T20:00Z",
     "home": "Leeds United",
     "away": "Everton",
-    "exp_1h_home_goals": 0.62,
-    "exp_1h_away_goals": 0.24,
-    "ht_draw_prob": 50.6
+    "exp_1h_home_goals": 0.61,
+    "exp_1h_away_goals": 0.23,
+    "ht_draw_prob": 50.8
   },
   {
     "competition": "Ligue 1",
@@ -78,7 +87,7 @@
     "away": "Strasbourg",
     "exp_1h_home_goals": 0.5,
     "exp_1h_away_goals": 0.44,
-    "ht_draw_prob": 50.2
+    "ht_draw_prob": 50.1
   },
   {
     "competition": "Serie A",
@@ -96,7 +105,7 @@
     "away": "AC Milan",
     "exp_1h_home_goals": 0.46,
     "exp_1h_away_goals": 0.56,
-    "ht_draw_prob": 48.3
+    "ht_draw_prob": 48.2
   },
   {
     "competition": "Serie A",
@@ -126,6 +135,15 @@
     "ht_draw_prob": 47.5
   },
   {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-06T19:30Z",
+    "home": "Ipswich Town",
+    "away": "Coventry City",
+    "exp_1h_home_goals": 0.67,
+    "exp_1h_away_goals": 0.36,
+    "ht_draw_prob": 46.7
+  },
+  {
     "competition": "Ligue 1",
     "kickoff_utc": "2027-01-03T14:00Z",
     "home": "Le Mans",
@@ -141,7 +159,7 @@
     "away": "Osasuna",
     "exp_1h_home_goals": 0.68,
     "exp_1h_away_goals": 0.37,
-    "ht_draw_prob": 46.4
+    "ht_draw_prob": 46.3
   },
   {
     "competition": "Serie A",
@@ -157,18 +175,9 @@
     "kickoff_utc": "2027-01-06T19:30Z",
     "home": "Fulham",
     "away": "Tottenham Hotspur",
-    "exp_1h_home_goals": 0.64,
-    "exp_1h_away_goals": 0.48,
-    "ht_draw_prob": 45.9
-  },
-  {
-    "competition": "Premier League",
-    "kickoff_utc": "2027-01-06T19:30Z",
-    "home": "Ipswich Town",
-    "away": "Coventry City",
-    "exp_1h_home_goals": 0.73,
-    "exp_1h_away_goals": 0.37,
-    "ht_draw_prob": 45.0
+    "exp_1h_home_goals": 0.65,
+    "exp_1h_away_goals": 0.51,
+    "ht_draw_prob": 45.1
   },
   {
     "competition": "Serie A",
@@ -177,7 +186,7 @@
     "away": "Lecce",
     "exp_1h_home_goals": 0.78,
     "exp_1h_away_goals": 0.23,
-    "ht_draw_prob": 44.9
+    "ht_draw_prob": 44.8
   },
   {
     "competition": "Premier League",
@@ -185,8 +194,8 @@
     "home": "AFC Bournemouth",
     "away": "Aston Villa",
     "exp_1h_home_goals": 0.71,
-    "exp_1h_away_goals": 0.49,
-    "ht_draw_prob": 44.0
+    "exp_1h_away_goals": 0.47,
+    "ht_draw_prob": 44.3
   },
   {
     "competition": "La Liga",
@@ -196,6 +205,15 @@
     "exp_1h_home_goals": 0.63,
     "exp_1h_away_goals": 0.6,
     "ht_draw_prob": 44.0
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-05T19:30Z",
+    "home": "Everton",
+    "away": "Aston Villa",
+    "exp_1h_home_goals": 0.55,
+    "exp_1h_away_goals": 0.69,
+    "ht_draw_prob": 43.7
   },
   {
     "competition": "Serie A",
@@ -234,15 +252,6 @@
     "ht_draw_prob": 43.5
   },
   {
-    "competition": "Premier League",
-    "kickoff_utc": "2027-01-05T19:30Z",
-    "home": "Everton",
-    "away": "Aston Villa",
-    "exp_1h_home_goals": 0.57,
-    "exp_1h_away_goals": 0.73,
-    "ht_draw_prob": 42.6
-  },
-  {
     "competition": "La Liga",
     "kickoff_utc": "2027-01-02T15:15Z",
     "home": "Levante",
@@ -266,7 +275,16 @@
     "home": "Rayo Vallecano",
     "away": "Atlético Madrid",
     "exp_1h_home_goals": 0.5,
-    "exp_1h_away_goals": 0.78,
+    "exp_1h_away_goals": 0.79,
+    "ht_draw_prob": 42.2
+  },
+  {
+    "competition": "Premier League",
+    "kickoff_utc": "2027-01-03T14:00Z",
+    "home": "Chelsea",
+    "away": "Newcastle United",
+    "exp_1h_home_goals": 0.64,
+    "exp_1h_away_goals": 0.69,
     "ht_draw_prob": 42.2
   },
   {
